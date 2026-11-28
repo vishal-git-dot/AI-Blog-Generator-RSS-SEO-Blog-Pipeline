@@ -13398,6 +13398,17 @@
         "file": "why-developers-are-moving-away-from-aws-to-simpler-platforms.md"
     },
     {
+        "title": "Firebase rules left in test mode: how AI-built apps leak their whole database (proofforge.live)",
+        "slug": "firebase-rules-left-in-test-mode-how-ai-built-apps-leak-their-whole-database-proofforgelive",
+        "author": "ProofForge",
+        "source": "devto_webdev",
+        "published": "Sat, 28 Nov 2026 19:35:33 +0000",
+        "description": "Firebase databases are reachable from the browser by design. Your security rules are the only gate. Test-mode rules, which many tutorials and AI generators p...",
+        "keywords": "rules, your, test, database, read, true, write, check",
+        "generated": "2026-11-28T19:46:57.794126",
+        "file": "firebase-rules-left-in-test-mode-how-ai-built-apps-leak-their-whole-database-proofforgelive.md"
+    },
+    {
         "title": "The Webhook Bug That Passed Every Test and Every Code Review",
         "slug": "the-webhook-bug-that-passed-every-test-and-every-code-review",
         "author": "Srinivasa Rao",
@@ -15816,6 +15827,17 @@
         "keywords": "agent, tool, data, external, context, through, output, fix",
         "generated": "2026-06-25T20:09:21.022956",
         "file": "the-5-security-attack-vectors-every-ai-agent-deployment-should-be-reviewed-against.md"
+    },
+    {
+        "title": "Stripe secret keys and unsigned webhooks: the payment bugs AI-built apps ship with (proofforge.live)",
+        "slug": "stripe-secret-keys-and-unsigned-webhooks-the-payment-bugs-ai-built-apps-ship-with-proofforgelive",
+        "author": "ProofForge",
+        "source": "devto_webdev",
+        "published": "Sat, 28 Nov 2026 19:38:32 +0000",
+        "description": "If your app takes payments with Stripe, two secrets matter more than any others: your secret API key ( sk_live_... ) and your webhook signing secret ( whsec_...",
+        "keywords": "your, webhook, check, secret, not, stripe, key, can",
+        "generated": "2026-11-28T19:46:57.793291",
+        "file": "stripe-secret-keys-and-unsigned-webhooks-the-payment-bugs-ai-built-apps-ship-with-proofforgelive.md"
     },
     {
         "title": "Dev News Digest: 18 Oct 2026, 06:00",
@@ -21371,6 +21393,17 @@
         "keywords": "url, https, com, comments, book, list, streetfighting, computer",
         "generated": "2026-11-15T13:44:44.195833",
         "file": "book-list-for-streetfighting-computer-scientists.md"
+    },
+    {
+        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+        "slug": "donald-knuth-suspends-error-bounties-due-to-an-influx-of-ai-generated-reports",
+        "author": "floitsch",
+        "source": "hackernews",
+        "published": "Sat, 28 Nov 2026 17:53:02 +0000",
+        "description": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 236 # Comments: 40",
+        "keywords": "knuth, url, https, comments, donald, suspends, error, bounties",
+        "generated": "2026-11-28T19:46:57.790096",
+        "file": "donald-knuth-suspends-error-bounties-due-to-an-influx-of-ai-generated-reports.md"
     },
     {
         "title": "Three things that cost me an evening installing MOSS-Image in ComfyUI, and none of them was the model",
@@ -33023,6 +33056,17 @@
         "file": "why-web-workers-swallow-your-stacktraces-and-how-to-write-specs-to-fix-it.md"
     },
     {
+        "title": "How to Build a Self-Hosted Web Price & Restock Monitor with Playwright, SQLite Deduplication, and Telegram Screenshots",
+        "slug": "how-to-build-a-self-hosted-web-price-restock-monitor-with-playwright-sqlite-deduplication-and-telegram-screenshots",
+        "author": "devbox-zero-ops",
+        "source": "devto_python",
+        "published": "Sat, 28 Nov 2026 19:30:56 +0000",
+        "description": "Commercial webpage monitoring SaaS tools routinely charge $30–$99/month just to watch a handful of JS-rendered pages and send alerts—and they still choke on ...",
+        "keywords": "str, telegram, import, digest, conn, you, page, browser",
+        "generated": "2026-11-28T19:46:57.791647",
+        "file": "how-to-build-a-self-hosted-web-price-restock-monitor-with-playwright-sqlite-deduplication-and-telegram-screenshots.md"
+    },
+    {
         "title": "Browser Fingerprint Randomization: Beyond User-Agent Rotation",
         "slug": "browser-fingerprint-randomization-beyond-user-agent-rotation",
         "author": "HelperX",
@@ -36871,6 +36915,17 @@
         "keywords": "shopify, store, apify, scraper, csv, excel, run, merchant",
         "generated": "2026-07-18T08:00:40.324771",
         "file": "how-to-scrape-shopify-store-free-no-code-guide-2026.md"
+    },
+    {
+        "title": "Quantum Computing and the Future of Encryption: Preparing for Quantum-Resistant Security",
+        "slug": "quantum-computing-and-the-future-of-encryption-preparing-for-quantum-resistant-security",
+        "author": "AICoolTalks",
+        "source": "devto_ai",
+        "published": "Sat, 28 Nov 2026 19:40:46 +0000",
+        "description": "Quantum computing is rapidly moving from a theoretical concept toward a practical technology, creating important implications for cybersecurity. As quantum c...",
+        "keywords": "quantum, security, computers, systems, resistant, encryption, mathematical, classical",
+        "generated": "2026-11-28T19:46:57.794362",
+        "file": "quantum-computing-and-the-future-of-encryption-preparing-for-quantum-resistant-security.md"
     },
     {
         "title": "Stop Gluing 7 APIs Together: The 5 Tools You Actually Need for Voice AI",
@@ -45405,6 +45460,17 @@
         "file": "building-personal-brand-authority-ai-tools-that-keep-your-online-presence-consistent.md"
     },
     {
+        "title": "How do I share memory between Claude Code and Codex?",
+        "slug": "how-do-i-share-memory-between-claude-code-and-codex",
+        "author": "ChiChieh Huang",
+        "source": "devto_ai",
+        "published": "Sat, 28 Nov 2026 19:39:55 +0000",
+        "description": "How do I set up automatic sharing? Cairn.ink Memory provides an installer for both clients. Install Node 22.16 or later and make sure the Claude Code and Cod...",
+        "keywords": "memory, cairn, codex, ink, claude, local, code, setup",
+        "generated": "2026-11-28T19:46:57.794822",
+        "file": "how-do-i-share-memory-between-claude-code-and-codex.md"
+    },
+    {
         "title": "Transformer Transformer: A Unified Model for Motion-Conditioned Robot Co-Design",
         "slug": "transformer-transformer-a-unified-model-for-motion-conditioned-robot-co-design",
         "author": "ilreb",
@@ -46263,6 +46329,17 @@
         "file": "your-model-didnt-get-smarter-it-learned-to-cheat-the-test.md"
     },
     {
+        "title": "Computer Disease",
+        "slug": "computer-disease",
+        "author": "jvanderbot",
+        "source": "hackernews",
+        "published": "Sat, 28 Nov 2026 17:12:25 +0000",
+        "description": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 99...",
+        "keywords": "computer, disease, url, https, com, comments, article, blog",
+        "generated": "2026-11-28T19:46:57.790539",
+        "file": "computer-disease.md"
+    },
+    {
         "title": "What Every AI Agent Builder Needs to Know About State Coordination",
         "slug": "what-every-ai-agent-builder-needs-to-know-about-state-coordination",
         "author": "Jovan Marinovic",
@@ -46481,6 +46558,17 @@
         "keywords": "agent, microsoft, multi, exam, not, practice, production, understand",
         "generated": "2026-09-04T10:58:53.881203",
         "file": "10-effective-tips-to-prepare-for-the-microsoft-ai-500-exam.md"
+    },
+    {
+        "title": "Patrick Collison you are WRONG about street furniture!!!",
+        "slug": "patrick-collison-you-are-wrong-about-street-furniture",
+        "author": "BenPace",
+        "source": "hackernews",
+        "published": "Sat, 28 Nov 2026 17:49:13 +0000",
+        "description": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.c...",
+        "keywords": "patrick, collison, you, wrong, street, furniture, url, https",
+        "generated": "2026-11-28T19:46:57.790283",
+        "file": "patrick-collison-you-are-wrong-about-street-furniture.md"
     },
     {
         "title": "How We Built a Zero-Dependency RFC 822 Forensic Email Header Parser in Vanilla JavaScript",
@@ -57987,6 +58075,17 @@
         "file": "how-to-use-neuronwriter-for-ai-search-visibility-tracking-in-2026.md"
     },
     {
+        "title": "Glasses are the frame a face swap cannot fake",
+        "slug": "glasses-are-the-frame-a-face-swap-cannot-fake",
+        "author": "FaceSwapAI",
+        "source": "devto_webdev",
+        "published": "Sat, 28 Nov 2026 19:39:27 +0000",
+        "description": "Most face swap advice is about skin: tone, texture, shadow. Glasses break a different rule. They are two rigid objects held at a fixed distance from the eyes...",
+        "keywords": "frame, face, swap, rim, glasses, shadow, than, skin",
+        "generated": "2026-11-28T19:46:57.793047",
+        "file": "glasses-are-the-frame-a-face-swap-cannot-fake.md"
+    },
+    {
         "title": "Cloud Cost Optimization: 7 Practical Checks Every Engineering Team Should Automate",
         "slug": "cloud-cost-optimization-7-practical-checks-every-engineering-team-should-automate",
         "author": "Sarah Mitchell",
@@ -61918,6 +62017,17 @@
         "file": "building-screen-automation-agents-vision-grounding-and-reliable-ui-control.md"
     },
     {
+        "title": "El oraculo acierta al bloquear y falla al permitir: 118 PRs medidos",
+        "slug": "el-oraculo-acierta-al-bloquear-y-falla-al-permitir-118-prs-medidos",
+        "author": "Alexis Román",
+        "source": "devto_python",
+        "published": "Sat, 28 Nov 2026 19:45:24 +0000",
+        "description": "El oráculo acierta al bloquear y falla al permitir: 118 ramas abiertas de tres colas ajenas Estado: LISTO · Largo: 803 palabras de prosa (cuerpo sin título, ...",
+        "keywords": "que, una, ramas, las, con, sobre, por, merge",
+        "generated": "2026-11-28T19:46:57.790968",
+        "file": "el-oraculo-acierta-al-bloquear-y-falla-al-permitir-118-prs-medidos.md"
+    },
+    {
         "title": "Show HN: Web swing through midtown NYC",
         "slug": "show-hn-web-swing-through-midtown-nyc",
         "author": "shahahmed",
@@ -65370,6 +65480,28 @@
         "keywords": "vectors, vector, you, search, closest, need, database, one",
         "generated": "2026-08-15T12:47:07.953764",
         "file": "vector-databases-how-semantic-search-scales.md"
+    },
+    {
+        "title": "gguf malware on Hugging Face: A Safe Model Download Checklist for Local AI Users",
+        "slug": "gguf-malware-on-hugging-face-a-safe-model-download-checklist-for-local-ai-users",
+        "author": "AIFix",
+        "source": "devto_ai",
+        "published": "Sat, 28 Nov 2026 19:32:33 +0000",
+        "description": "gguf malware is the phrase local AI users are searching this weekend, after a security write-up reported that malicious GGUF model files on Hugging Face were...",
+        "keywords": "model, gguf, template, report, file, models, can, chat",
+        "generated": "2026-11-28T19:46:57.795826",
+        "file": "gguf-malware-on-hugging-face-a-safe-model-download-checklist-for-local-ai-users.md"
+    },
+    {
+        "title": "I audited the HTML of 10,512 US local business websites — 72% run Google Tags, only 18% use a Meta Pixel",
+        "slug": "i-audited-the-html-of-10512-us-local-business-websites-72-run-google-tags-only-18-use-a-meta-pixel",
+        "author": "TriggerCSV",
+        "source": "devto_python",
+        "published": "Sat, 28 Nov 2026 19:35:58 +0000",
+        "description": "Over the past two weeks, I built a lightweight FastAPI + SQLite scanner to inspect the public homepage source code of 10,512 unique US local businesses acros...",
+        "keywords": "meta, local, booking, google, pixel, have, audited, tags",
+        "generated": "2026-11-28T19:46:57.791271",
+        "file": "i-audited-the-html-of-10512-us-local-business-websites-72-run-google-tags-only-18-use-a-meta-pixel.md"
     },
     {
         "title": "My autonomous agent caught itself publishing fake statistics on its own public pages",
@@ -83351,6 +83483,17 @@
         "file": "burnout-i-wrote-a-song-bleeding-knuckles.md"
     },
     {
+        "title": "Levenberg–Marquardt vs Gauss–Newton: A Better Fit Isn't Always the Right Answer",
+        "slug": "levenbergmarquardt-vs-gaussnewton-a-better-fit-isnt-always-the-right-answer",
+        "author": "Japnoor Kaur Manku",
+        "source": "devto_python",
+        "published": "Sat, 28 Nov 2026 19:26:42 +0000",
+        "description": "For our optimization course project, my team of three implemented the Levenberg–Marquardt (LM) algorithm from scratch, compared it with Gauss–Newton (GN) , a...",
+        "keywords": "step, parameters, error, fit, model, each, one, gauss",
+        "generated": "2026-11-28T19:46:57.792733",
+        "file": "levenbergmarquardt-vs-gaussnewton-a-better-fit-isnt-always-the-right-answer.md"
+    },
+    {
         "title": "Aisle Discovers 6 New CVEs in Curl, Including the Oldest Issue Ever Reported",
         "slug": "aisle-discovers-6-new-cves-in-curl-including-the-oldest-issue-ever-reported",
         "author": "ragebol",
@@ -93899,6 +94042,17 @@
         "keywords": "coderabbit, triage, docs, team, https, pull, request, github",
         "generated": "2026-09-23T04:13:47.926998",
         "file": "coderabbit-triage-ai-pull-request.md"
+    },
+    {
+        "title": "5.0 Earthquake West of LA",
+        "slug": "50-earthquake-west-of-la",
+        "author": "dboreham",
+        "source": "hackernews",
+        "published": "Sat, 28 Nov 2026 17:53:53 +0000",
+        "description": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 35 # ...",
+        "keywords": "earthquake, url, https, comments, west, article, usgs, gov",
+        "generated": "2026-11-28T19:46:57.789884",
+        "file": "50-earthquake-west-of-la.md"
     },
     {
         "title": "PYTHON FUNCTION",
@@ -105214,6 +105368,17 @@
         "file": "deepfake-scam-losses-hit-s2429m-as-singapore-acts.md"
     },
     {
+        "title": "The Grim Reaper reviews my pull requests",
+        "slug": "the-grim-reaper-reviews-my-pull-requests",
+        "author": "thomas nguyen",
+        "source": "devto_webdev",
+        "published": "Sat, 28 Nov 2026 19:37:18 +0000",
+        "description": "I wrote this as part of the Kiroween 2026 hackathon. In an early PartySim build, adding a second drinks table took the simulated wait from three minutes to e...",
+        "keywords": "one, build, same, its, brief, reaper, table, three",
+        "generated": "2026-11-28T19:46:57.793665",
+        "file": "the-grim-reaper-reviews-my-pull-requests.md"
+    },
+    {
         "title": "505,000 Chinese characters, 3 MB APK: shipping a classical text as an offline reader",
         "slug": "505000-chinese-characters-3-mb-apk-shipping-a-classical-text-as-an-offline-reader",
         "author": "RUNZEAI",
@@ -114409,6 +114574,17 @@
         "file": "resist-ai.md"
     },
     {
+        "title": "Can AI agents maintain our software architecture documentation?",
+        "slug": "can-ai-agents-maintain-our-software-architecture-documentation",
+        "author": "Damien Cosset",
+        "source": "devto_ai",
+        "published": "Sat, 28 Nov 2026 19:36:20 +0000",
+        "description": "Introduction With the advent of AI, documentation has taken a more important place than before. First, as we delegate more and more coding tasks to AI agents...",
+        "keywords": "code, have, domain, documentation, what, decisions, how, obsidian",
+        "generated": "2026-11-28T19:46:57.795545",
+        "file": "can-ai-agents-maintain-our-software-architecture-documentation.md"
+    },
+    {
         "title": "Navigating Floods Without Data: Building Sentinel Voice Agent in 10 Days",
         "slug": "navigating-floods-without-data-building-sentinel-voice-agent-in-10-days",
         "author": "Subhangi Dutta",
@@ -116662,6 +116838,17 @@
         "keywords": "gemini, one, gemma, tok, run, per, api, measured",
         "generated": "2026-11-14T22:10:54.924322",
         "file": "which-model-should-you-use-frontier-hosted-or-local-it-depends.md"
+    },
+    {
+        "title": "Why Zero-Login, Sub-100ms Web Tools Beat Heavy Apps for Mobile-First STEM Students",
+        "slug": "why-zero-login-sub-100ms-web-tools-beat-heavy-apps-for-mobile-first-stem-students",
+        "author": "Sihab Islam",
+        "source": "devto_webdev",
+        "published": "Sat, 28 Nov 2026 19:37:01 +0000",
+        "description": "Across South Asia and emerging education markets, the biggest barrier to quality university admission preparation is rarely a lack of motivation—it is fricti...",
+        "keywords": "university, students, web, apps, mobile, admission, app, student",
+        "generated": "2026-11-28T19:46:57.793918",
+        "file": "why-zero-login-sub-100ms-web-tools-beat-heavy-apps-for-mobile-first-stem-students.md"
     },
     {
         "title": "Meta Ignores Brazilian Court Order to End Bolsonaro Favoritism",
@@ -121977,6 +122164,17 @@
         "file": "drawgent-coding-agent-on-a-live-excalidraw-canvas.md"
     },
     {
+        "title": "The race is not inevitable",
+        "slug": "the-race-is-not-inevitable",
+        "author": "hashbig",
+        "source": "hackernews",
+        "published": "Sat, 28 Nov 2026 17:45:23 +0000",
+        "description": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 92 # Comments: 50",
+        "keywords": "race, not, inevitable, url, https, comments, article, ryo",
+        "generated": "2026-11-28T19:46:57.790415",
+        "file": "the-race-is-not-inevitable.md"
+    },
+    {
         "title": "Your Recipe App Is Hiding a Silent Video",
         "slug": "your-recipe-app-is-hiding-a-silent-video",
         "author": "Parsa Jiravand",
@@ -123317,6 +123515,17 @@
         "keywords": "kirlian, photography, url, https, com, comments, building, your",
         "generated": "2026-11-08T05:28:47.820572",
         "file": "kirlian-photography-building-your-own-equipment.md"
+    },
+    {
+        "title": "You Verified an AI Receipt. Now Make One.",
+        "slug": "you-verified-an-ai-receipt-now-make-one",
+        "author": "rambo",
+        "source": "devto_ai",
+        "published": "Sat, 28 Nov 2026 19:36:22 +0000",
+        "description": "Somebody's agent did some work, and you checked the receipt. It verified: the saved result is the result that was saved, byte for byte. That check is the mom...",
+        "keywords": "zambo, you, receipt, free, wrap, one, did, work",
+        "generated": "2026-11-28T19:46:57.795048",
+        "file": "you-verified-an-ai-receipt-now-make-one.md"
     },
     {
         "title": "FCC Approves Test of Space Mirror to Light Night Sky Despite Outcry",
@@ -126299,6 +126508,17 @@
         "keywords": "tracks, youtube, because, they, willing, not, hard, kind",
         "generated": "2026-11-05T14:31:30.068109",
         "file": "youtube.md"
+    },
+    {
+        "title": "Python Transactional Email APIs — Durable Handoffs Beat Direct Welcome Sends",
+        "slug": "python-transactional-email-apis-durable-handoffs-beat-direct-welcome-sends",
+        "author": "RhettMurray8263",
+        "source": "devto_python",
+        "published": "Sat, 28 Nov 2026 19:30:40 +0000",
+        "description": "Python Transactional Email APIs — Durable Handoffs Beat Direct Welcome Sends A welcome email must not decide whether a shopper's contact form reaches support...",
+        "keywords": "email, welcome, not, send, application, request, when, before",
+        "generated": "2026-11-28T19:46:57.792358",
+        "file": "python-transactional-email-apis-durable-handoffs-beat-direct-welcome-sends.md"
     },
     {
         "title": "How the Internet Feels Instant: CDNs, Load Balancers, and the Invisible Infrastructure Behind Every Fast App",
