@@ -157,3 +157,24 @@ body{
 
     font-size:.8rem;
 }
+.load-more {
+    display: block;
+    margin: 32px auto;
+    padding: 12px 28px;
+    font: inherit;
+    font-weight: 600;
+    color: inherit;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 999px;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+}
+
+.load-more:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.load-more[hidden] {
+    display: none;
+}
