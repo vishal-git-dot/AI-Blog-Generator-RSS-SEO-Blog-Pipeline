@@ -1,29 +1,25 @@
 name: RSS Blog Generator
 
 on:
-
   workflow_dispatch:
-
   schedule:
     - cron: "0 */6 * * *"
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: write   # commit generated posts
+  pages: write      # deploy to Pages
+  id-token: write   # required by deploy-pages
 
+# Never cancel a run mid-flight: a cancelled run leaves no "github-pages"
+# artifact, which is exactly what causes the deploy error. Queue instead.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-
-  generate:
-
+  build:
     runs-on: ubuntu-latest
-
     steps:
-
       - name: Checkout Repository
         uses: actions/checkout@v4
 
@@ -31,53 +27,42 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: pip
 
       - name: Install Dependencies
-        run: |
-          pip install -r requirements.txt
+        run: pip install -r requirements.txt
 
       - name: Generate Content
-        run: |
-          python scripts/generate.py
+        run: python scripts/generate.py
 
       - name: Commit Generated Content
         run: |
-
           git config user.name "github-actions[bot]"
-
-          git config user.email \
-          "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add .
-
-          git diff --cached --quiet || \
-          git commit -m "auto: generated content"
-
-          git push
-
-  deploy:
-
-    needs: generate
-
-    runs-on: ubuntu-latest
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
-
-      - name: Checkout Repository
-        uses: actions/checkout@v4
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts website/data
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: generated content"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload Site
-        uses: actions/upload-pages-artifact@v3
+      # Uploads the freshly generated ./website from THIS job's workspace,
+      # so the site always contains the new posts.json.
+      - name: Upload Site Artifact
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./website
 
-      - name: Deploy
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
