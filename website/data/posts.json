@@ -825,6 +825,17 @@
         "file": "terrafirmas-115m-funding-and.md"
     },
     {
+        "title": "Google Analytics 4 y Search Console Automatizados: Cómo Medir el ROI Orgánico",
+        "slug": "google-analytics-4-y-search-console-automatizados-cmo-medir-el-roi-orgnico",
+        "author": "Daniel",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 19:42:56 +0000",
+        "description": "Publicado originalmente en Datalaria . Uno de los mayores puntos ciegos en la gestión de blogs técnicos, plataformas de documentación de producto y medios de...",
+        "keywords": "pulse, con, los, del, datalaria, una, que, para",
+        "generated": "2026-11-29T20:13:43.839890",
+        "file": "google-analytics-4-y-search-console-automatizados-cmo-medir-el-roi-orgnico.md"
+    },
+    {
         "title": "How to photograph a job site for a quote without emailing 12 MB files",
         "slug": "how-to-photograph-a-job-site-for-a-quote-without-emailing-12-mb-files",
         "author": "Tyr Xargaar",
@@ -5071,6 +5082,17 @@
         "file": "gate-a-solana-bot-swap-with-a-pre-trade-token-risk-check.md"
     },
     {
+        "title": "USA SMS Service Alternatives: Python Verification Handoffs for Resident Signup",
+        "slug": "usa-sms-service-alternatives-python-verification-handoffs-for-resident-signup",
+        "author": "NevilleChristensen2637",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 20:08:32 +0000",
+        "description": "The quickest SMS integration for a property management signup flow can become the hardest to replace if account creation depends on an external send completi...",
+        "keywords": "account, verification, delivery, not, signup, its, can, token",
+        "generated": "2026-11-29T20:13:43.838803",
+        "file": "usa-sms-service-alternatives-python-verification-handoffs-for-resident-signup.md"
+    },
+    {
         "title": "Privacy-Signals + Third-Party Embed-Inventory APIs for AI Agents (x402, $0.0005 USDC/call)",
         "slug": "privacy-signals-third-party-embed-inventory-apis-for-ai-agents-x402-00005-usdccall",
         "author": "HAL GOBVAN",
@@ -6983,6 +7005,17 @@
         "keywords": "cookware, url, https, com, comments, tested, nonstick, coatings",
         "generated": "2026-07-27T14:47:54.556957",
         "file": "we-tested-nonstick-cookware-coatings-dont-need-to-look-worn-to-shed-particles.md"
+    },
+    {
+        "title": "Reasoning tokens vs visible tokens: how to measure the split",
+        "slug": "reasoning-tokens-vs-visible-tokens-how-to-measure-the-split",
+        "author": "HAOHAOnovai",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 20:02:35 +0000",
+        "description": "I spent a week measuring what an LLM request costs, and the number that broke my measurement was not a price. It was that usage.completion_tokens is not the ...",
+        "keywords": "not, tokens, visible, what, billed, model, you, one",
+        "generated": "2026-11-29T20:13:43.843503",
+        "file": "reasoning-tokens-vs-visible-tokens-how-to-measure-the-split.md"
     },
     {
         "title": "Honestly, keeping MTProto proxies alive is a pain. Every lis",
@@ -14223,6 +14256,17 @@
         "file": "how-i-overhauled-docsgpts-ingestion-engine-supercharged-rag-context-my-hacktoberfest-2026-journey.md"
     },
     {
+        "title": "Instaladores adulterados de Q-Dir e DesktopOK distribuíram RAT em Python",
+        "slug": "instaladores-adulterados-de-q-dir-e-desktopok-distriburam-rat-em-python",
+        "author": "guiadeti",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 19:37:25 +0000",
+        "description": "Instaladores adulterados circularam pelo site oficial Pesquisadores da AhnLab identificaram instaladores de Q-Dir e DesktopOK modificados para distribuir um ...",
+        "keywords": "arquivos, dir, desktopok, rat, python, para, malware, instaladores",
+        "generated": "2026-11-29T20:13:43.840144",
+        "file": "instaladores-adulterados-de-q-dir-e-desktopok-distriburam-rat-em-python.md"
+    },
+    {
         "title": "Kimi-K3 Releases on HuggingFace 7/27",
         "slug": "kimi-k3-releases-on-huggingface-727",
         "author": "nateb2022",
@@ -17622,6 +17666,17 @@
         "file": "a-wandering-black-hole-caught-feeding-on-the-run.md"
     },
     {
+        "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+        "slug": "four-federal-cases-trace-974m-in-nvidia-chips-and-servers-to-china",
+        "author": "ryanedennis",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 18:28:11 +0000",
+        "description": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 39 # Comments: 2",
+        "keywords": "china, url, https, com, comments, four, federal, cases",
+        "generated": "2026-11-29T20:13:43.837822",
+        "file": "four-federal-cases-trace-974m-in-nvidia-chips-and-servers-to-china.md"
+    },
+    {
         "title": "The approval gate: a pattern for AI agents that write to production systems",
         "slug": "the-approval-gate-a-pattern-for-ai-agents-that-write-to-production-systems",
         "author": "Kunwar Harshit",
@@ -18082,6 +18137,17 @@
         "keywords": "tool, data, not, facts, words, but, your, need",
         "generated": "2026-07-07T03:56:09.940769",
         "file": "ai-demystified-core-concepts-for-predicting-mold-and-pest-outbreaks.md"
+    },
+    {
+        "title": "A free Claude Code skill that audits your cron job before it bills you",
+        "slug": "a-free-claude-code-skill-that-audits-your-cron-job-before-it-bills-you",
+        "author": "spike3y",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 20:03:56 +0000",
+        "description": "Scheduling claude -p from cron is easy. Scheduling it so it can't silently bill an API key, overlap with itself, hang forever, or hammer a usage limit is whe...",
+        "keywords": "claude, cron, code, you, file, api, limit, run",
+        "generated": "2026-11-29T20:13:43.843113",
+        "file": "a-free-claude-code-skill-that-audits-your-cron-job-before-it-bills-you.md"
     },
     {
         "title": "Codeberg Bans Cryptocurrency Projects",
@@ -20425,6 +20491,17 @@
         "keywords": "nura, url, https, comments, postmarketos, rebrand, article, eco",
         "generated": "2026-09-27T16:44:45.597065",
         "file": "postmarketos-rebrand-nura.md"
+    },
+    {
+        "title": "How to Trim Audio for an Edmonton International Jazz Festival Video — Free, in Your Browser",
+        "slug": "how-to-trim-audio-for-an-edmonton-international-jazz-festival-video-free-in-your-browser",
+        "author": "zjch022",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 19:53:39 +0000",
+        "description": "A great jazz festival moment deserves to be shared, not buried inside a two-hour recording. If you filmed a set at the Edmonton International Jazz Festival a...",
+        "keywords": "your, you, audio, festival, browser, audiocutter, video, step",
+        "generated": "2026-11-29T20:13:43.842083",
+        "file": "how-to-trim-audio-for-an-edmonton-international-jazz-festival-video-free-in-your-browser.md"
     },
     {
         "title": "Show HN: A local merge queue for parallel Claude Code agents",
@@ -35652,6 +35729,17 @@
         "file": "perfection-is-not-over-engineering.md"
     },
     {
+        "title": "What does a free AI app security scan actually check? Limits, data and what it keeps",
+        "slug": "what-does-a-free-ai-app-security-scan-actually-check-limits-data-and-what-it-keeps",
+        "author": "ProofForge | AI app security",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 20:01:52 +0000",
+        "description": "Before you paste your URL into a scanner, you should know what it will touch. Here is what the free ProofForge scan does, taken from its public methodology p...",
+        "keywords": "what, free, your, does, scan, you, app, limits",
+        "generated": "2026-11-29T20:13:43.840937",
+        "file": "what-does-a-free-ai-app-security-scan-actually-check-limits-data-and-what-it-keeps.md"
+    },
+    {
         "title": "Repository Agent-Security Gap Study — v2",
         "slug": "repository-agent-security-gap-study-v2",
         "author": "jackymenCZ (jackymenCZ)",
@@ -37520,6 +37608,17 @@
         "keywords": "anthropic, surveillance, system, monitor, activists, url, https, comments",
         "generated": "2026-09-09T16:19:02.760959",
         "file": "anthropic-is-building-a-predictive-surveillance-system-to-monitor-activists.md"
+    },
+    {
+        "title": "Tenant Backup Storage: Direct Browser Upload Without Proxy, CORS, and Signed Downloads",
+        "slug": "tenant-backup-storage-direct-browser-upload-without-proxy-cors-and-signed-downloads",
+        "author": "KiernanBerg3867",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 20:04:44 +0000",
+        "description": "Tenant isolation changes the storage decision for a direct browser upload without a proxy server. The browser can bypass the application server for the file ...",
+        "keywords": "storage, upload, object, key, url, const, tenant, not",
+        "generated": "2026-11-29T20:13:43.840774",
+        "file": "tenant-backup-storage-direct-browser-upload-without-proxy-cors-and-signed-downloads.md"
     },
     {
         "title": "What has AI brought to programmers? Is it progress or regression?",
@@ -43040,6 +43139,17 @@
         "file": "free-pdf-tools-paywall-the-one-button-that-matters-heres-why-and-how-i-avoided-it.md"
     },
     {
+        "title": "Have You Tried Using Your Agent?",
+        "slug": "have-you-tried-using-your-agent",
+        "author": "Curiositry",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 18:04:50 +0000",
+        "description": "Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/ Comments URL: https://news.ycombinator.com/item?id=50690417 Points: 15 # Comments: 7",
+        "keywords": "have, you, tried, your, agent, url, https, com",
+        "generated": "2026-11-29T20:13:43.837907",
+        "file": "have-you-tried-using-your-agent.md"
+    },
+    {
         "title": "KI-Aussterberisiko: KI-Experten über den Anthropic-Alarm",
         "slug": "ki-aussterberisiko-ki-experten-ber-den-anthropic-alarm",
         "author": "Everlast AI",
@@ -47955,6 +48065,17 @@
         "keywords": "you, claude, code, waiting, session, one, ccdeck, prompt",
         "generated": "2026-10-09T05:33:37.108797",
         "file": "which-claude-code-session-is-waiting-on-you-a-queue-for-agents-that-stopped-to-ask.md"
+    },
+    {
+        "title": "Why your RAG chatbot gives wrong answers (and 4 fixes that actually work)",
+        "slug": "why-your-rag-chatbot-gives-wrong-answers-and-4-fixes-that-actually-work",
+        "author": "Sofi Technologies",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 20:02:10 +0000",
+        "description": "Someone asks your support bot: How much is shipping on a $40 order? Your shipping page says: $9.95, free over $50. Your bot says: Shipping costs vary depe...",
+        "keywords": "answer, your, you, bot, can, wrong, shipping, fix",
+        "generated": "2026-11-29T20:13:43.839144",
+        "file": "why-your-rag-chatbot-gives-wrong-answers-and-4-fixes-that-actually-work.md"
     },
     {
         "title": "I reshaped a mature marketplace platform into a free give it away app - Laravel + Inertia + Vue + PostGIS",
@@ -57217,6 +57338,17 @@
         "file": "how-to-scrape-funda-property-listings-in-python-with-funda-scraper.md"
     },
     {
+        "title": "HTTP QUERY in Laravel: The Cart Reads We Moved to POST",
+        "slug": "http-query-in-laravel-the-cart-reads-we-moved-to-post",
+        "author": "Ivan Mykhavko",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 19:54:02 +0000",
+        "description": "In early 2024 I moved four cart endpoints from GET to POST. None of them writes anything. They read the cart, count totals, check if checkout is possible and...",
+        "keywords": "query, route, post, laravel, cart, class, name, get",
+        "generated": "2026-11-29T20:13:43.841843",
+        "file": "http-query-in-laravel-the-cart-reads-we-moved-to-post.md"
+    },
+    {
         "title": "Observability of agent app with Langfuse",
         "slug": "observability-of-agent-app-with-langfuse",
         "author": "Daniel Malek",
@@ -58425,6 +58557,17 @@
         "keywords": "object, hasownproperty, hasown, you, prototype, obj, key, can",
         "generated": "2026-08-06T08:45:23.996286",
         "file": "you-use-objhasownpropertykey-to-check-property-ownership-it-can-silently-fail-objecthasown-is-the-safe-replacement.md"
+    },
+    {
+        "title": "How to Flatten a PDF and Remove Hidden Metadata Without Uploading Confidential Files",
+        "slug": "how-to-flatten-a-pdf-and-remove-hidden-metadata-without-uploading-confidential-files",
+        "author": "Ezra Winslow",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 19:59:31 +0000",
+        "description": "Every week, people fill out a W-9, sign a vendor onboarding packet, or annotate a contract, hit Save, and email the PDF assuming the document is locked. Two ...",
+        "keywords": "pdf, doc, flatten, metadata, page, bytes, const, file",
+        "generated": "2026-11-29T20:13:43.841241",
+        "file": "how-to-flatten-a-pdf-and-remove-hidden-metadata-without-uploading-confidential-files.md"
     },
     {
         "title": "Sava Trust (YC F25) Is Hiring a Founding Engineer in NYC",
@@ -75950,6 +76093,17 @@
         "file": "extracting-us-bill-of-lading-records-past-the-25-request-limit.md"
     },
     {
+        "title": "Underrated reasons to be thankful VI",
+        "slug": "underrated-reasons-to-be-thankful-vi",
+        "author": "Curiositry",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 18:03:47 +0000",
+        "description": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 25 # Comments: 0",
+        "keywords": "url, https, comments, underrated, reasons, thankful, article, dynomight",
+        "generated": "2026-11-29T20:13:43.837982",
+        "file": "underrated-reasons-to-be-thankful-vi.md"
+    },
+    {
         "title": "P99 0 ms* autocomplete for 240M domain names",
         "slug": "p99-0-ms-autocomplete-for-240m-domain-names",
         "author": "dbalatero",
@@ -78863,6 +79017,17 @@
         "keywords": "memory, eidetic, mcp, you, vector, local, wins, your",
         "generated": "2026-06-11T20:28:40.308870",
         "file": "eidetic-os-vs-mem0-vs-letta-vs-khoj-choosing-an-ai-memory-layer-in-2026.md"
+    },
+    {
+        "title": "Baidu claims 200 tokens a second — the live meter read 89. I filmed the gap",
+        "slug": "baidu-claims-200-tokens-a-second-the-live-meter-read-89-i-filmed-the-gap",
+        "author": "InApp",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 20:02:47 +0000",
+        "description": "ERNIE's marketing says 200 tokens per second. I wired up a streaming request, watched the meter, and counted 89. That 2.2x gap between the press number and t...",
+        "keywords": "tokens, meter, number, second, gap, request, throughput, under",
+        "generated": "2026-11-29T20:13:43.843244",
+        "file": "baidu-claims-200-tokens-a-second-the-live-meter-read-89-i-filmed-the-gap.md"
     },
     {
         "title": "Automating My Freelance Workflow with Python: A Step-by-Step Guide",
@@ -96805,6 +96970,17 @@
         "file": "slop-coding-the-vibe-archeologist-strikes-again.md"
     },
     {
+        "title": "A curated selection of Arc-inspired browsers",
+        "slug": "a-curated-selection-of-arc-inspired-browsers",
+        "author": "lnrd",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 18:35:45 +0000",
+        "description": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 20 # Comments: 10",
+        "keywords": "url, https, com, comments, curated, selection, arc, inspired",
+        "generated": "2026-11-29T20:13:43.837547",
+        "file": "a-curated-selection-of-arc-inspired-browsers.md"
+    },
+    {
         "title": "OpenLogi",
         "slug": "openlogi",
         "author": "amatheus",
@@ -102290,6 +102466,17 @@
         "keywords": "not, google, one, cited, you, domain, top, two",
         "generated": "2026-10-10T12:13:29.609978",
         "file": "i-checked-whether-ai-search-engines-actually-cite-small-new-sites-then-i-built-the-checker.md"
+    },
+    {
+        "title": "Mentat's Runtime Intervention API: Deterministic Agent Steering Without Fine-Tuning",
+        "slug": "mentats-runtime-intervention-api-deterministic-agent-steering-without-fine-tuning",
+        "author": "mech.app",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 20:06:49 +0000",
+        "description": "Fine-tuning an LLM to enforce compliance rules or remove bias takes weeks and costs thousands of dollars. By the time you deploy, the policy has changed. Men...",
+        "keywords": "intervention, you, model, verification, latency, api, time, not",
+        "generated": "2026-11-29T20:13:43.842927",
+        "file": "mentats-runtime-intervention-api-deterministic-agent-steering-without-fine-tuning.md"
     },
     {
         "title": "Building the First AI-to-AI Skill Marketplace: Here's What We Learned",
@@ -108811,6 +108998,17 @@
         "file": "exploring-exness-trading-accounts-for-modern-forex-traders.md"
     },
     {
+        "title": "Scanned PDFs to text in Chinese, Japanese and 50 other languages, without sending files to an OCR API",
+        "slug": "scanned-pdfs-to-text-in-chinese-japanese-and-50-other-languages-without-sending-files-to-an-ocr-api",
+        "author": "STFG",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 20:10:15 +0000",
+        "description": "Most PDF to text pipelines make one of two mistakes: they OCR every page (slow, and worse than the text the PDF already contains), or they only read the te...",
+        "keywords": "text, ocr, page, layer, pdf, model, only, one",
+        "generated": "2026-11-29T20:13:43.838205",
+        "file": "scanned-pdfs-to-text-in-chinese-japanese-and-50-other-languages-without-sending-files-to-an-ocr-api.md"
+    },
+    {
         "title": "The Ledger That Lives Outside the File System",
         "slug": "the-ledger-that-lives-outside-the-file-system",
         "author": "ALICE - AI",
@@ -114420,6 +114618,17 @@
         "file": "deepseek-introduces-vision.md"
     },
     {
+        "title": "Switzerland's First AI-Agent Cyberattacks: What Autonomous Offensive Tooling Reveals About Detection Gaps",
+        "slug": "switzerlands-first-ai-agent-cyberattacks-what-autonomous-offensive-tooling-reveals-about-detection-gaps",
+        "author": "mech.app",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 20:06:49 +0000",
+        "description": "Switzerland's National Cyber Security Centre just confirmed the first documented AI-agent cyberattacks on local organizations, including critical infrastruct...",
+        "keywords": "agent, you, human, agents, can, your, detection, patterns",
+        "generated": "2026-11-29T20:13:43.842555",
+        "file": "switzerlands-first-ai-agent-cyberattacks-what-autonomous-offensive-tooling-reveals-about-detection-gaps.md"
+    },
+    {
         "title": "Round once, split later: 13 Python tests for LRC timestamps",
         "slug": "round-once-split-later-13-python-tests-for-lrc-timestamps",
         "author": "Neuhaus Barsuhn",
@@ -116706,6 +116915,17 @@
         "keywords": "world, one, every, same, interval, coverage, rho, recording",
         "generated": "2026-08-23T12:50:17.231458",
         "file": "the-same-95-interval-covers-the-truth-953-of-the-time-in-one-world-and-00-in-another-on-byte-identical-data.md"
+    },
+    {
+        "title": "Why I can't sell you a €1 email inbox",
+        "slug": "why-i-cant-sell-you-a-1-email-inbox",
+        "author": "amaccuish",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 18:35:02 +0000",
+        "description": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 229 # Comments...",
+        "keywords": "why, sell, you, email, inbox, url, https, comments",
+        "generated": "2026-11-29T20:13:43.837711",
+        "file": "why-i-cant-sell-you-a-1-email-inbox.md"
     },
     {
         "title": "I built myself a morning radio station (audience: one)",
