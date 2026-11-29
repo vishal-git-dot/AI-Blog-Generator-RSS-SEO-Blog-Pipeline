@@ -6,7 +6,7 @@ source: "devto_ai"
 published: "Sun, 29 Nov 2026 06:40:44 +0000"
 description: "Invite code: MRDEO9 Join Muse at https://muse.ai/join , then redeem this code in Settings within 48 hours of joining. We each get 1 billion Muse tokens. How ..."
 keywords: "code, muse, redeem, tokens, join, invite, within, hours"
-generated: "2026-11-29T06:45:08.110544"
+generated: "2026-11-29T06:48:17.639897"
 ---
 
 # Muse Invite Code MRDEO9: Redeem It Within 48 Hours for 1 Billion Tokens

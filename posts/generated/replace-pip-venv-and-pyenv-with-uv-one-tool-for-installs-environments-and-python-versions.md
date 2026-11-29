@@ -6,7 +6,7 @@ source: "devto_python"
 published: "Sun, 29 Nov 2026 06:17:24 +0000"
 description: "Setting up a Python project usually means three tools. pyenv picks the interpreter. venv creates the isolated environment. pip installs the packages. Add pip..."
 keywords: "python, you, install, pip, project, run, add, venv"
-generated: "2026-11-29T06:45:08.107367"
+generated: "2026-11-29T06:48:17.638088"
 ---
 
 # Replace pip, venv and pyenv with uv: One Tool for Installs, Environments and Python Versions

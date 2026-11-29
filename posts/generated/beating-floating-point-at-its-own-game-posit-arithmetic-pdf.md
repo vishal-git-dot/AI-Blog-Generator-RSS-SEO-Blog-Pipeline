@@ -6,7 +6,7 @@ source: "hackernews"
 published: "Sun, 29 Nov 2026 05:43:28 +0000"
 description: "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 16 # Comments: 2"
 keywords: "pdf, url, comments, beating, floating, point, its, own"
-generated: "2026-11-29T06:45:08.106333"
+generated: "2026-11-29T06:48:17.636501"
 ---
 
 # Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]

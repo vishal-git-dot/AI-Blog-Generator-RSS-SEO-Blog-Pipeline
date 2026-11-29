@@ -2,11 +2,11 @@
 title: "Model an AI receptionist's monthly bill in 40 lines of Python (per-minute vs per-caller vs per-call pricing)"
 slug: "model-an-ai-receptionists-monthly-bill-in-40-lines-of-python-per-minute-vs-per-caller-vs-per-call-pricing"
 author: "Sushil Barwal"
-source: "devto_ai"
+source: "devto_python"
 published: "Sun, 29 Nov 2026 06:40:40 +0000"
 description: "Every AI receptionist quote I see from a small business comes with a different unit. One vendor bills per minute of talk time, another per call , another per..."
 keywords: "calls, per, call, custom, receptionist, cost, minute, your"
-generated: "2026-11-29T06:45:08.110859"
+generated: "2026-11-29T06:48:17.637618"
 ---
 
 # Model an AI receptionist's monthly bill in 40 lines of Python (per-minute vs per-caller vs per-call pricing)

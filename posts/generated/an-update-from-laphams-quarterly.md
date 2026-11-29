@@ -6,7 +6,7 @@ source: "hackernews"
 published: "Sun, 29 Nov 2026 05:08:56 +0000"
 description: "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points:..."
 keywords: "url, https, com, comments, update, lapham, quarterly, article"
-generated: "2026-11-29T06:45:08.106567"
+generated: "2026-11-29T06:48:17.636754"
 ---
 
 # An Update from Lapham's Quarterly

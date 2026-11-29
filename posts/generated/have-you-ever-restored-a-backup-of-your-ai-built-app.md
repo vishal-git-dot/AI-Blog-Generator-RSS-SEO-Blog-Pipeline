@@ -2,11 +2,11 @@
 title: "Have you ever restored a backup of your AI-built app"
 slug: "have-you-ever-restored-a-backup-of-your-ai-built-app"
 author: "ProofForge | AI app security"
-source: "devto_ai"
+source: "devto_webdev"
 published: "Sun, 29 Nov 2026 06:38:32 +0000"
 description: "Your AI-built app has been live for three months. One day a bad migration wipes a table, or someone deletes the wrong project in your database dashboard. You..."
 keywords: "your, backups, you, database, backup, app, one, restore"
-generated: "2026-11-29T06:45:08.111056"
+generated: "2026-11-29T06:48:17.639514"
 ---
 
 # Have you ever restored a backup of your AI-built app

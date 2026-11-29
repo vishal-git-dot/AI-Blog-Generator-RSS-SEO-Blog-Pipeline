@@ -6,7 +6,7 @@ source: "devto_ai"
 published: "Sun, 29 Nov 2026 06:34:21 +0000"
 description: "Most face-swap checks look at the big geometry: jaw width, eye spacing, whether the head angle matches. Those are the things a model is good at. The things i..."
 keywords: "face, not, swap, marks, mole, model, patch, source"
-generated: "2026-11-29T06:45:08.111611"
+generated: "2026-11-29T06:48:17.640560"
 ---
 
 # Moles, freckles and scars: the identity marks a face swap quietly deletes

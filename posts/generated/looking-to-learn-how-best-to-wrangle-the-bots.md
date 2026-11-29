@@ -6,7 +6,7 @@ source: "devto_python"
 published: "Sun, 29 Nov 2026 06:07:29 +0000"
 description: "I am looking to learn both how to use LLMs but also learn some languages to better get correct code from them without a lot of tech debt and hallucinations. ..."
 keywords: "learn, looking, how, get, would, python, best, wrangle"
-generated: "2026-11-29T06:45:08.107926"
+generated: "2026-11-29T06:48:17.638663"
 ---
 
 # Looking to learn how best to wrangle the bots.

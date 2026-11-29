@@ -6,7 +6,7 @@ source: "devto_python"
 published: "Sun, 29 Nov 2026 06:13:36 +0000"
 description: "Originally published on CodingCush . Django is a free, open source web framework written in Python that helps you build websites quickly. You write Python co..."
 keywords: "django, you, python, admin, one, page, can, not"
-generated: "2026-11-29T06:45:08.107819"
+generated: "2026-11-29T06:48:17.638540"
 ---
 
 # What Is Django? Explained Simply for Beginners

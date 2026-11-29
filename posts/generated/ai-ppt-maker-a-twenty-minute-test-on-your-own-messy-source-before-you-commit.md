@@ -6,7 +6,7 @@ source: "devto_ai"
 published: "Sun, 29 Nov 2026 06:34:56 +0000"
 description: "Every AI PPT maker looks good on its own demo page. The demo uses a topic chosen to flatter the tool and a layout chosen to look clean. What you actually nee..."
 keywords: "you, test, tool, before, your, page, what, plan"
-generated: "2026-11-29T06:45:08.111394"
+generated: "2026-11-29T06:48:17.640267"
 ---
 
 # AI PPT Maker: A Twenty-Minute Test on Your Own Messy Source Before You Commit

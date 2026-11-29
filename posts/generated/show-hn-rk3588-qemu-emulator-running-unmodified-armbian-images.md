@@ -6,7 +6,7 @@ source: "hackernews"
 published: "Sun, 29 Nov 2026 04:52:21 +0000"
 description: "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 16 # Comments: 3"
 keywords: "url, https, com, comments, show, qemu, emulator, running"
-generated: "2026-11-29T06:45:08.106638"
+generated: "2026-11-29T06:48:17.636881"
 ---
 
 # Show HN: RK3588 QEMU emulator running unmodified Armbian images

@@ -6,7 +6,7 @@ source: "hackernews"
 published: "Sun, 29 Nov 2026 04:07:39 +0000"
 description: "I bought Devin last month mainly to use the free model. I built a usage-router skill that sends work to the cheapest suitable model so I could take full adva..."
 keywords: "model, work, free, swe, comments, show, interactive, benchmarks"
-generated: "2026-11-29T06:45:08.106810"
+generated: "2026-11-29T06:48:17.637017"
 ---
 
 # Show HN: Interactive model benchmarks from routing real development work

@@ -6,7 +6,7 @@ source: "hackernews"
 published: "Sun, 29 Nov 2026 05:35:06 +0000"
 description: "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html Comments URL: https://news.ycombinator.com/item?id=50685..."
 keywords: "schneier, recent, outages, have, economic, causes, url, https"
-generated: "2026-11-29T06:45:08.106488"
+generated: "2026-11-29T06:48:17.636639"
 ---
 
 # Schneier: Recent outages have economic causes
