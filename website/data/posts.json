@@ -2310,6 +2310,17 @@
         "file": "day-2-of-building-an-ai-agent-that-controls-a-phone-repo-is-live-first-script-is-working-gemma-4-adb-python-no-cloud-no-api-keys-just-a-phone-that-understands-commands-and-executes-them-githubcomdexter2344phone-agent.md"
     },
     {
+        "title": "Replace pip, venv and pyenv with uv: One Tool for Installs, Environments and Python Versions",
+        "slug": "replace-pip-venv-and-pyenv-with-uv-one-tool-for-installs-environments-and-python-versions",
+        "author": "Pradeep Kumar",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 06:17:24 +0000",
+        "description": "Setting up a Python project usually means three tools. pyenv picks the interpreter. venv creates the isolated environment. pip installs the packages. Add pip...",
+        "keywords": "python, you, install, pip, project, run, add, venv",
+        "generated": "2026-11-29T06:45:08.107367",
+        "file": "replace-pip-venv-and-pyenv-with-uv-one-tool-for-installs-environments-and-python-versions.md"
+    },
+    {
         "title": "100 KB for a photo of a document: keeping the small print readable",
         "slug": "100-kb-for-a-photo-of-a-document-keeping-the-small-print-readable",
         "author": "Anuj Kabra",
@@ -5113,6 +5124,17 @@
         "keywords": "apache, you, contributions, icla, small, project, can, not",
         "generated": "2026-08-28T22:02:34.847092",
         "file": "can-i-still-contribute-to-apache-projects-without-signing-a-contributor-agreement.md"
+    },
+    {
+        "title": "Moles, freckles and scars: the identity marks a face swap quietly deletes",
+        "slug": "moles-freckles-and-scars-the-identity-marks-a-face-swap-quietly-deletes",
+        "author": "FaceSwapAI",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 06:34:21 +0000",
+        "description": "Most face-swap checks look at the big geometry: jaw width, eye spacing, whether the head angle matches. Those are the things a model is good at. The things i...",
+        "keywords": "face, not, swap, marks, mole, model, patch, source",
+        "generated": "2026-11-29T06:45:08.111611",
+        "file": "moles-freckles-and-scars-the-identity-marks-a-face-swap-quietly-deletes.md"
     },
     {
         "title": "dbt Was Not Designed for Multi-Tenant SaaS. Here's How I Made It Work.",
@@ -8611,6 +8633,17 @@
         "keywords": "you, now, one, order, column, not, row, two",
         "generated": "2026-09-03T16:11:07.914402",
         "file": "polars-20-will-silently-reorder-your-rows-what-to-check-before-you-upgrade.md"
+    },
+    {
+        "title": "Resize an Image to a Specific KB Size for Online Forms",
+        "slug": "resize-an-image-to-a-specific-kb-size-for-online-forms",
+        "author": "ImageResizeinKB",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 06:32:41 +0000",
+        "description": "Uploading a photograph to an online application should be a simple task. However, it can become frustrating when a website specifies a strict image file-size...",
+        "keywords": "image, size, file, application, can, you, format, online",
+        "generated": "2026-11-29T06:45:08.110454",
+        "file": "resize-an-image-to-a-specific-kb-size-for-online-forms.md"
     },
     {
         "title": "Render's free tier doesn't cover background workers",
@@ -13178,6 +13211,17 @@
         "file": "paws-potjie-a-south-african-comfort-kitchen-for-the-whole-pack.md"
     },
     {
+        "title": "Muse Invite Code MRDEO9: Redeem It Within 48 Hours for 1 Billion Tokens",
+        "slug": "muse-invite-code-mrdeo9-redeem-it-within-48-hours-for-1-billion-tokens",
+        "author": "Ishaq Taha",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 06:40:44 +0000",
+        "description": "Invite code: MRDEO9 Join Muse at https://muse.ai/join , then redeem this code in Settings within 48 hours of joining. We each get 1 billion Muse tokens. How ...",
+        "keywords": "code, muse, redeem, tokens, join, invite, within, hours",
+        "generated": "2026-11-29T06:45:08.110544",
+        "file": "muse-invite-code-mrdeo9-redeem-it-within-48-hours-for-1-billion-tokens.md"
+    },
+    {
         "title": "Everything You Need to Know About Debt Management",
         "slug": "everything-you-need-to-know-about-debt-management",
         "author": "MNS Credit Management Group",
@@ -17092,6 +17136,17 @@
         "keywords": "open, protocol, orders, suppliers, comments, show, pharmacy, supplier",
         "generated": "2026-11-13T05:58:50.737865",
         "file": "show-hn-pharma2a-an-open-protocol-for-pharmacy-to-supplier-orders-on-a2a.md"
+    },
+    {
+        "title": "Supabase CLI 3.4.0: new projects get config.jsonc, not config.toml",
+        "slug": "supabase-cli-340-new-projects-get-configjsonc-not-configtoml",
+        "author": "Eric Culus",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 06:33:18 +0000",
+        "description": "Since Supabase CLI v3.4.0 , released on 24 November 2026, supabase init creates supabase/config.jsonc for new projects instead of supabase/config.toml . Same...",
+        "keywords": "config, supabase, toml, cli, jsonc, projects, file, agent",
+        "generated": "2026-11-29T06:45:08.110190",
+        "file": "supabase-cli-340-new-projects-get-configjsonc-not-configtoml.md"
     },
     {
         "title": "Ultimate AI resource guide 2026",
@@ -25619,6 +25674,17 @@
         "file": "affordable-2000-crypto-loans-in-usa-with-secure-processing.md"
     },
     {
+        "title": "An Update from Lapham's Quarterly",
+        "slug": "an-update-from-laphams-quarterly",
+        "author": "m-hodges",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 05:08:56 +0000",
+        "description": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points:...",
+        "keywords": "url, https, com, comments, update, lapham, quarterly, article",
+        "generated": "2026-11-29T06:45:08.106567",
+        "file": "an-update-from-laphams-quarterly.md"
+    },
+    {
         "title": "Middleware is not your auth layer (a Next.js footgun I keep finding)",
         "slug": "middleware-is-not-your-auth-layer-a-nextjs-footgun-i-keep-finding",
         "author": "Somnath Khadanga",
@@ -26343,6 +26409,17 @@
         "keywords": "https, com, comments, homa, end, tcp, clusters, video",
         "generated": "2026-10-04T21:07:13.177701",
         "file": "homa-the-end-of-tcp-for-ai-clusters-video.md"
+    },
+    {
+        "title": "AI PPT Maker: A Twenty-Minute Test on Your Own Messy Source Before You Commit",
+        "slug": "ai-ppt-maker-a-twenty-minute-test-on-your-own-messy-source-before-you-commit",
+        "author": "Jay",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 06:34:56 +0000",
+        "description": "Every AI PPT maker looks good on its own demo page. The demo uses a topic chosen to flatter the tool and a layout chosen to look clean. What you actually nee...",
+        "keywords": "you, test, tool, before, your, page, what, plan",
+        "generated": "2026-11-29T06:45:08.111394",
+        "file": "ai-ppt-maker-a-twenty-minute-test-on-your-own-messy-source-before-you-commit.md"
     },
     {
         "title": "Why Better Potato Harvests Always Begin with Better Seeds",
@@ -34640,6 +34717,17 @@
         "file": "claim-checker-a-slower-safer-first-pass-on-claims-with-gemma.md"
     },
     {
+        "title": "Show HN: Interactive model benchmarks from routing real development work",
+        "slug": "show-hn-interactive-model-benchmarks-from-routing-real-development-work",
+        "author": "vedmed",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 04:07:39 +0000",
+        "description": "I bought Devin last month mainly to use the free model. I built a usage-router skill that sends work to the cheapest suitable model so I could take full adva...",
+        "keywords": "model, work, free, swe, comments, show, interactive, benchmarks",
+        "generated": "2026-11-29T06:45:08.106810",
+        "file": "show-hn-interactive-model-benchmarks-from-routing-real-development-work.md"
+    },
+    {
         "title": "How I gave a self-hosted AI agent long-term memory, without a vector database",
         "slug": "how-i-gave-a-self-hosted-ai-agent-long-term-memory-without-a-vector-database",
         "author": "HemantAcharya",
@@ -35507,6 +35595,17 @@
         "keywords": "gpt, output, flash, model, deepseek, what, you, more",
         "generated": "2026-06-25T09:33:20.210029",
         "file": "china-ai-vs-us-ai-a-freelance-devs-honest-bill-by-bill-comparison.md"
+    },
+    {
+        "title": "What Is Django? Explained Simply for Beginners",
+        "slug": "what-is-django-explained-simply-for-beginners",
+        "author": "Lavkush Kumar",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 06:13:36 +0000",
+        "description": "Originally published on CodingCush . Django is a free, open source web framework written in Python that helps you build websites quickly. You write Python co...",
+        "keywords": "django, you, python, admin, one, page, can, not",
+        "generated": "2026-11-29T06:45:08.107819",
+        "file": "what-is-django-explained-simply-for-beginners.md"
     },
     {
         "title": "Full-stack auth in Go and React: email + password with Limen",
@@ -56029,6 +56128,17 @@
         "file": "threadmoth-a-deterministic-source-preserving-mutation-boundary-for-ai-coding-agents.md"
     },
     {
+        "title": "Have you ever restored a backup of your AI-built app",
+        "slug": "have-you-ever-restored-a-backup-of-your-ai-built-app",
+        "author": "ProofForge | AI app security",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 06:38:32 +0000",
+        "description": "Your AI-built app has been live for three months. One day a bad migration wipes a table, or someone deletes the wrong project in your database dashboard. You...",
+        "keywords": "your, backups, you, database, backup, app, one, restore",
+        "generated": "2026-11-29T06:45:08.111056",
+        "file": "have-you-ever-restored-a-backup-of-your-ai-built-app.md"
+    },
+    {
         "title": "Tesla 'Cannot Guarantee' Roadster Reservation Holders Will Ever Get a Car",
         "slug": "tesla-cannot-guarantee-roadster-reservation-holders-will-ever-get-a-car",
         "author": "healsdata",
@@ -60235,6 +60345,17 @@
         "file": "octane-reacts-programming-model-compiled.md"
     },
     {
+        "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+        "slug": "beating-floating-point-at-its-own-game-posit-arithmetic-pdf",
+        "author": "xenophonf",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 05:43:28 +0000",
+        "description": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 16 # Comments: 2",
+        "keywords": "pdf, url, comments, beating, floating, point, its, own",
+        "generated": "2026-11-29T06:45:08.106333",
+        "file": "beating-floating-point-at-its-own-game-posit-arithmetic-pdf.md"
+    },
+    {
         "title": "A 5th stage game",
         "slug": "a-5th-stage-game",
         "author": "Ando",
@@ -63775,6 +63896,17 @@
         "keywords": "slack, webhook, json, trigger, name, type, text, workflow",
         "generated": "2026-06-26T19:58:27.780905",
         "file": "how-to-send-slack-notifications-with-n8n-free-workflow-json-no-code-needed.md"
+    },
+    {
+        "title": "Model an AI receptionist's monthly bill in 40 lines of Python (per-minute vs per-caller vs per-call pricing)",
+        "slug": "model-an-ai-receptionists-monthly-bill-in-40-lines-of-python-per-minute-vs-per-caller-vs-per-call-pricing",
+        "author": "Sushil Barwal",
+        "source": "devto_ai",
+        "published": "Sun, 29 Nov 2026 06:40:40 +0000",
+        "description": "Every AI receptionist quote I see from a small business comes with a different unit. One vendor bills per minute of talk time, another per call , another per...",
+        "keywords": "calls, per, call, custom, receptionist, cost, minute, your",
+        "generated": "2026-11-29T06:45:08.110859",
+        "file": "model-an-ai-receptionists-monthly-bill-in-40-lines-of-python-per-minute-vs-per-caller-vs-per-call-pricing.md"
     },
     {
         "title": "One in ten people are older than 65. Three in four live under a leader who is",
@@ -70069,6 +70201,17 @@
         "file": "turning-coding-practice-into-real-time-1v1-pvp-duels.md"
     },
     {
+        "title": "A Unit of Work for SQLAlchemy 2.1: One Commit per Use Case, a Fake for pytest",
+        "slug": "a-unit-of-work-for-sqlalchemy-21-one-commit-per-use-case-a-fake-for-pytest",
+        "author": "Gabriel Anhaia",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 06:01:27 +0000",
+        "description": "Book: Hexagonal Architecture in Python Companion code: hexagonal-python-examples — every listing from the book, free on GitHub My project: Hermes IDE | GitHu...",
+        "keywords": "self, none, def, import, order, session, sku, commit",
+        "generated": "2026-11-29T06:45:08.108749",
+        "file": "a-unit-of-work-for-sqlalchemy-21-one-commit-per-use-case-a-fake-for-pytest.md"
+    },
+    {
         "title": "📊 GitHub Trending — June 05, 2026",
         "slug": "github-trending-june-05-2026",
         "author": "Hong Phuc",
@@ -74168,6 +74311,17 @@
         "file": "cmo-automatizar-el-30-de-tu-trabajo-docente-con-ia-sin-ser-experto.md"
     },
     {
+        "title": "My three small sites have 2,307 referring domains. 899 of the top 900 are spam, and Google has not penalised any of them.",
+        "slug": "my-three-small-sites-have-2307-referring-domains-899-of-the-top-900-are-spam-and-google-has-not-penalised-any-of-them",
+        "author": "Ankit Gupta",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 06:33:29 +0000",
+        "description": "I run three small sites: AllSmartCalculators (finance, education and health calculators), 360 PlayZone (browser games that need no sign-up) and ResumeBanao (...",
+        "keywords": "sites, not, have, three, domains, google, pages, site",
+        "generated": "2026-11-29T06:45:08.109995",
+        "file": "my-three-small-sites-have-2307-referring-domains-899-of-the-top-900-are-spam-and-google-has-not-penalised-any-of-them.md"
+    },
+    {
         "title": "RISC-V Is Inevitable: State of the Union Keynote Argues",
         "slug": "risc-v-is-inevitable-state-of-the-union-keynote-argues",
         "author": "signa11",
@@ -76465,6 +76619,17 @@
         "keywords": "interrail, countries, over, weeks, url, https, comments, article",
         "generated": "2026-07-13T09:37:40.643328",
         "file": "interrail-6379km-and-13-countries-over-7-weeks.md"
+    },
+    {
+        "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+        "slug": "show-hn-rk3588-qemu-emulator-running-unmodified-armbian-images",
+        "author": "petabyt",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 04:52:21 +0000",
+        "description": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 16 # Comments: 3",
+        "keywords": "url, https, com, comments, show, qemu, emulator, running",
+        "generated": "2026-11-29T06:45:08.106638",
+        "file": "show-hn-rk3588-qemu-emulator-running-unmodified-armbian-images.md"
     },
     {
         "title": "Convergent evidence",
@@ -90007,6 +90172,17 @@
         "file": "my-ai-agent-keeps-a-list-of-how-it-fools-itself.md"
     },
     {
+        "title": "Looking to learn how best to wrangle the bots.",
+        "slug": "looking-to-learn-how-best-to-wrangle-the-bots",
+        "author": "demongoat",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 06:07:29 +0000",
+        "description": "I am looking to learn both how to use LLMs but also learn some languages to better get correct code from them without a lot of tech debt and hallucinations. ...",
+        "keywords": "learn, looking, how, get, would, python, best, wrangle",
+        "generated": "2026-11-29T06:45:08.107926",
+        "file": "looking-to-learn-how-best-to-wrangle-the-bots.md"
+    },
+    {
         "title": "GraphQL to TypeScript Types: Free Online GraphQL-to-TypeScript Converter — How-To Guide",
         "slug": "graphql-to-typescript-types-free-online-graphql-to-typescript-converter-how-to-guide",
         "author": "Layoff Atlas",
@@ -94143,6 +94319,17 @@
         "file": "longevity-science-2026-essential-closed-loop-care.md"
     },
     {
+        "title": "Build a Recursive JSON-to-TypeScript Interface Generator in 60 Lines (Zero Dependencies)",
+        "slug": "build-a-recursive-json-to-typescript-interface-generator-in-60-lines-zero-dependencies",
+        "author": "Omni Tools",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 06:34:10 +0000",
+        "description": "Every TypeScript developer has pasted an undocumented REST API payload into an editor and started manually typing interface ApiResponse { ... } . Most quick ...",
+        "keywords": "string, const, null, array, return, typescript, item, json",
+        "generated": "2026-11-29T06:45:08.109760",
+        "file": "build-a-recursive-json-to-typescript-interface-generator-in-60-lines-zero-dependencies.md"
+    },
+    {
         "title": "Human-in-the-loop is broken by default — here's the design that actually holds up",
         "slug": "human-in-the-loop-is-broken-by-default-heres-the-design-that-actually-holds-up",
         "author": "Vishal Kumar",
@@ -94218,6 +94405,17 @@
         "keywords": "floci, url, https, comments, locally, emulating, any, cloud",
         "generated": "2026-09-26T11:08:04.530728",
         "file": "floci-locally-emulating-any-cloud-service.md"
+    },
+    {
+        "title": "Weibo Trending Topics: How to Track China's Real-Time News",
+        "slug": "weibo-trending-topics-how-to-track-chinas-real-time-news",
+        "author": "loserrrrrrrrrrrc",
+        "source": "devto_python",
+        "published": "Sun, 29 Nov 2026 05:56:47 +0000",
+        "description": "Rank 7 is missing. The board came back as 0, 1, 2, 3, 4, 5, 6, 8, 9 … 30. Thirty rows, one hole, sitting in the most visible part of the top ten. I spent an ...",
+        "keywords": "rank, rows, you, get, pinned, word, not, item",
+        "generated": "2026-11-29T06:45:08.109167",
+        "file": "weibo-trending-topics-how-to-track-chinas-real-time-news.md"
     },
     {
         "title": "Deploy a full-stack Python app with MongoDB using CLI or MCP",
@@ -107172,6 +107370,17 @@
         "file": "rss-feed-best-practices-2022.md"
     },
     {
+        "title": "Schneier: Recent outages have economic causes",
+        "slug": "schneier-recent-outages-have-economic-causes",
+        "author": "Skyfall106",
+        "source": "hackernews",
+        "published": "Sun, 29 Nov 2026 05:35:06 +0000",
+        "description": "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html Comments URL: https://news.ycombinator.com/item?id=50685...",
+        "keywords": "schneier, recent, outages, have, economic, causes, url, https",
+        "generated": "2026-11-29T06:45:08.106488",
+        "file": "schneier-recent-outages-have-economic-causes.md"
+    },
+    {
         "title": "Launch HN: Traceforce (YC S26) – Company-wide security monitoring for AI apps",
         "slug": "launch-hn-traceforce-yc-s26-company-wide-security-monitoring-for-ai-apps",
         "author": "XiaHua",
@@ -108072,6 +108281,17 @@
         "keywords": "price, decimal, not, follower, trade, entry, data, order",
         "generated": "2026-10-19T22:10:53.096303",
         "file": "how-to-evaluate-a-copied-polymarket-trade-in-python.md"
+    },
+    {
+        "title": "How to Architect Full-Stack TypeScript Monorepos Without CI Bottlenecks",
+        "slug": "how-to-architect-full-stack-typescript-monorepos-without-ci-bottlenecks",
+        "author": "Rahul Dubey",
+        "source": "devto_webdev",
+        "published": "Sun, 29 Nov 2026 06:34:42 +0000",
+        "description": "Monorepos promise cohesive versioning, atomic commits, and effortless code reuse across services. In practice, most growing engineering teams experience the ...",
+        "keywords": "acme, cache, next, build, json, turborepo, import, package",
+        "generated": "2026-11-29T06:45:08.109451",
+        "file": "how-to-architect-full-stack-typescript-monorepos-without-ci-bottlenecks.md"
     },
     {
         "title": "ColdFusion Report Generation Pipeline: Scheduled PDF Exports Stored in S3 and Emailed on Demand",
