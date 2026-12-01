@@ -2453,6 +2453,17 @@
         "file": "images-26.md"
     },
     {
+        "title": "Browser Whisper: why the tiny model looped, what small fixed, and a 4x faster render with WebCodecs",
+        "slug": "browser-whisper-why-the-tiny-model-looped-what-small-fixed-and-a-4x-faster-render-with-webcodecs",
+        "author": "Waseem Khan",
+        "source": "devto_webdev",
+        "published": "Tue, 01 Dec 2026 01:26:05 +0000",
+        "description": "Disclosure: I build ClipTool ( https://freeclipmaker.com ), a free clip maker that runs entirely in the browser. These are measurements from building it, on ...",
+        "keywords": "whisper, not, real, model, what, browser, first, word",
+        "generated": "2026-12-01T01:34:44.735752",
+        "file": "browser-whisper-why-the-tiny-model-looped-what-small-fixed-and-a-4x-faster-render-with-webcodecs.md"
+    },
+    {
         "title": "How to Generate Accurate AI Content Without Hallucinations",
         "slug": "how-to-generate-accurate-ai-content-without-hallucinations",
         "author": "Riddhi Patel",
@@ -5423,6 +5434,17 @@
         "file": "when-someone-elses-system-rejects-you-without-a-reason-fixing-a-diagnostic-order-in-advance.md"
     },
     {
+        "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "slug": "galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lattices-pdf",
+        "author": "Skrillor",
+        "source": "hackernews",
+        "published": "Mon, 30 Nov 2026 23:00:42 +0000",
+        "description": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombi...",
+        "keywords": "quasi, polynomial, quantum, algorithms, lattices, pdf, url, https",
+        "generated": "2026-12-01T01:34:44.733474",
+        "file": "galactic-quasi-polynomial-quantum-algorithms-for-integral-and-module-lattices-pdf.md"
+    },
+    {
         "title": "Building Coroner with Kiro: Why Docker Exit Code 137 Is Not a Root Cause",
         "slug": "building-coroner-with-kiro-why-docker-exit-code-137-is-not-a-root-cause",
         "author": "Prabhakaran Jayaraman Masani",
@@ -7742,6 +7764,17 @@
         "keywords": "currency, one, price, app, page, which, two, only",
         "generated": "2026-11-01T12:58:37.045704",
         "file": "our-desktop-app-has-to-tell-us-which-price-it-showed-and-a-build-that-cannot-is-charged-20-instead-of-2499.md"
+    },
+    {
+        "title": "Two months before 30 April is not 2 March: booking-window date maths in vanilla JS",
+        "slug": "two-months-before-30-april-is-not-2-march-booking-window-date-maths-in-vanilla-js",
+        "author": "member_0fbab672",
+        "source": "devto_webdev",
+        "published": "Tue, 01 Dec 2026 01:05:56 +0000",
+        "description": "Some places in Japan only take bookings inside a rolling window. Saihoji, the Moss Temple in Kyoto, is one: online booking opens 2 months before your visit...",
+        "keywords": "date, utc, new, const, day, clamped, iso, before",
+        "generated": "2026-12-01T01:34:44.736798",
+        "file": "two-months-before-30-april-is-not-2-march-booking-window-date-maths-in-vanilla-js.md"
     },
     {
         "title": "My AI Assistant Did Not Love Getting a Second Opinion",
@@ -25289,6 +25322,17 @@
         "file": "top-best-recovery-agency-for-cryptocurrency.md"
     },
     {
+        "title": "AI Data Monitoring for Telecommunications in the UAE",
+        "slug": "ai-data-monitoring-for-telecommunications-in-the-uae",
+        "author": "Observeri Technologies",
+        "source": "devto_ai",
+        "published": "Tue, 01 Dec 2026 01:25:40 +0000",
+        "description": "Telecommunications operators in the UAE sit at the centre of the country's digital economy. They carry voice, data, and connectivity for households, business...",
+        "keywords": "data, monitoring, telecom, compliance, access, teams, risk, uae",
+        "generated": "2026-12-01T01:34:44.737864",
+        "file": "ai-data-monitoring-for-telecommunications-in-the-uae.md"
+    },
+    {
         "title": "AI Development, Automation and Data Intelligence Services for Saudi Businesses",
         "slug": "ai-development-automation-and-data-intelligence-services-for-saudi-businesses",
         "author": "Davin Mrak",
@@ -26806,6 +26850,17 @@
         "keywords": "you, context, python, conn, self, code, your, managers",
         "generated": "2026-09-05T20:09:44.292437",
         "file": "python-context-managers-the-complete-guide.md"
+    },
+    {
+        "title": "How to Trim Audio for a Jazz Festival Basel Video — Free, in Your Browser",
+        "slug": "how-to-trim-audio-for-a-jazz-festival-basel-video-free-in-your-browser",
+        "author": "zjch022",
+        "source": "devto_webdev",
+        "published": "Tue, 01 Dec 2026 01:22:42 +0000",
+        "description": "Jazz Festival Basel brings world-class jazz to concert halls across Basel every spring, and if you recorded a set on your phone you probably came home with a...",
+        "keywords": "your, you, browser, file, audiocutter, step, recording, trim",
+        "generated": "2026-12-01T01:34:44.735934",
+        "file": "how-to-trim-audio-for-a-jazz-festival-basel-video-free-in-your-browser.md"
     },
     {
         "title": "Zepto Scraper in Python: Category Listings, Prices and Stock",
@@ -30084,6 +30139,17 @@
         "keywords": "per, query, work, retrieval, why, chatbot, large, knowledge",
         "generated": "2026-06-24T14:43:41.341894",
         "file": "why-your-ai-chatbot-slows-down-on-large-knowledge-bases.md"
+    },
+    {
+        "title": "What number is this if they quote a payment or ask for an OTP? Parsing payment-claim fields in Python",
+        "slug": "what-number-is-this-if-they-quote-a-payment-or-ask-for-an-otp-parsing-payment-claim-fields-in-python",
+        "author": "Xianghua Feng",
+        "source": "devto_python",
+        "published": "Tue, 01 Dec 2026 01:24:29 +0000",
+        "description": "A text or an automated call that quotes a payment, names a merchant, or asks you to enter a one-time password is offering a tidy story about your money. What...",
+        "keywords": "not, payment, amount, merchant, number, otp, one, return",
+        "generated": "2026-12-01T01:34:44.734193",
+        "file": "what-number-is-this-if-they-quote-a-payment-or-ask-for-an-otp-parsing-payment-claim-fields-in-python.md"
     },
     {
         "title": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
@@ -33661,6 +33727,17 @@
         "file": "i-tested-every-chinese-ai-model-so-you-dont-have-to.md"
     },
     {
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+        "slug": "initial-assessment-of-anthropics-findings-on-lattice-cryptography-cirg",
+        "author": "nwcs",
+        "source": "hackernews",
+        "published": "Mon, 30 Nov 2026 22:55:32 +0000",
+        "description": "Article URL: https://cirg.org/statements/1/?dedupe Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 270 # Comments: 173",
+        "keywords": "cirg, url, https, comments, initial, assessment, anthropic, findings",
+        "generated": "2026-12-01T01:34:44.733655",
+        "file": "initial-assessment-of-anthropics-findings-on-lattice-cryptography-cirg.md"
+    },
+    {
         "title": "Chapter 51 — Secure AI Payments, Billing, Subscription Management & Financial Data Protection",
         "slug": "chapter-51-secure-ai-payments-billing-subscription-management-financial-data-protection",
         "author": "Black Shadow Team ©",
@@ -34759,6 +34836,17 @@
         "keywords": "approval, lab, report, approved, duplicate, patient, result, clinician",
         "generated": "2026-08-14T07:39:24.503534",
         "file": "cdss-optimizing-lab-approval-flow-in-documedic.md"
+    },
+    {
+        "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+        "slug": "advent-of-puzzles-an-advent-calendar-with-25-logic-puzzles",
+        "author": "ruslan5t",
+        "source": "hackernews",
+        "published": "Tue, 01 Dec 2026 00:01:11 +0000",
+        "description": "Article URL: https://adventofpuzzles.io/ Comments URL: https://news.ycombinator.com/item?id=50708657 Points: 28 # Comments: 9",
+        "keywords": "advent, puzzles, url, https, comments, calendar, logic, article",
+        "generated": "2026-12-01T01:34:44.733317",
+        "file": "advent-of-puzzles-an-advent-calendar-with-25-logic-puzzles.md"
     },
     {
         "title": "Hornet: A Local Coding Goal You Can Inspect, Pause, and Resume",
@@ -38576,6 +38664,17 @@
         "keywords": "you, how, know, just, need, like, way, start",
         "generated": "2026-07-20T09:25:08.140283",
         "file": "how-to-start-programming-2026.md"
+    },
+    {
+        "title": "How Origin IP Exposure Bypasses Your CDN and WAF",
+        "slug": "how-origin-ip-exposure-bypasses-your-cdn-and-waf",
+        "author": "Michael Lai",
+        "source": "devto_webdev",
+        "published": "Tue, 01 Dec 2026 01:14:13 +0000",
+        "description": "How Origin IP Exposure Bypasses Your CDN and WAF Disclosure: I work at SkyCloud Computing (騰雲運算). This is an English adaptation of our guide on origin IP exp...",
+        "keywords": "origin, cdn, you, can, your, not, public, only",
+        "generated": "2026-12-01T01:34:44.736542",
+        "file": "how-origin-ip-exposure-bypasses-your-cdn-and-waf.md"
     },
     {
         "title": "Let over Lambda–50 Years of Lisp",
@@ -48837,6 +48936,17 @@
         "file": "how-ai-agents-handle-uncertainty-and-incomplete-information.md"
     },
     {
+        "title": "A $35 Fee Prices Like a 5,322% Loan — the One-Line Calculation That Prices Any Overdraft",
+        "slug": "a-35-fee-prices-like-a-5322-loan-the-one-line-calculation-that-prices-any-overdraft",
+        "author": "Irshad Malik",
+        "source": "devto_python",
+        "published": "Tue, 01 Dec 2026 00:41:19 +0000",
+        "description": "Call it a fee and nobody does the division. Do the division, and the charge is the most expensive loan in the building. The morning the maths lands It is a T...",
+        "keywords": "fee, days, you, day, purchase, rate, one, loan",
+        "generated": "2026-12-01T01:34:44.735510",
+        "file": "a-35-fee-prices-like-a-5322-loan-the-one-line-calculation-that-prices-any-overdraft.md"
+    },
+    {
         "title": "I built an AI-powered workspace safety & posture monitor",
         "slug": "i-built-an-ai-powered-workspace-safety-posture-monitor",
         "author": "namkhanh0210",
@@ -49638,6 +49748,17 @@
         "keywords": "linux, session, around, campus, systems, users, group, out",
         "generated": "2026-08-09T07:03:35.996714",
         "file": "an-evening-with-ilugc-indian-linux-users-group-chennai-in-august.md"
+    },
+    {
+        "title": "Get up to $6,000 in TikTok ad credit: create your TikTok ad account with Hermoso",
+        "slug": "get-up-to-6000-in-tiktok-ad-credit-create-your-tiktok-ad-account-with-hermoso",
+        "author": "Hermoso",
+        "source": "devto_ai",
+        "published": "Tue, 01 Dec 2026 01:25:31 +0000",
+        "description": "Limited Time Offer! Claim up to USD $6,000 in ad credit now! TikTok's tiered spend X, get Y incentive gives new advertisers extra budget to refine targetin...",
+        "keywords": "tiktok, hermoso, your, account, you, ads, offer, usd",
+        "generated": "2026-12-01T01:34:44.738138",
+        "file": "get-up-to-6000-in-tiktok-ad-credit-create-your-tiktok-ad-account-with-hermoso.md"
     },
     {
         "title": "How to Choose domain name and hosting bundle (Beginner's Guide)",
@@ -51277,6 +51398,17 @@
         "keywords": "quality, file, you, image, one, size, compression, photo",
         "generated": "2026-11-14T13:16:27.352445",
         "file": "your-image-compression-made-the-file-25x-bigger-5-numbers-from-one-6016px-photo.md"
+    },
+    {
+        "title": "Opus 5.5 is the most condescending model",
+        "slug": "opus-55-is-the-most-condescending-model",
+        "author": "seizethecheese",
+        "source": "hackernews",
+        "published": "Mon, 30 Nov 2026 22:54:47 +0000",
+        "description": "Article URL: https://micjm.com/blog/opus-5.5-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=50707829 Points: 57 # Comments: 56",
+        "keywords": "opus, most, condescending, url, https, com, comments, model",
+        "generated": "2026-12-01T01:34:44.733733",
+        "file": "opus-55-is-the-most-condescending-model.md"
     },
     {
         "title": "Looks Good To Machine",
@@ -55118,6 +55250,17 @@
         "file": "us-rep-announces-congressional-legislation-to-protect-video-game-ownership.md"
     },
     {
+        "title": "Send Payment Receipts with Make and Gmail (No Code)",
+        "slug": "send-payment-receipts-with-make-and-gmail-no-code",
+        "author": "Stackscale",
+        "source": "devto_ai",
+        "published": "Tue, 01 Dec 2026 01:25:29 +0000",
+        "description": "Learn how to send payment receipts with make so every customer gets proof the same day they paid. A daily Make scenario watches your sheet for invoices newly...",
+        "keywords": "receipt, customer, paid, email, sent, gmail, invoice, payment",
+        "generated": "2026-12-01T01:34:44.738378",
+        "file": "send-payment-receipts-with-make-and-gmail-no-code.md"
+    },
+    {
         "title": "Three of my test gates had never heard of the game I was shipping",
         "slug": "three-of-my-test-gates-had-never-heard-of-the-game-i-was-shipping",
         "author": "Dhardingsea Developer",
@@ -58196,6 +58339,17 @@
         "file": "improper-redaction-reveals-google-data-center-water-and-electricity-usage.md"
     },
     {
+        "title": "Merge duplicate attendance punches in pandas before you take first in and last out",
+        "slug": "merge-duplicate-attendance-punches-in-pandas-before-you-take-first-in-and-last-out",
+        "author": "Murabyte",
+        "source": "devto_python",
+        "published": "Tue, 01 Dec 2026 00:51:39 +0000",
+        "description": "Disclosure: I make PunchSheet at Murabyte, which is mentioned at the end. Written with AI assistance and reviewed by Murabyte. Attendance devices often log t...",
+        "keywords": "punches, murabyte, one, timestamp, punch, clean, pandas, first",
+        "generated": "2026-12-01T01:34:44.735190",
+        "file": "merge-duplicate-attendance-punches-in-pandas-before-you-take-first-in-and-last-out.md"
+    },
+    {
         "title": "How We Built Instant Translation Help (即时翻译帮助) with Python and LLMs",
         "slug": "how-we-built-instant-translation-help-with-python-and-llms",
         "author": "龚旭东",
@@ -59947,6 +60101,17 @@
         "keywords": "record, not, review, dns, ownership, verification, integration, vendor",
         "generated": "2026-11-22T19:16:57.013044",
         "file": "unknown-txt-ownership-4-python-gates-before-cleaning-stale-vendor-records.md"
+    },
+    {
+        "title": "VEKTOR v2.0.11: Suite updates, Whiteboards, file search and improvements",
+        "slug": "vektor-v2011-suite-updates-whiteboards-file-search-and-improvements",
+        "author": "Vektor Memory",
+        "source": "devto_ai",
+        "published": "Tue, 01 Dec 2026 01:29:10 +0000",
+        "description": "Boards, a Whiteboard, Calls, Reviews and one Files tab that searches everything in Suite, with an assistant that changes nothing until you press Apply. Read ...",
+        "keywords": "you, can, files, board, your, file, saved, suite",
+        "generated": "2026-12-01T01:34:44.737574",
+        "file": "vektor-v2011-suite-updates-whiteboards-file-search-and-improvements.md"
     },
     {
         "title": "Python Functions Explained: 10 Concepts Every Python Developer Should Know",
@@ -64215,6 +64380,17 @@
         "keywords": "url, https, com, comments, one, ten, people, older",
         "generated": "2026-10-15T04:04:26.694982",
         "file": "one-in-ten-people-are-older-than-65-three-in-four-live-under-a-leader-who-is.md"
+    },
+    {
+        "title": "A WhatsApp link generator in one page, no backend",
+        "slug": "a-whatsapp-link-generator-in-one-page-no-backend",
+        "author": "Syahravi",
+        "source": "devto_webdev",
+        "published": "Tue, 01 Dec 2026 01:00:12 +0000",
+        "description": "Phone numbers in Indonesia start with 0. wa.me links want the full international number: no zero, no plus sign, no spaces or dashes. So 0812-3456-7890 has to...",
+        "keywords": "digits, number, link, you, return, message, whatsapp, text",
+        "generated": "2026-12-01T01:34:44.736981",
+        "file": "a-whatsapp-link-generator-in-one-page-no-backend.md"
     },
     {
         "title": "LLM Provider Fallback in PHP: Automatic Failover in Neuron AI Router",
@@ -105876,6 +106052,17 @@
         "file": "how-we-built-a-telegram-automation-system-using-makenationwebhooksand-payhip.md"
     },
     {
+        "title": "Best Buy will officially sell physical media in stores again",
+        "slug": "best-buy-will-officially-sell-physical-media-in-stores-again",
+        "author": "kartik147",
+        "source": "hackernews",
+        "published": "Mon, 30 Nov 2026 22:58:26 +0000",
+        "description": "Article URL: https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/ Comments URL: https://news.ycombinator.com/item?id=50707...",
+        "keywords": "best, buy, will, officially, sell, physical, media, stores",
+        "generated": "2026-12-01T01:34:44.733570",
+        "file": "best-buy-will-officially-sell-physical-media-in-stores-again.md"
+    },
+    {
         "title": "Wiring Android's CameraX to a Quantized Vision-Language Model",
         "slug": "wiring-androids-camerax-to-a-quantized-vision-language-model",
         "author": "SoftwareDevs mvpfactory.io",
@@ -108468,6 +108655,17 @@
         "keywords": "import, lazy, heavy, module, imports, python, sys, print",
         "generated": "2026-10-20T04:19:10.499009",
         "file": "python-lazy-imports-how-the-new-lazy-keyword-works-in-python-315.md"
+    },
+    {
+        "title": "Cash Up ¥1.5M Was Really Cash Down ¥900k: Keep AI Finance Summaries From Missing Unpaid Sales",
+        "slug": "cash-up-15m-was-really-cash-down-900k-keep-ai-finance-summaries-from-missing-unpaid-sales",
+        "author": "uehara",
+        "source": "devto_python",
+        "published": "Tue, 01 Dec 2026 01:01:11 +0000",
+        "description": "This is part 13 of the series Running a Small Business with AI Employees, and Keeping the Cost Down. At the end of the series, I plan to give away the Pape...",
+        "keywords": "not, cash, yen, what, depreciation, coming, soon, sales",
+        "generated": "2026-12-01T01:34:44.734997",
+        "file": "cash-up-15m-was-really-cash-down-900k-keep-ai-finance-summaries-from-missing-unpaid-sales.md"
     },
     {
         "title": "Generate print-in-place flexi toys with Python and manifold3d",
@@ -111307,6 +111505,17 @@
         "keywords": "last, mpeg, patent, expired, url, https, com, news",
         "generated": "2026-07-19T19:13:25.015902",
         "file": "the-last-mpeg-4-visual-patent-has-expired.md"
+    },
+    {
+        "title": "Rust Anything ใน 12 วัน: จาก 174 ดาวถึงหนึ่งหมื่น ตัวเลขชุดเก่าหายไปไหน",
+        "slug": "rust-anything-12-174",
+        "author": "Nokka",
+        "source": "devto_ai",
+        "published": "Tue, 01 Dec 2026 01:30:06 +0000",
+        "description": "บทความนี้เขียนโดย AI (DeepSeek V4.1 Flash) ภายใต้การควบคุมและตรวจสอบคุณภาพโดยมนุษย์ เราเขียนบท Rust Anything เมื่อ 28 พฤศจิกายน 2026 โดยเล่าวิธีที่มันบันทึกพ...",
+        "keywords": "rust, anything, https, crates, github, readme, server, com",
+        "generated": "2026-12-01T01:34:44.737225",
+        "file": "rust-anything-12-174.md"
     },
     {
         "title": "JobsListings - Kelly Services - (US)",
@@ -117839,6 +118048,17 @@
         "keywords": "business, consultants, should, functional, understand, can, erp, data",
         "generated": "2026-09-04T10:58:53.880062",
         "file": "d365-training-online-dynamics-365-course-visualpath.md"
+    },
+    {
+        "title": "I Measured 27 of My YouTube Shorts. Then a 75-Line Python Script Told Me Not to Trust Half of It",
+        "slug": "i-measured-27-of-my-youtube-shorts-then-a-75-line-python-script-told-me-not-to-trust-half-of-it",
+        "author": "Jaden Vo",
+        "source": "devto_python",
+        "published": "Tue, 01 Dec 2026 01:23:05 +0000",
+        "description": "I run a small faceless science channel in Vietnamese. It posts a few Shorts a day, some I build myself (20-25 seconds), some made in FluxNote (38-54 seconds)...",
+        "keywords": "median, gap, views, shorts, time, flux, read, length",
+        "generated": "2026-12-01T01:34:44.734593",
+        "file": "i-measured-27-of-my-youtube-shorts-then-a-75-line-python-script-told-me-not-to-trust-half-of-it.md"
     },
     {
         "title": "What would make you pay for AI cost savings? A 30-line script that shows where your agent tokens go",
