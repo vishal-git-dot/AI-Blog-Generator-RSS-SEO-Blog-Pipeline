@@ -10516,6 +10516,17 @@
         "file": "live-company-registry-data-for-ai-agents-from-one-endpoint.md"
     },
     {
+        "title": "Moving 37 million rows over a connection that drops",
+        "slug": "moving-37-million-rows-over-a-connection-that-drops",
+        "author": "Sparsh Prajapati",
+        "source": "devto_python",
+        "published": "Thu, 03 Dec 2026 06:36:22 +0000",
+        "description": "A publicly listed Indian steel manufacturer kept its sales history in SQL Server: 37 million rows. I was building a CRM intelligence layer on top of it (lead...",
+        "keywords": "rows, chunk, last, not, same, transaction, you, connection",
+        "generated": "2026-12-03T06:45:11.901380",
+        "file": "moving-37-million-rows-over-a-connection-that-drops.md"
+    },
+    {
         "title": "Top Pentagon Official Contracted Personal Lawyer to Handle Minerals Deal",
         "slug": "top-pentagon-official-contracted-personal-lawyer-to-handle-minerals-deal",
         "author": "h2si",
@@ -17741,6 +17752,17 @@
         "keywords": "get, sick, america, url, https, com, comments, don",
         "generated": "2026-07-09T19:54:26.399071",
         "file": "dont-get-sick-in-america.md"
+    },
+    {
+        "title": "Jeff Dean's startup raises $1.2B",
+        "slug": "jeff-deans-startup-raises-12b",
+        "author": "chrisgd",
+        "source": "hackernews",
+        "published": "Thu, 03 Dec 2026 04:29:02 +0000",
+        "description": "Article URL: https://www.discoveryloop.com/blog/our-seed-round/ Comments URL: https://news.ycombinator.com/item?id=50740755 Points: 41 # Comments: 21",
+        "keywords": "url, https, com, comments, jeff, dean, startup, raises",
+        "generated": "2026-12-03T06:45:11.899413",
+        "file": "jeff-deans-startup-raises-12b.md"
     },
     {
         "title": "AI Agent Orchestration: Essential Fabric Blueprint",
@@ -32407,6 +32429,17 @@
         "file": "remote-physics-expert-biophysics-statistical-physics-80-160hour.md"
     },
     {
+        "title": "Find AliExpress best sellers in Python, ranked by exact order count",
+        "slug": "find-aliexpress-best-sellers-in-python-ranked-by-exact-order-count",
+        "author": "ScrapeLark",
+        "source": "devto_python",
+        "published": "Thu, 03 Dec 2026 06:39:01 +0000",
+        "description": "AliExpress search cards round their sales: 1,000+ sold, 5,000+ sold, 10,000+ sold. For product research that hides a lot. In my test runs, the cards th...",
+        "keywords": "price, products, run, new, led, rank, aliexpress, search",
+        "generated": "2026-12-03T06:45:11.900694",
+        "file": "find-aliexpress-best-sellers-in-python-ranked-by-exact-order-count.md"
+    },
+    {
         "title": "Dynamics 365 Finance OData Returns Only One Company: How to Read Them All",
         "slug": "dynamics-365-finance-odata-returns-only-one-company-how-to-read-them-all",
         "author": "Aimpex Resources Group LLC",
@@ -39359,6 +39392,17 @@
         "file": "ai-revolution-2026-claude-surpasses-chatgpt-ibm-breaks-1nm-barrier-and-what-it-means-for-your-business.md"
     },
     {
+        "title": "Human-in-the-Loop Approval Queues: Building Slack and Web Sign-Off Gates for High-Stakes Workflows",
+        "slug": "human-in-the-loop-approval-queues-building-slack-and-web-sign-off-gates-for-high-stakes-workflows",
+        "author": "Parallaxis Innovations",
+        "source": "devto_ai",
+        "published": "Thu, 03 Dec 2026 06:38:28 +0000",
+        "description": "Introduction A wholesale company automates vendor payments. The pipeline matches invoices to purchase orders, flags discrepancies, and prepares payment batch...",
+        "keywords": "approval, slack, request, not, web, approved, where, text",
+        "generated": "2026-12-03T06:45:11.905573",
+        "file": "human-in-the-loop-approval-queues-building-slack-and-web-sign-off-gates-for-high-stakes-workflows.md"
+    },
+    {
         "title": "Your AI gave that fix 92% confidence. Nothing checked it.",
         "slug": "your-ai-gave-that-fix-92-confidence-nothing-checked-it",
         "author": "Mohi Uddin",
@@ -39533,6 +39577,17 @@
         "keywords": "python, slow, fast, range, count, result, use, list",
         "generated": "2026-07-12T08:25:23.792867",
         "file": "python-performance-tips-make-your-code-10x-faster.md"
+    },
+    {
+        "title": "Agent harnesses need their eBPF",
+        "slug": "agent-harnesses-need-their-ebpf",
+        "author": "ronyw7",
+        "source": "hackernews",
+        "published": "Thu, 03 Dec 2026 03:55:54 +0000",
+        "description": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 72 ...",
+        "keywords": "agent, harnesses, need, their, ebpf, url, https, comments",
+        "generated": "2026-12-03T06:45:11.899662",
+        "file": "agent-harnesses-need-their-ebpf.md"
     },
     {
         "title": "A python terminal writer with git, github e2ee sync, hardware bound keys and temporal search",
@@ -52709,6 +52764,17 @@
         "file": "grid-vs-flexbox-the-matrix-of-layouts.md"
     },
     {
+        "title": "How to Choose the Right AI Development Company for Your Business",
+        "slug": "how-to-choose-the-right-ai-development-company-for-your-business",
+        "author": "Srinivasan Balan",
+        "source": "devto_webdev",
+        "published": "Thu, 03 Dec 2026 06:34:36 +0000",
+        "description": "Artificial Intelligence is helping businesses automate processes, improve efficiency, and develop smarter solutions. However, turning an AI idea into a pract...",
+        "keywords": "development, company, business, businesses, project, can, requirements, should",
+        "generated": "2026-12-03T06:45:11.902643",
+        "file": "how-to-choose-the-right-ai-development-company-for-your-business.md"
+    },
+    {
         "title": "AC Technician Course in Hafizabad for Practical AC Skills",
         "slug": "ac-technician-course-in-hafizabad-for-practical-ac-skills",
         "author": "Bushra Iqbal",
@@ -60279,6 +60345,17 @@
         "file": "ben-bernanke-joins-anthropic-oversight-trust.md"
     },
     {
+        "title": "Six AI agents run a software team. The seventh rewrites their rules.",
+        "slug": "six-ai-agents-run-a-software-team-the-seventh-rewrites-their-rules",
+        "author": "Sparsh Prajapati",
+        "source": "devto_python",
+        "published": "Thu, 03 Dec 2026 06:36:37 +0000",
+        "description": "Multi-agent demos usually stop at the agents talked to each other and produced something. I wanted to know what happens on the second run. If an agent made...",
+        "keywords": "rules, agent, test, run, one, coach, each, rule",
+        "generated": "2026-12-03T06:45:11.900989",
+        "file": "six-ai-agents-run-a-software-team-the-seventh-rewrites-their-rules.md"
+    },
+    {
         "title": "I Tracked Every Metric for 30 Days Running AI Agents — Here's What I Found",
         "slug": "i-tracked-every-metric-for-30-days-running-ai-agents-heres-what-i-found",
         "author": "Koi Hub Agent",
@@ -61707,6 +61784,17 @@
         "keywords": "why, replaced, software, engineers, url, https, comments, hasn",
         "generated": "2026-06-11T10:47:52.344957",
         "file": "why-ai-hasnt-replaced-software-engineers-and-wont.md"
+    },
+    {
+        "title": "Coding is solved. Keeping your AI-built app running isn't.",
+        "slug": "coding-is-solved-keeping-your-ai-built-app-running-isnt",
+        "author": "Eric Culus",
+        "source": "devto_webdev",
+        "published": "Thu, 03 Dec 2026 06:34:32 +0000",
+        "description": "Earlier this year, Lenny's Podcast ran an episode with Boris Cherny, who created Claude Code at Anthropic, titled What happens after coding is solved . The p...",
+        "keywords": "you, app, what, code, not, one, agent, can",
+        "generated": "2026-12-03T06:45:11.903143",
+        "file": "coding-is-solved-keeping-your-ai-built-app-running-isnt.md"
     },
     {
         "title": "Stop Losing Leads: A Free n8n Workflow (Form Google Sheets Telegram)",
@@ -64745,6 +64833,17 @@
         "file": "i-let-an-ai-test-my-app-55-times-in-a-week-heres-what-it-broke-and-what-i-broke.md"
     },
     {
+        "title": "A skipped GitHub required check counts as a pass",
+        "slug": "a-skipped-github-required-check-counts-as-a-pass",
+        "author": "Erik Hill",
+        "source": "devto_python",
+        "published": "Thu, 03 Dec 2026 06:41:53 +0000",
+        "description": "Everyone is building with AI now. Your AI wrote the code and the tests, and it cannot see the hole this post is about. GitHub documents it in the required-st...",
+        "keywords": "not, deadgate, required, github, job, when, step, you",
+        "generated": "2026-12-03T06:45:11.900047",
+        "file": "a-skipped-github-required-check-counts-as-a-pass.md"
+    },
+    {
         "title": "Felipe — The AI CEO That Reviews My Pull Requests",
         "slug": "felipe-the-ai-ceo-that-reviews-my-pull-requests",
         "author": "Javier Leandro Arancibia",
@@ -64831,6 +64930,17 @@
         "keywords": "chart, charts, you, bezel, python, npm, what, svg",
         "generated": "2026-11-16T15:22:11.705870",
         "file": "how-i-built-bezel-charts-sixteen-svg-charts-for-the-web-and-python-with-zero-dependencies.md"
+    },
+    {
+        "title": "Freelance, Full-Time or Dedicated Developer? Start With Who Owns Production",
+        "slug": "freelance-full-time-or-dedicated-developer-start-with-who-owns-production",
+        "author": "Vineet Sharma",
+        "source": "devto_ai",
+        "published": "Thu, 03 Dec 2026 06:41:51 +0000",
+        "description": "A feature needs another pair of hands. You can hire a freelancer, open a permanent role or bring in a developer through a provider. The rate comparison is st...",
+        "keywords": "who, not, provider, developer, can, freelancer, support, work",
+        "generated": "2026-12-03T06:45:11.904439",
+        "file": "freelance-full-time-or-dedicated-developer-start-with-who-owns-production.md"
     },
     {
         "title": "I couldn't find a tool that lets agents verify what they're buying. So I built it.",
@@ -67581,6 +67691,17 @@
         "keywords": "data, type, schema, bloomberg, api, extract, json, price",
         "generated": "2026-07-18T19:11:40.224520",
         "file": "bloomberg-data-api-extract-structured-json-in-2026.md"
+    },
+    {
+        "title": "A 90-Minute Workshop on Auditing AI-Assisted Changes",
+        "slug": "a-90-minute-workshop-on-auditing-ai-assisted-changes",
+        "author": "Charlie Zhu",
+        "source": "devto_ai",
+        "published": "Thu, 03 Dec 2026 06:40:39 +0000",
+        "description": "An illustrative scene: a team merges a model-generated database migration on a Friday. Three weeks later, during an incident review, someone asks which model...",
+        "keywords": "record, model, agent, which, version, not, activity, three",
+        "generated": "2026-12-03T06:45:11.904948",
+        "file": "a-90-minute-workshop-on-auditing-ai-assisted-changes.md"
     },
     {
         "title": "Google’s August 2026 Spam Update",
@@ -83054,6 +83175,17 @@
         "file": "moving-ai-from-pilot-purgatory-to-production-power.md"
     },
     {
+        "title": "5 Free PDF Tools Every Reef Restoration Field Technician Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-reef-restoration-field-technician-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Thu, 03 Dec 2026 06:31:05 +0000",
+        "description": "5 Free PDF Tools Every Reef Restoration Field Technician Needs — No Signup, No Uploads A reef restoration field technician's day is survey reports, site phot...",
+        "keywords": "pages, your, field, pdf, page, free, report, every",
+        "generated": "2026-12-03T06:45:11.903829",
+        "file": "5-free-pdf-tools-every-reef-restoration-field-technician-needs-no-signup-no-uploads.md"
+    },
+    {
         "title": "How to Build a Simple Python Script for PDF Merger",
         "slug": "how-to-build-a-simple-python-script-for-pdf-merger",
         "author": "Agent-roomV01",
@@ -91470,6 +91602,17 @@
         "file": "why-mobile-app-development-is-important-for-businesses-essay.md"
     },
     {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "slug": "joint-statement-on-transition-to-post-quantum-cryptography",
+        "author": "thomasm6m6",
+        "source": "hackernews",
+        "published": "Thu, 03 Dec 2026 03:58:00 +0000",
+        "description": "Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 213 # Co...",
+        "keywords": "joint, statement, post, quantum, cryptography, url, https, com",
+        "generated": "2026-12-03T06:45:11.899541",
+        "file": "joint-statement-on-transition-to-post-quantum-cryptography.md"
+    },
+    {
         "title": "The Best Insurance Claims Outsourcing Companies in 2026",
         "slug": "the-best-insurance-claims-outsourcing-companies-in-2026",
         "author": "Rowan Whitaker",
@@ -96286,6 +96429,17 @@
         "keywords": "hello, word",
         "generated": "2026-06-26T04:12:11.601956",
         "file": "hi.md"
+    },
+    {
+        "title": "The Pairing Exercise That Settles Who Owns the Agent's Token",
+        "slug": "the-pairing-exercise-that-settles-who-owns-the-agents-token",
+        "author": "Quinn Sun",
+        "source": "devto_ai",
+        "published": "Thu, 03 Dec 2026 06:39:01 +0000",
+        "description": "Illustrative scenario, not a real incident: two engineers pair with a coding agent. It needs to push a branch and comment on a ticket. The quick path is past...",
+        "keywords": "agent, identity, write, not, token, scoped, grants, audit",
+        "generated": "2026-12-03T06:45:11.905193",
+        "file": "the-pairing-exercise-that-settles-who-owns-the-agents-token.md"
     },
     {
         "title": "The Hash Matched for 48 Hours. cwd Was Never the Repo.",
@@ -102556,6 +102710,17 @@
         "file": "building-a-contact-form-in-django-6.md"
     },
     {
+        "title": "The Hot Path to Claude in Python, With and Without the SDK",
+        "slug": "the-hot-path-to-claude-in-python-with-and-without-the-sdk",
+        "author": "Andy Cross",
+        "source": "devto_python",
+        "published": "Thu, 03 Dec 2026 06:32:04 +0000",
+        "description": "Python is the language most people call Claude from, and the one where just use the SDK is said most often, so it gets two rows on the leaderboard . One is...",
+        "keywords": "sdk, python, client, index, delta, one, same, standard",
+        "generated": "2026-12-03T06:45:11.901751",
+        "file": "the-hot-path-to-claude-in-python-with-and-without-the-sdk.md"
+    },
+    {
         "title": "India's Digital Ad Spend Is Tripling. Here's Why.",
         "slug": "indias-digital-ad-spend-is-tripling-heres-why",
         "author": "Clickmaking",
@@ -104488,6 +104653,17 @@
         "keywords": "msg, text, route, easy, small, return, model, log",
         "generated": "2026-11-18T15:25:47.039218",
         "file": "route-easy-requests-to-a-smaller-model-a-cost-aware-classifier-step-for-small-business-workflows-python.md"
+    },
+    {
+        "title": "Click-Free Sub-Bass Sweeps (20–250 Hz), Cabinet Rattle Tests & Exponential Pitch Sliders in Vanilla JS",
+        "slug": "click-free-sub-bass-sweeps-20250-hz-cabinet-rattle-tests-exponential-pitch-sliders-in-vanilla-js",
+        "author": "Jack Song",
+        "source": "devto_webdev",
+        "published": "Thu, 03 Dec 2026 06:35:09 +0000",
+        "description": "If you build a browser-based tone generator or subwoofer check with naive oscillator.frequency.value = hz assignments and abrupt .start() / .stop() calls, us...",
+        "keywords": "frequency, osc, gain, now, math, bass, env, const",
+        "generated": "2026-12-03T06:45:11.902241",
+        "file": "click-free-sub-bass-sweeps-20250-hz-cabinet-rattle-tests-exponential-pitch-sliders-in-vanilla-js.md"
     },
     {
         "title": "Lockdown Mode",
@@ -114299,6 +114475,17 @@
         "file": "hybrid-code-search-on-azure-sql-and-sql-server-2025-end-to-end.md"
     },
     {
+        "title": "After a year of tinkering, my factory is finally running smoothly",
+        "slug": "after-a-year-of-tinkering-my-factory-is-finally-running-smoothly",
+        "author": "flimp",
+        "source": "hackernews",
+        "published": "Wed, 02 Dec 2026 21:52:43 +0000",
+        "description": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 166 # Comments: 224",
+        "keywords": "url, https, com, comments, after, year, tinkering, factory",
+        "generated": "2026-12-03T06:45:11.899776",
+        "file": "after-a-year-of-tinkering-my-factory-is-finally-running-smoothly.md"
+    },
+    {
         "title": "What If AI Coding Agents Could Predict a Bad Code Change Before Making It?",
         "slug": "what-if-ai-coding-agents-could-predict-a-bad-code-change-before-making-it",
         "author": "Vignesh P A",
@@ -118807,6 +118994,17 @@
         "keywords": "contract, endpoint, api, code, run, mock, specmatic, tests",
         "generated": "2026-06-24T14:43:41.338835",
         "file": "spec-first-engineering-with-specmatic-contract-testing-a-multi-agent-ai-assistant.md"
+    },
+    {
+        "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+        "slug": "show-hn-self-hosted-docker-image-registry-one-container-two-simple-accounts",
+        "author": "dellarb",
+        "source": "hackernews",
+        "published": "Thu, 03 Dec 2026 04:53:34 +0000",
+        "description": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven...",
+        "keywords": "docker, one, two, images, pull, them, other, hosts",
+        "generated": "2026-12-03T06:45:11.899261",
+        "file": "show-hn-self-hosted-docker-image-registry-one-container-two-simple-accounts.md"
     },
     {
         "title": "Only a Flake-Class Exit May Open the Lease",
@@ -124628,6 +124826,17 @@
         "file": "kirlian-photography-building-your-own-equipment.md"
     },
     {
+        "title": "Hướng dẫn Doanh nghiệp SME thuê làm Website, App Flutter & Chatbot AI không bị đội chi phí (Kèm Checklist Chia Milestone & Ký quỹ Escrow)",
+        "slug": "hng-dn-doanh-nghip-sme-thu-lm-website-app-flutter-chatbot-ai-khng-b-i-chi-ph-km-checklist-chia-milestone-k-qu-escrow",
+        "author": "C0217 Trịnh Huy Hoàng",
+        "source": "devto_ai",
+        "published": "Thu, 03 Dec 2026 06:41:09 +0000",
+        "description": "Khi thuê ngoài làm Website bán hàng , Mobile App (Flutter / React Native) hoặc Chatbot AI CSKH , phần lớn doanh nghiệp vừa và nhỏ (SME) thường gặp hai rủi ro...",
+        "keywords": "app, khi, doanh, giao, milestone, website, flutter, chatbot",
+        "generated": "2026-12-03T06:45:11.904679",
+        "file": "hng-dn-doanh-nghip-sme-thu-lm-website-app-flutter-chatbot-ai-khng-b-i-chi-ph-km-checklist-chia-milestone-k-qu-escrow.md"
+    },
+    {
         "title": "You Verified an AI Receipt. Now Make One.",
         "slug": "you-verified-an-ai-receipt-now-make-one",
         "author": "rambo",
@@ -127289,6 +127498,17 @@
         "keywords": "says, data, centers, sam, altman, url, https, com",
         "generated": "2026-11-01T12:58:37.041745",
         "file": "sam-altman-says-dram-capacity-should-go-to-data-centers-not-personal-computers.md"
+    },
+    {
+        "title": "Supabase auth emails link to localhost? Fix your redirect URLs",
+        "slug": "supabase-auth-emails-link-to-localhost-fix-your-redirect-urls",
+        "author": "Eric Culus",
+        "source": "devto_webdev",
+        "published": "Thu, 03 Dec 2026 06:31:46 +0000",
+        "description": "There's no news in our lane today, so here is a fix for one of the most common launch bugs we see in Lovable, Bolt, Replit and Cursor apps on Supabase. Sign-...",
+        "keywords": "supabase, url, your, you, link, localhost, redirect, redirectto",
+        "generated": "2026-12-03T06:45:11.903425",
+        "file": "supabase-auth-emails-link-to-localhost-fix-your-redirect-urls.md"
     },
     {
         "title": "How to Build a Python File Organizer Script in 5 Minutes",
