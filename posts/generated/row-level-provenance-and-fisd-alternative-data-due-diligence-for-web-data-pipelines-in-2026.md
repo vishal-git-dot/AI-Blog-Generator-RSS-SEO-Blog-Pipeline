@@ -1,0 +1,34 @@
+---
+title: "Row Level Provenance and FISD Alternative Data Due Diligence for Web Data Pipelines in 2026"
+slug: "row-level-provenance-and-fisd-alternative-data-due-diligence-for-web-data-pipelines-in-2026"
+author: "Tarek Etman"
+source: "devto_python"
+published: "Fri, 04 Dec 2026 07:14:03 +0000"
+description: "An institutional data buyer asks the same questions of every web data vendor before a dataset reaches a model or a risk system: where did each record come fr..."
+keywords: "data, each, read, specstream, row, its, provenance, page"
+generated: "2026-12-04T07:39:44.999022"
+---
+
+# Row Level Provenance and FISD Alternative Data Due Diligence for Web Data Pipelines in 2026
+
+## Overview
+
+An institutional data buyer asks the same questions of every web data vendor before a dataset reaches a model or a risk system: where did each record come from, when was it read, under what terms, and what happens when a person asks to be left out. FISD style alternative data due diligence questionnaires cover each of those questions. A vendor's written answers are the first half. The second half is checking every delivery against them, row by row, inside your own pipeline. This guide does that in one Python file with no dependencies. Code: github.com/specstream/fisd-alternative-data-provenance-kit (MIT) SpecStream's own answers: specstream.ai/compliance-ddq , and as Markdown for your files: specstream-alternative-data-ddq-2026.md Five checks, one per question Check A row passes when The question it answers Source It names the http or https page it was read from Can every value be traced to where it came from? Read time It carries a read time, or the delivery states one; not in the future, not older than your limit How fresh is each record? License It names its license, or the delivery does Under what terms can it be used? Opt out No email, website or phone in it matches your suppression list Are people who asked to be left out removed? Lineage It gets a SHA256 of its content, and the accepted file gets one too Can you prove a stored record is the one delivered? A row that fails any check goes to rejected.csv with the reason. The rest go to accepted.csv with a _row_sha256 column, and manifest.json records the counts, the source hosts and the SHA256 of the accepted file. Run it on a live delivery git clone https://github.com/specstream/fisd-alternative-data-provenance-kit cd fisd-alternative-data-provenance-kit python provenance.py demo Manufacturers, suppliers and exporters in Germany: 10 rows checked, 9 accepted, 1 rejected {'opt out': 1} read time from the delivery: 2026-11-18; accepted file SHA-256 e1ba3524f019e743... files: checked/accepted.csv, checked/rejected.csv, checked/manifest.json The demo pulls the 10 newest rows of a ready list with no key, puts the first company's website on a suppression list as a hash, and shows that row rejected while the other nine pass. Each of those rows names its Source page and its Licence , and the list states the release date of the file it was built from, which the kit takes as the read time. Opt out lists that never hold the contact itself printf "privacy@example.com\nexample.org\n+33 4 68 00 00 00\n" > suppression.txt python provenance.py hash suppression.txt > optout.sha256 python provenance.py check delivery.csv --optout optout.sha256 --as-of 2026-12-01 --license "Vendor terms 2026" def key ( kind : str , value : str ) -> str | None : norm = normalize ( kind , value ) # lowercase email, host without www, phone as digits return hashlib . sha256 ( f "{kind}\x00{norm}" . encode ( ) ) . hexdigest ( ) if norm else None Each value is normalized and stored as the SHA256 of its kind, a zero byte and the value. The suppression file can sit in a repository or a shared bucket without exposing a single email address, and the check still drops a matching row in any later delivery. check exits with code 1 when any row is rejected, so it works as a gate in CI, Airflow or Dagster. SpecStream runs the same principle on its own side. Anyone can ask to be left out on the opt out page without an account; SpecStream keeps only a one way SHA256 hash of each detail, and the exclusion also applies to results customers have already saved. Data that passes on the first run Three ready datasets where every row names its source: 412,359 manufacturers, wholesale suppliers and exporters in 198 countries and 35 trades: manufacturer data 1,002,846 chain store locations of 2,437 brands in 11 countries outside the United States, plus 1,065,546 US locations of 1,451 brands, each read from the brand's own store locator: store location data 6,791 investment firms that manage private funds , with 127,120 private funds and 223,751 Form D filings, each from SEC filings: investor data Counts as each page shows them on December 4, 2026. Every dataset is split into lists by country, trade or brand. The newest 100 rows of a list cost $15, the newest 1,000 cost $50 and the newest 10,000 cost $180; rows by API cost 5 cents each the first time. The Python starter for all three is global-manufacturers-retail-locations-python . DORA register rows pass too, with source_url and last_verified_utc on each row: python provenance.py check examples/stripe.com.json --license "SpecStream API terms" "rows" : 45 , "accepted" : 45 , "rejected" : 0 , What the vendor answers say From SpecStream's questionnaire answers, the lines a provenance review leans on: Every value carries its source URL and the time it was read. Rows in the ready datasets carry the official record or page they were built from, and each dataset states the file or release date it was read from. SpecStream reads pages that any visitor can open without an account. A page whose robots.txt asks SpecStream not to read it is reported as blocked. Every value comes from a page or record published to the public, and every row names its source page, so a reviewer can open the source and see it was public on the read date. A list kept up to date is read again on its schedule, and each added, changed or removed row is sent with the date it was read. The security page is at specstream.ai/security and the data processing agreement at specstream.ai/dpa . New accounts get $2 of credit with no card. Monthly plans are Starter $49, Growth $199 and Scale $499, each fee paid back as API credit, and Enterprise starts from $2,500 a month.
+
+## Key Insights
+
+This article was discovered from the latest RSS feeds and automatically transformed into a readable blog post.
+
+### What You Should Know
+
+- Trending topic in the developer community
+- Relevant technology discussion
+- Worth exploring for deeper research
+
+## Original Source
+
+https://dev.to/specstream/row-level-provenance-and-fisd-alternative-data-due-diligence-for-web-data-pipelines-in-2026-5b58
+
+## Conclusion
+
+Technology moves quickly. Following curated RSS feeds helps developers stay informed about emerging tools, frameworks, and industry trends.

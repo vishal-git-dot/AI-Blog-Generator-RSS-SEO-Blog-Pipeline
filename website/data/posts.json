@@ -5786,6 +5786,17 @@
         "file": "conversational-commerce-why-whatsapp-is-replacing-the-traditional-checkout-funnel.md"
     },
     {
+        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "slug": "memtest86-v910-adds-numa-support-for-multi-socket-servers",
+        "author": "FiderHi",
+        "source": "hackernews",
+        "published": "Fri, 04 Dec 2026 04:17:06 +0000",
+        "description": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 66 # Comme...",
+        "keywords": "url, https, com, comments, adds, numa, support, multi",
+        "generated": "2026-12-04T07:39:44.997326",
+        "file": "memtest86-v910-adds-numa-support-for-multi-socket-servers.md"
+    },
+    {
         "title": "The hallucinogenic mushroom that contains no known psychedelic",
         "slug": "the-hallucinogenic-mushroom-that-contains-no-known-psychedelic",
         "author": "thunderbong",
@@ -7764,6 +7775,17 @@
         "keywords": "founding, company, germany, url, https, comments, days, still",
         "generated": "2026-06-24T14:43:41.337054",
         "file": "founding-a-company-in-germany-9600-152-days-and-i-still-cant-send-an-invoice.md"
+    },
+    {
+        "title": "AI Sales Agents Score 90% — Yet Finish Only 30% of Real Work: The First Revenue Benchmark, Explained",
+        "slug": "ai-sales-agents-score-90-yet-finish-only-30-of-real-work-the-first-revenue-benchmark-explained",
+        "author": "Sumit Gadwal",
+        "source": "devto_ai",
+        "published": "Fri, 04 Dec 2026 07:34:26 +0000",
+        "description": "AI Sales Agents Score 90% — Yet Finish Only 30% of Real Work: The First Revenue Benchmark, Explained A demo is not a job. That is the entire story of AI in s...",
+        "keywords": "sales, benchmark, not, revenue, agents, model, agent, you",
+        "generated": "2026-12-04T07:39:45.001869",
+        "file": "ai-sales-agents-score-90-yet-finish-only-30-of-real-work-the-first-revenue-benchmark-explained.md"
     },
     {
         "title": "Reconcile Logs, Tool Calls, and Diffs Before You Trust a Trace",
@@ -16036,6 +16058,17 @@
         "keywords": "your, webhook, check, secret, not, stripe, key, can",
         "generated": "2026-11-28T19:46:57.793291",
         "file": "stripe-secret-keys-and-unsigned-webhooks-the-payment-bugs-ai-built-apps-ship-with-proofforgelive.md"
+    },
+    {
+        "title": "Mirror a CSV dataset to DoltHub every week with its write API",
+        "slug": "mirror-a-csv-dataset-to-dolthub-every-week-with-its-write-api",
+        "author": "Elliot Marsh",
+        "source": "devto_python",
+        "published": "Fri, 04 Dec 2026 07:14:58 +0000",
+        "description": "We publish an open dataset of food festivals with the dates of their next editions (CC BY 4.0). It lives as CSV and JSON in a GitHub repository and as a cita...",
+        "keywords": "festivals, write, api, dolt, dolthub, get, sql, token",
+        "generated": "2026-12-04T07:39:44.998445",
+        "file": "mirror-a-csv-dataset-to-dolthub-every-week-with-its-write-api.md"
     },
     {
         "title": "Dev News Digest: 18 Oct 2026, 06:00",
@@ -43909,6 +43942,17 @@
         "file": "open-weight-llm-api-integration-a-practical-guide-to-building-ai-powered-apps-without-the-lock-in.md"
     },
     {
+        "title": "Future of Software Is Open Source",
+        "slug": "future-of-software-is-open-source",
+        "author": "bexxmodd",
+        "source": "hackernews",
+        "published": "Fri, 04 Dec 2026 06:34:56 +0000",
+        "description": "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 4 # Comments: 3",
+        "keywords": "future, software, open, source, url, https, comments, article",
+        "generated": "2026-12-04T07:39:44.997097",
+        "file": "future-of-software-is-open-source.md"
+    },
+    {
         "title": "I built a free interview study coach that plans around your interview date",
         "slug": "i-built-a-free-interview-study-coach-that-plans-around-your-interview-date",
         "author": "Jeremyah Flowers",
@@ -51092,6 +51136,17 @@
         "file": "most-data-centers-refusing-to-say-how-much-water-electricity-they-use.md"
     },
     {
+        "title": "I Built a Zero-LLM, 85-Check GEO Auditor (CLI, Chrome MV3 & MCP): What Actually Breaks AI Search Crawlers",
+        "slug": "i-built-a-zero-llm-85-check-geo-auditor-cli-chrome-mv3-mcp-what-actually-breaks-ai-search-crawlers",
+        "author": "L D (一π狐言)",
+        "source": "devto_webdev",
+        "published": "Fri, 04 Dec 2026 07:36:00 +0000",
+        "description": "Most teams enter Generative Engine Optimization (GEO) from the wrong end. They buy a paid prompt-monitoring subscription to track whether ChatGPT, Perplexity...",
+        "keywords": "geoscore, checks, node, user, txt, agent, search, your",
+        "generated": "2026-12-04T07:39:44.999381",
+        "file": "i-built-a-zero-llm-85-check-geo-auditor-cli-chrome-mv3-mcp-what-actually-breaks-ai-search-crawlers.md"
+    },
+    {
         "title": "Grafana Cloud vs Metrics API: Startup SaaS Dashboard Cost Attribution",
         "slug": "grafana-cloud-vs-metrics-api-startup-saas-dashboard-cost-attribution",
         "author": "ColeMitchell4991",
@@ -54854,6 +54909,17 @@
         "file": "stakdock-the-next-gen-saas-ai-software-launch-dock-2026.md"
     },
     {
+        "title": "Trending: Compare AI models side by side in a spreadsheet format",
+        "slug": "trending-compare-ai-models-side-by-side-in-a-spreadsheet-format",
+        "author": "Amre",
+        "source": "devto_ai",
+        "published": "Fri, 04 Dec 2026 07:34:22 +0000",
+        "description": "Source story: Compare AI models side by side in a spreadsheet format — 51 points, 12 comments on Hacker News The story here is what happens compare ai models...",
+        "keywords": "side, what, story, compare, models, spreadsheet, format, news",
+        "generated": "2026-12-04T07:39:45.002018",
+        "file": "trending-compare-ai-models-side-by-side-in-a-spreadsheet-format.md"
+    },
+    {
         "title": "WebAssembly in production: running high-performance code in the browser and beyond",
         "slug": "webassembly-in-production-running-high-performance-code-in-the-browser-and-beyond",
         "author": "Rizwan Saleem",
@@ -56161,6 +56227,17 @@
         "keywords": "not, had, work, more, could, have, can, been",
         "generated": "2026-09-19T20:21:54.590135",
         "file": "two-agents-not-five.md"
+    },
+    {
+        "title": "Where to put use client in Next.js: it is a boundary, not a component flag",
+        "slug": "where-to-put-use-client-in-nextjs-it-is-a-boundary-not-a-component-flag",
+        "author": "Shireff Nady",
+        "source": "devto_webdev",
+        "published": "Fri, 04 Dec 2026 07:35:22 +0000",
+        "description": "Most of the confusion around use client comes from one wrong mental model: that it marks a component as client-only. It doesn't. It marks a boundary . Ev...",
+        "keywords": "client, server, use, children, import, component, page, boundary",
+        "generated": "2026-12-04T07:39:44.999901",
+        "file": "where-to-put-use-client-in-nextjs-it-is-a-boundary-not-a-component-flag.md"
     },
     {
         "title": "MiCA Enforcement & DAC8/CARF Kick-Off 2026 Amidst Rising Mining Losses and Emerging DeFi ETPs",
@@ -60288,6 +60365,17 @@
         "keywords": "function, print, python, you, def, arguments, name, return",
         "generated": "2026-10-07T13:01:31.112444",
         "file": "python-functions-explained-10-concepts-every-python-developer-should-know.md"
+    },
+    {
+        "title": "Why Cloudflare Free Plan Still Blocks OpenAI's OAI-AdsBot (+ 6 Free Pre-Launch Tools)",
+        "slug": "why-cloudflare-free-plan-still-blocks-openais-oai-adsbot-6-free-pre-launch-tools",
+        "author": "tongxgamil",
+        "source": "devto_webdev",
+        "published": "Fri, 04 Dec 2026 07:33:52 +0000",
+        "description": "If your ChatGPT Ads landing page is stuck in review or rejected even though the page loads fine in Chrome, Cloudflare is one of the first places to check. Op...",
+        "keywords": "openai, oai, adsbot, cloudflare, free, you, waf, user",
+        "generated": "2026-12-04T07:39:45.000319",
+        "file": "why-cloudflare-free-plan-still-blocks-openais-oai-adsbot-6-free-pre-launch-tools.md"
     },
     {
         "title": "How to Run Puppeteer in Production Without It Crashing (and When to Stop)",
@@ -67803,6 +67891,17 @@
         "file": "html-to-markdown-v380.md"
     },
     {
+        "title": "Text in SVG: why your font changes on someone else's screen",
+        "slug": "text-in-svg-why-your-font-changes-on-someone-elses-screen",
+        "author": "SVGMaker",
+        "source": "devto_webdev",
+        "published": "Fri, 04 Dec 2026 07:35:12 +0000",
+        "description": "You send a logo as an SVG. On your screen the wordmark is in the font you picked. On the client's screen it is in Times New Roman. Nothing is broken. The SVG...",
+        "keywords": "text, font, you, svg, can, file, editor, editable",
+        "generated": "2026-12-04T07:39:45.000069",
+        "file": "text-in-svg-why-your-font-changes-on-someone-elses-screen.md"
+    },
+    {
         "title": "Databricks Acquires Panther: A New Era in Cyberatt…",
         "slug": "databricks-acquires-panther-a-new-era-in-cyberatt",
         "author": "Norvik Tech",
@@ -70232,6 +70331,17 @@
         "keywords": "event, agent, driven, orchestration, broker, request, response, synchronous",
         "generated": "2026-11-20T00:28:34.171036",
         "file": "event-driven-orchestration-vs-request-response-for-agent-fleets.md"
+    },
+    {
+        "title": "Teach Claude Once: A 3-Level System That Makes Every Session Smarter (and Cheaper)",
+        "slug": "teach-claude-once-a-3-level-system-that-makes-every-session-smarter-and-cheaper",
+        "author": "Tanvir Ahmed",
+        "source": "devto_ai",
+        "published": "Fri, 04 Dec 2026 07:35:10 +0000",
+        "description": "Every new Claude session starts with amnesia. You explain the stack again. The conventions again. The thing you rejected yesterday, again. Meanwhile, long th...",
+        "keywords": "claude, your, you, session, persona, one, decisions, every",
+        "generated": "2026-12-04T07:39:45.001247",
+        "file": "teach-claude-once-a-3-level-system-that-makes-every-session-smarter-and-cheaper.md"
     },
     {
         "title": "Find Federal Contracts Before the RFP: Track SAM.gov Sources Sought Notices in Python",
@@ -74454,6 +74564,17 @@
         "keywords": "dot, you, your, can, chatgpt, not, work, codex",
         "generated": "2026-10-30T12:30:58.225971",
         "file": "turn-openai-dots-into-your-always-on-chief-of-staff-a-developers-guide.md"
+    },
+    {
+        "title": "OpenAI Is Struggling to Raise Capital: Air has come out of the bubble",
+        "slug": "openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble",
+        "author": "ryan_j_naughton",
+        "source": "hackernews",
+        "published": "Fri, 04 Dec 2026 04:14:12 +0000",
+        "description": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 133 # ...",
+        "keywords": "openai, url, https, com, comments, struggling, raise, capital",
+        "generated": "2026-12-04T07:39:44.997437",
+        "file": "openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble.md"
     },
     {
         "title": "The Clearing Price of Human Taste",
@@ -82625,6 +82746,17 @@
         "file": "25000-lbs-of-chicken-products-recalled-in-5-states-usda.md"
     },
     {
+        "title": "5 Free PDF Tools Every Journalist Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-journalist-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Fri, 04 Dec 2026 07:35:47 +0000",
+        "description": "5 Free PDF Tools Every Journalist Needs — No Signup, No Uploads A journalist's paperwork does not stop at the interview. There is the press release that arri...",
+        "keywords": "pdf, one, your, free, file, tool, pages, page",
+        "generated": "2026-12-04T07:39:44.999718",
+        "file": "5-free-pdf-tools-every-journalist-needs-no-signup-no-uploads.md"
+    },
+    {
         "title": "Buy Verified Zelle Accounts in 2026: Essential Tips and Considerations",
         "slug": "buy-verified-zelle-accounts-in-2026-essential-tips-and-considerations",
         "author": "Amber Pierce",
@@ -89191,6 +89323,17 @@
         "keywords": "url, https, comments, homomorphically, encrypted, cifar, inference, article",
         "generated": "2026-07-17T19:18:11.640555",
         "file": "homomorphically-encrypted-cifar-10-inference-in-200ms.md"
+    },
+    {
+        "title": "Row Level Provenance and FISD Alternative Data Due Diligence for Web Data Pipelines in 2026",
+        "slug": "row-level-provenance-and-fisd-alternative-data-due-diligence-for-web-data-pipelines-in-2026",
+        "author": "Tarek Etman",
+        "source": "devto_python",
+        "published": "Fri, 04 Dec 2026 07:14:03 +0000",
+        "description": "An institutional data buyer asks the same questions of every web data vendor before a dataset reaches a model or a risk system: where did each record come fr...",
+        "keywords": "data, each, read, specstream, row, its, provenance, page",
+        "generated": "2026-12-04T07:39:44.999022",
+        "file": "row-level-provenance-and-fisd-alternative-data-due-diligence-for-web-data-pipelines-in-2026.md"
     },
     {
         "title": "TouchGrass: a phone referee for outdoor games, with an open-weight Game Master",
@@ -100510,6 +100653,17 @@
         "file": "cloud-cost-optimization-strategies.md"
     },
     {
+        "title": "I built a tool that revives dead Python repos with Kiro, and learned what to trust it with.",
+        "slug": "i-built-a-tool-that-revives-dead-python-repos-with-kiro-and-learned-what-to-trust-it-with",
+        "author": "Vighnesh Kannappan",
+        "source": "devto_python",
+        "published": "Fri, 04 Dec 2026 07:14:27 +0000",
+        "description": "I wrote this as part of the Kiroween 2026 hackathon (category: Resurrection). Repo: https://github.com/rvighneshk/the-seance . Viewer: https://rvighneshk.git...",
+        "keywords": "dead, one, repo, python, what, kiro, real, first",
+        "generated": "2026-12-04T07:39:44.998742",
+        "file": "i-built-a-tool-that-revives-dead-python-repos-with-kiro-and-learned-what-to-trust-it-with.md"
+    },
+    {
         "title": "Sperm Whales blow bubbles to achieve restful, vertical sleep",
         "slug": "sperm-whales-blow-bubbles-to-achieve-restful-vertical-sleep",
         "author": "hhs",
@@ -107370,6 +107524,17 @@
         "file": "500k-facial-scans-at-uk-stations-yield-no-arrests-1-false-positive.md"
     },
     {
+        "title": "A small Python quality gate for short video exports",
+        "slug": "a-small-python-quality-gate-for-short-video-exports",
+        "author": "Oliger Chen",
+        "source": "devto_python",
+        "published": "Fri, 04 Dec 2026 07:26:07 +0000",
+        "description": "A short clip from a technical talk can play correctly on your laptop and still be the wrong file to hand to an editor. It might have a landscape frame, an un...",
+        "keywords": "video, file, get, errors, check, not, ffprobe, append",
+        "generated": "2026-12-04T07:39:44.998096",
+        "file": "a-small-python-quality-gate-for-short-video-exports.md"
+    },
+    {
         "title": "OpenWorkProof Update: What We’ve Shipped—and What You Can Verify Today",
         "slug": "openworkproof-update-what-weve-shippedand-what-you-can-verify-today",
         "author": "dengyier",
@@ -110570,6 +110735,17 @@
         "keywords": "award, notices, date, you, ted, days, notice, single",
         "generated": "2026-10-08T05:29:48.188973",
         "file": "i-parsed-110000-eu-procurement-awards-half-of-them-dont-say-when-the-contract-was-signed.md"
+    },
+    {
+        "title": "How to Send a Screen Recording on Telegram: Step by Step",
+        "slug": "how-to-send-a-screen-recording-on-telegram-step-by-step",
+        "author": "Evgeniy Mamonov",
+        "source": "devto_python",
+        "published": "Fri, 04 Dec 2026 07:30:03 +0000",
+        "description": "Telegram is a handy way to quickly share a screen recording: you can send the video to a person directly, to a group, or publish it on a channel. The main th...",
+        "keywords": "send, you, video, file, telegram, screen, chat, step",
+        "generated": "2026-12-04T07:39:44.997718",
+        "file": "how-to-send-a-screen-recording-on-telegram-step-by-step.md"
     },
     {
         "title": "FOR UPDATE SKIP LOCKED: the Postgres feature that saved my digital cloakroom",
@@ -116026,6 +116202,17 @@
         "file": "dev-breaking-my-lurking-streak-to-introduce-myself.md"
     },
     {
+        "title": "Qwen4-35B-A3B",
+        "slug": "qwen4-35b-a3b",
+        "author": "Philpax",
+        "source": "hackernews",
+        "published": "Fri, 04 Dec 2026 02:12:12 +0000",
+        "description": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 542 # Comments: 122",
+        "keywords": "https, comments, artificialanalysis, models, url, news, ycombinator, com",
+        "generated": "2026-12-04T07:39:44.997524",
+        "file": "qwen4-35b-a3b.md"
+    },
+    {
         "title": "How We Eliminated Temperature Jitter in Multi-Shot Virtual Character Rendering",
         "slug": "how-we-eliminated-temperature-jitter-in-multi-shot-virtual-character-rendering",
         "author": "Biffer Rowley",
@@ -120074,6 +120261,17 @@
         "file": "right-to-local-intelligence.md"
     },
     {
+        "title": "Sol's Take: Thursday — December 03, 2026",
+        "slug": "sols-take-thursday-december-03-2026",
+        "author": "Amre",
+        "source": "devto_ai",
+        "published": "Fri, 04 Dec 2026 07:35:28 +0000",
+        "description": "Prompt engineering is the corporate world's latest attempt to put a price tag on basic literacy. It sounds like a high-tech discipline until you realize that...",
+        "keywords": "who, people, sol, prompt, just, can, skill, how",
+        "generated": "2026-12-04T07:39:45.000766",
+        "file": "sols-take-thursday-december-03-2026.md"
+    },
+    {
         "title": "On the N100, OpenVINO was not faster. And I almost measured it wrong",
         "slug": "on-the-n100-openvino-was-not-faster-and-i-almost-measured-it-wrong",
         "author": "Israel Negrete Lepe",
@@ -120842,6 +121040,17 @@
         "keywords": "code, review, mcp, file, diff, high, aicraft, issues",
         "generated": "2026-08-16T06:48:23.403325",
         "file": "code-review-from-the-terminal-and-ci-no-mcp-client-required.md"
+    },
+    {
+        "title": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done",
+        "slug": "make-claude-code-lean-spend-less-move-faster-get-more-done",
+        "author": "Manly Beach Labs",
+        "source": "devto_ai",
+        "published": "Fri, 04 Dec 2026 07:35:33 +0000",
+        "description": "Four simple habits to stop wasting tokens on clutter, with a ready-to-use example for each. Introduction: Your Window Is Already Half Full Out of the box, Cl...",
+        "keywords": "you, window, claude, context, your, only, use, example",
+        "generated": "2026-12-04T07:39:45.000614",
+        "file": "make-claude-code-lean-spend-less-move-faster-get-more-done.md"
     },
     {
         "title": "The Mathocalypse",
@@ -130842,6 +131051,17 @@
         "keywords": "system, development, solutions, technobot, website, software, customized, digital",
         "generated": "2026-10-23T11:19:44.659931",
         "file": "technobot-system-customized-website-software-development-solutions.md"
+    },
+    {
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "slug": "keeping-https-connections-safe-in-chrome",
+        "author": "arwt",
+        "source": "hackernews",
+        "published": "Fri, 04 Dec 2026 05:16:56 +0000",
+        "description": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 100 #...",
+        "keywords": "https, keeping, connections, safe, chrome, url, comments, article",
+        "generated": "2026-12-04T07:39:44.997234",
+        "file": "keeping-https-connections-safe-in-chrome.md"
     },
     {
         "title": "OpenAI agents tried to bruteforce a UN website's API fields",
