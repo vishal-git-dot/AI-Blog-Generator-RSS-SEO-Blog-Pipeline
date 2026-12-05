@@ -18898,6 +18898,17 @@
         "file": "css-minification-what-it-is-why-it-matters-and-how-to-do-it.md"
     },
     {
+        "title": "[Day 19/30] What SQLite Actually Does When 10 AI Agents Write Shared State at Once",
+        "slug": "day-1930-what-sqlite-actually-does-when-10-ai-agents-write-shared-state-at-once",
+        "author": "Tharusha Nuwansara",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 19:58:31 +0000",
+        "description": "📚 Ordered Python & AI Reliability Curriculum — Days 01 to 21 (Click to Expand) Day 01 — Zero-Dependency Python Circuit Breakers & Self-Repairing JSON Routers...",
+        "keywords": "day, conn, sqlite, python, execute, zero, json, wal",
+        "generated": "2026-12-05T20:10:47.900261",
+        "file": "day-1930-what-sqlite-actually-does-when-10-ai-agents-write-shared-state-at-once.md"
+    },
+    {
         "title": "I Use Development-Driven Specs, Not Spec-Driven Development",
         "slug": "i-use-development-driven-specs-not-spec-driven-development",
         "author": "WaywardGeek",
@@ -23802,6 +23813,17 @@
         "keywords": "linux, desktop, openai, not, chatgpt, official, app, windows",
         "generated": "2026-08-11T19:08:47.093938",
         "file": "chatgpt-desktop-is-officially-documented-for-windows-and-mac-not-linux.md"
+    },
+    {
+        "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+        "slug": "congress-could-put-encrypted-messaging-at-risk-in-next-weeks-defense-vote",
+        "author": "nickslaughter02",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 17:09:04 +0000",
+        "description": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator...",
+        "keywords": "congress, could, put, encrypted, messaging, risk, next, defense",
+        "generated": "2026-12-05T20:10:47.899004",
+        "file": "congress-could-put-encrypted-messaging-at-risk-in-next-weeks-defense-vote.md"
     },
     {
         "title": "Building a county-level B2B list from open map data, with only the emails businesses publish themselves",
@@ -36730,6 +36752,17 @@
         "file": "can-we-automate-the-work-of-a-software-engineer-the-story-behind-healer.md"
     },
     {
+        "title": "AI Agent Harness Testing: Make Refusals Stop the Run",
+        "slug": "ai-agent-harness-testing-make-refusals-stop-the-run",
+        "author": "Anil Prasad",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 19:47:00 +0000",
+        "description": "Nine small tests that prove an AI agent harness fails closed: default-deny egress, halt on refusal, action checks, decoy tools and a hash-chained audit log....",
+        "keywords": "step, log, tool, not, self, return, calls, agent",
+        "generated": "2026-12-05T20:10:47.900625",
+        "file": "ai-agent-harness-testing-make-refusals-stop-the-run.md"
+    },
+    {
         "title": "What to check before launching a vibecoded app: 47 controls across 8 areas",
         "slug": "what-to-check-before-launching-a-vibecoded-app-47-controls-across-8-areas",
         "author": "Jakub",
@@ -40283,6 +40316,17 @@
         "file": "content-length-on-our-api-host-47-answers-carry-it-4-are-chunked-and-gzip-flips-two-more.md"
     },
     {
+        "title": "We count a rollback as a win: build the agent's stop before the agent",
+        "slug": "we-count-a-rollback-as-a-win-build-the-agents-stop-before-the-agent",
+        "author": "iloblique",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 19:52:04 +0000",
+        "description": "We count a rollback as a win. Not because breaking things is good. A rollback proves three things at once: there was a stop to pull, someone saw a reason to ...",
+        "keywords": "not, stop, agent, run, our, one, rollback, what",
+        "generated": "2026-12-05T20:10:47.902673",
+        "file": "we-count-a-rollback-as-a-win-build-the-agents-stop-before-the-agent.md"
+    },
+    {
         "title": "🌱 Little Elsewhere - A Little More Adventure, A Little Less Screen Time",
         "slug": "little-elsewhere-a-little-more-adventure-a-little-less-screen-time",
         "author": "Anwesha",
@@ -42213,6 +42257,17 @@
         "keywords": "not, why, tool, query, mcp, agent, request, user",
         "generated": "2026-07-17T19:18:11.649251",
         "file": "building-an-agentic-navigation-autonomous-execution-system.md"
+    },
+    {
+        "title": "How I Built PDF and Image Tools That Run 100% in the Browser",
+        "slug": "how-i-built-pdf-and-image-tools-that-run-100-in-the-browser",
+        "author": "ALI RAZA",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 19:54:15 +0000",
+        "description": "Most free PDF tools work the same way: you upload a file, a server processes it, you download the result. That's fine for a menu or a flyer, less fine for ...",
+        "keywords": "pdf, await, pages, file, const, out, page, canvas",
+        "generated": "2026-12-05T20:10:47.900986",
+        "file": "how-i-built-pdf-and-image-tools-that-run-100-in-the-browser.md"
     },
     {
         "title": "The Energetic Costs of Cellular Computation (2012)",
@@ -62435,6 +62490,17 @@
         "file": "where-an-e-commerce-explainer-video-belongs-and-what-to-show-in-it.md"
     },
     {
+        "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+        "slug": "dkim-was-introduced-at-a-unlucky-time-or-happy-20-years-of-cve-2008-0166",
+        "author": "robinpie",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 19:12:56 +0000",
+        "description": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 38 # Comments: 0",
+        "keywords": "url, https, comments, dkim, introduced, unlucky, time, happy",
+        "generated": "2026-12-05T20:10:47.898614",
+        "file": "dkim-was-introduced-at-a-unlucky-time-or-happy-20-years-of-cve-2008-0166.md"
+    },
+    {
         "title": "Claude Tag: How the Per-Thread Sandbox Works",
         "slug": "claude-tag-how-the-per-thread-sandbox-works",
         "author": "Max Quimby",
@@ -72289,6 +72355,17 @@
         "file": "el-futuro-de-la-finanza-cmo-defi-y-web3-estn-revolucionando-el-sector.md"
     },
     {
+        "title": "Altana AI: El Grafo Federado de 1.000M USD que Mapea las Cadenas de Suministro Globales",
+        "slug": "altana-ai-el-grafo-federado-de-1000m-usd-que-mapea-las-cadenas-de-suministro-globales",
+        "author": "Daniel",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 19:49:30 +0000",
+        "description": "Publicado originalmente en Datalaria . Un contenedor de semiconductores de potencia desembarca en el puerto de Rotterdam con destino a una planta de automoci...",
+        "keywords": "que, altana, una, los, del, con, por, grafo",
+        "generated": "2026-12-05T20:10:47.903256",
+        "file": "altana-ai-el-grafo-federado-de-1000m-usd-que-mapea-las-cadenas-de-suministro-globales.md"
+    },
+    {
         "title": "Zero Human Auth for AI Agents: How to Replace OAuth with Cryptographic Passport",
         "slug": "zero-human-auth-for-ai-agents-how-to-replace-oauth-with-cryptographic-passport",
         "author": "Mawyxx",
@@ -75884,6 +75961,17 @@
         "file": "mcp-connection-errors-explained-404-on-sse-406-not-acceptable-session-400s-402.md"
     },
     {
+        "title": "[Day 21/30] How to Stop Hallucinated MCP Tool Calls From Escaping Your Python Sandbox",
+        "slug": "day-2130-how-to-stop-hallucinated-mcp-tool-calls-from-escaping-your-python-sandbox",
+        "author": "Tharusha Nuwansara",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 19:59:50 +0000",
+        "description": "📚 Ordered Python & AI Reliability Curriculum — Days 01 to 21 (Click to Expand) Day 01 — Zero-Dependency Python Circuit Breakers & Self-Repairing JSON Routers...",
+        "keywords": "day, self, python, path, json, tool, zero, mcpfirewallerror",
+        "generated": "2026-12-05T20:10:47.899480",
+        "file": "day-2130-how-to-stop-hallucinated-mcp-tool-calls-from-escaping-your-python-sandbox.md"
+    },
+    {
         "title": "Debian has begun voting on the future of AI/LLM contributions",
         "slug": "debian-has-begun-voting-on-the-future-of-aillm-contributions",
         "author": "matheusmoreira",
@@ -76630,6 +76718,17 @@
         "keywords": "taking, over, treasury, subdomains, each, url, https, comments",
         "generated": "2026-11-25T07:53:48.782102",
         "file": "taking-over-us-treasury-subdomains-for-3-each.md"
+    },
+    {
+        "title": "[Day 20/30] Stopping HTTP 429 Retry Storms Across Parallel AI Workers With AIMD Control",
+        "slug": "day-2030-stopping-http-429-retry-storms-across-parallel-ai-workers-with-aimd-control",
+        "author": "Tharusha Nuwansara",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 19:59:11 +0000",
+        "description": "📚 Ordered Python & AI Reliability Curriculum — Days 01 to 21 (Click to Expand) Day 01 — Zero-Dependency Python Circuit Breakers & Self-Repairing JSON Routers...",
+        "keywords": "day, self, python, zero, json, sqlite, upstream, limit",
+        "generated": "2026-12-05T20:10:47.899843",
+        "file": "day-2030-stopping-http-429-retry-storms-across-parallel-ai-workers-with-aimd-control.md"
     },
     {
         "title": "I got tired of forced signups and testing auth flows, so I built a brutally fast disposable email tool.",
@@ -80504,6 +80603,17 @@
         "file": "building-a-community-driven-prompt-library-with-upvote-ranking-and-version-diffing.md"
     },
     {
+        "title": "Yes, P-256 is probably cooked",
+        "slug": "yes-p-256-is-probably-cooked",
+        "author": "int08h",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 17:37:21 +0000",
+        "description": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 21 # Comments: 3",
+        "keywords": "cooked, url, https, com, comments, yes, probably, article",
+        "generated": "2026-12-05T20:10:47.898887",
+        "file": "yes-p-256-is-probably-cooked.md"
+    },
+    {
         "title": "How I replaced 3 SaaS tools with a 50-line Python script",
         "slug": "how-i-replaced-3-saas-tools-with-a-50-line-python-script",
         "author": "David García",
@@ -80568,6 +80678,17 @@
         "keywords": "rune, url, https, com, comments, rust, emacs, article",
         "generated": "2026-11-24T09:19:58.415477",
         "file": "rune-rust-vm-for-emacs.md"
+    },
+    {
+        "title": "Keeping link blocks stable across platforms #u5cfs",
+        "slug": "keeping-link-blocks-stable-across-platforms-u5cfs",
+        "author": "devnote2319",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 19:58:47 +0000",
+        "description": "Related-link blocks should be generated once and appended after the article body; platforms differ in markdown and HTML support. Related Source repository Mb...",
+        "keywords": "link, blocks, platforms, related, keeping, stable, across, should",
+        "generated": "2026-12-05T20:10:47.900794",
+        "file": "keeping-link-blocks-stable-across-platforms-u5cfs.md"
     },
     {
         "title": "What I learned adding diagram and chart slides to a CI-rendered YouTube pipeline",
@@ -85364,6 +85485,17 @@
         "file": "your-pipeline-is-181h-behind-catching-sports-sentiment-leads-with-pulsebit.md"
     },
     {
+        "title": "5 Final Free PDF Tools Every Freelance Accountant Needs — No Signup, No Uploads",
+        "slug": "5-final-free-pdf-tools-every-freelance-accountant-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 19:50:56 +0000",
+        "description": "A client sends a 60-page bank statement and only three pages matter, a scanned return has blank pages in the middle, a report needs page numbers before it go...",
+        "keywords": "pages, page, text, pdf, client, free, watermark, numbers",
+        "generated": "2026-12-05T20:10:47.901195",
+        "file": "5-final-free-pdf-tools-every-freelance-accountant-needs-no-signup-no-uploads.md"
+    },
+    {
         "title": "Streaming Interrupted: How to Debug “Successful” LLM Streams (Before Support Tickets Start)",
         "slug": "streaming-interrupted-how-to-debug-successful-llm-streams-before-support-tickets-start",
         "author": "GWEN",
@@ -88146,6 +88278,17 @@
         "keywords": "agent, kakunin, shield, cryptographic, agents, prompt, compliance, only",
         "generated": "2026-06-14T14:17:29.355196",
         "file": "kakunin-introduces-cryptographic-compliance-shield-to-secure-autonomous-ai-agents.md"
+    },
+    {
+        "title": "5 More Free PDF Tools Every Freelance Accountant Needs — No Signup, No Uploads",
+        "slug": "5-more-free-pdf-tools-every-freelance-accountant-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 19:41:10 +0000",
+        "description": "A client sends a fillable tax form, a scanned invoice arrives sideways, an old report needs editing in Word, a foreign supplier's invoice is in another langu...",
+        "keywords": "pdf, free, client, form, tool, every, one, page",
+        "generated": "2026-12-05T20:10:47.901400",
+        "file": "5-more-free-pdf-tools-every-freelance-accountant-needs-no-signup-no-uploads.md"
     },
     {
         "title": "A responsive breakpoint previewer with no library: an srcdoc iframe is a viewport you can hold in your hand",
@@ -93582,6 +93725,17 @@
         "file": "using-symfony-forms-as-controller-arguments-with-maprequesttoform.md"
     },
     {
+        "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+        "slug": "show-hn-ibex-a-c-engine-for-polars-and-standalone-dsl",
+        "author": "Bootvis",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 18:37:56 +0000",
+        "description": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngi...",
+        "keywords": "polars, ibex, engine, ibexengine, collect, query, dataframe, faster",
+        "generated": "2026-12-05T20:10:47.898800",
+        "file": "show-hn-ibex-a-c-engine-for-polars-and-standalone-dsl.md"
+    },
+    {
         "title": "GLM 5.2 vs Claude: The Ultimate Showdown - Which AI Model Reigns Supreme in Our Exclusive Benchmark Tests?",
         "slug": "glm-52-vs-claude-the-ultimate-showdown-which-ai-model-reigns-supreme-in-our-exclusive-benchmark-tests",
         "author": "Suraj Yadav",
@@ -94141,6 +94295,17 @@
         "keywords": "openai, devday, keynote, event, confirmed, will, developer, exchanges",
         "generated": "2026-09-22T21:06:11.064781",
         "file": "openai-devday-2026-brings-developer-keynote-demos-and-global-exchanges.md"
+    },
+    {
+        "title": "2026-12-06: Are you caching things nobody will read?",
+        "slug": "2026-12-06-are-you-caching-things-nobody-will-read",
+        "author": "Susheem Koul",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 19:58:41 +0000",
+        "description": "These are my notes from Lumer et al. (PwC), Don't Break the Cache: An Evaluation of Prompt Caching for Long-Horizon Agentic Tasks (arXiv:2601.06007v2, 31 J...",
+        "keywords": "prompt, system, paper, tool, cache, gpt, only, not",
+        "generated": "2026-12-05T20:10:47.902393",
+        "file": "2026-12-06-are-you-caching-things-nobody-will-read.md"
     },
     {
         "title": "Telli (YC F24) is hiring engineers and designers [Berlin, on-site]",
@@ -106481,6 +106646,17 @@
         "file": "goes-19-weather-satellite-enters-safe-hold-mode.md"
     },
     {
+        "title": "Beyond Dumb AI Terminals: Slashing Cloud LLM Costs by 90% with Local Models — and the Future of Cloud Commanders + On-Device SLMs",
+        "slug": "beyond-dumb-ai-terminals-slashing-cloud-llm-costs-by-90-with-local-models-and-the-future-of-cloud-commanders-on-device-slms",
+        "author": "Illya Dubovyk",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 19:58:59 +0000",
+        "description": "Most AI products and enterprise pipelines today still follow a brute-force habit: every user prompt, multi-megabyte log file, database dump, or telemetry str...",
+        "keywords": "cloud, local, frontier, model, models, device, every, token",
+        "generated": "2026-12-05T20:10:47.901806",
+        "file": "beyond-dumb-ai-terminals-slashing-cloud-llm-costs-by-90-with-local-models-and-the-future-of-cloud-commanders-on-device-slms.md"
+    },
+    {
         "title": "I Logged Checkmarks for 48 Hours. The Server Encoding Was ASCII.",
         "slug": "i-logged-checkmarks-for-48-hours-the-server-encoding-was-ascii",
         "author": "Taylor Wang",
@@ -106600,6 +106776,17 @@
         "keywords": "routine, one, post, day, memory, run, don, prompt",
         "generated": "2026-11-12T00:20:19.772737",
         "file": "routines-that-run-my-day.md"
+    },
+    {
+        "title": "List this week's new SEC Form D filings by state in Python",
+        "slug": "list-this-weeks-new-sec-form-d-filings-by-state-in-python",
+        "author": "DataForge",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 19:54:05 +0000",
+        "description": "When a private company or fund raises money under an exemption such as Rule 506(b), it files a Form D with the SEC within 15 days of the first sale. The fili...",
+        "keywords": "form, inc, rule, edgar, not, sec, per, fund",
+        "generated": "2026-12-05T20:10:47.900418",
+        "file": "list-this-weeks-new-sec-form-d-filings-by-state-in-python.md"
     },
     {
         "title": "The SSRF guard your MCP fetch_url tool is missing",
@@ -116774,6 +116961,17 @@
         "file": "rebuilding-our-electron-meeting-recording-engine-in-swift.md"
     },
     {
+        "title": "A trend needs a consistent definition",
+        "slug": "a-trend-needs-a-consistent-definition",
+        "author": "Shawdai Marie",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 20:00:00 +0000",
+        "description": "This field note and its illustration were prepared with AI assistance. Imagine that a tracker expands its model inclusion criteria in July. A steeper line mi...",
+        "keywords": "definition, trend, needs, consistent, its, illustration, reading, research",
+        "generated": "2026-12-05T20:10:47.901469",
+        "file": "a-trend-needs-a-consistent-definition.md"
+    },
+    {
         "title": "XGBoost for NIFTY: Feature Engineering Deep Dive (83 Features Explained)",
         "slug": "xgboost-for-nifty-feature-engineering-deep-dive-83-features-explained",
         "author": "shakti tiwari",
@@ -117927,6 +118125,17 @@
         "keywords": "una, typesafe, langchain, los, que, jev, gateway, choice",
         "generated": "2026-09-20T20:35:13.097809",
         "file": "jev-typesafe-ai-langchain-vercel-ai-gateway.md"
+    },
+    {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "slug": "joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography",
+        "author": "aghuang",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 17:22:31 +0000",
+        "description": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 424 # Comments: 370",
+        "keywords": "joint, statement, openai, recent, advances, https, com, comments",
+        "generated": "2026-12-05T20:10:47.898948",
+        "file": "joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography.md"
     },
     {
         "title": "Jeff – Jev-compatible 0.8B decision models, trained at home, ~30 ms",
@@ -121535,6 +121744,17 @@
         "keywords": "sentiment, stock, market, pulsebit, articles, json, your, you",
         "generated": "2026-07-13T09:37:40.645731",
         "file": "your-pipeline-is-122h-behind-catching-stock-market-sentiment-leads-with-pulsebit.md"
+    },
+    {
+        "title": "How to Trim Audio for a DIY Podcast — Free, in Your Browser",
+        "slug": "how-to-trim-audio-for-a-diy-podcast-free-in-your-browser",
+        "author": "zjch022",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 19:58:52 +0000",
+        "description": "AudioCutter is a free online audio cutter that runs entirely in your browser, and it is the simplest way I know to clean up a DIY podcast episode before publ...",
+        "keywords": "episode, step, your, trim, cut, audiocutter, noise, project",
+        "generated": "2026-12-05T20:10:47.900743",
+        "file": "how-to-trim-audio-for-a-diy-podcast-free-in-your-browser.md"
     },
     {
         "title": "When AI Agents Go Off-Script: What OpenAI and Anthropic's Recent Incidents Teach Us About Exposure",
