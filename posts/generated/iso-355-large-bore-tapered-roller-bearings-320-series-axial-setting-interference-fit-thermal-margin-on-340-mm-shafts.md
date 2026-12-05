@@ -1,0 +1,34 @@
+---
+title: "ISO 355 Large-Bore Tapered Roller Bearings (320 Series): Axial Setting, Interference Fit & Thermal Margin on 340 mm Shafts"
+slug: "iso-355-large-bore-tapered-roller-bearings-320-series-axial-setting-interference-fit-thermal-margin-on-340-mm-shafts"
+author: "ZQM Bearings"
+source: "devto_python"
+published: "Sat, 05 Dec 2026 06:48:22 +0000"
+description: "On heavy industrial gearboxes, roll-neck drives, and mineral-processing gear units above 300 mm bore, single-row tapered roller bearings in the ISO 355 320 s..."
+keywords: "axial, clearance, radial, bearing, shaft, roller, iso, tapered"
+generated: "2026-12-05T07:00:30.573281"
+---
+
+# ISO 355 Large-Bore Tapered Roller Bearings (320 Series): Axial Setting, Interference Fit & Thermal Margin on 340 mm Shafts
+
+## Overview
+
+On heavy industrial gearboxes, roll-neck drives, and mineral-processing gear units above 300 mm bore, single-row tapered roller bearings in the ISO 355 320 series pair a compact cross-section with high combined radial and axial capacity. Yet early spalling and thermal lockup still appear even when the catalog ISO 281 L10 fatigue rating looks comfortable on paper. The root cause is almost always assembly geometry: crews treat a single-row tapered roller bearing like a radial cylindrical bearing, skipping the paired axial setting check and overlooking how shaft interference fit plus operating temperature delta (ΔT) reshape internal clearance. 1. Real Geometry Baseline: 32068 Single-Row Tapered Roller Bearing Take the 32068 single-row tapered roller bearing as a heavy-drivetrain reference (verified against ISO 355 boundary dimensions): Parameter Symbol Value Bore diameter d 340 mm Outside diameter D 520 mm Total bearing width T 112 mm Inner ring (cone) width B 106 mm Outer ring (cup) width C 90 mm Basic dynamic load rating Cr 1,650 kN Basic static load rating C0r 3,150 kN Calculation factor e 0.37 Axial load factors Y / Y0 1.6 / 0.88 Effective load center a 103.5 mm Approximate mass m 78.7 kg Notice the T = 112 mm vs. B = 106 mm vs. C = 90 mm step difference. Unlike deep-groove or spherical roller bearings, the cup and cone are separable, and no fixed radial clearance (such as CN or C3) exists in the box . Working clearance—or controlled preload—only exists after you pair the bearing against a second opposed tapered roller bearing in a back-to-back (DB) or face-to-face (DF) arrangement. 2. Why DB vs. DF Reacts Differently to Shaft Heating In a steel gearbox or steel rolling mill drivetrain , the shaft typically runs 15 °C to 30 °C hotter than the cast housing. Steel expands at roughly α ≈ 11.5 × 10⁻⁶ /°C: Face-to-face (DF / X-arrangement): Axial shaft elongation pushes the cones toward each other, reducing axial clearance and increasing preload. Over a 900 mm bearing span at ΔT = 25 °C, shaft growth reaches 0.259 mm —enough to wipe out a tight cold bench setting and seize the rollers. Back-to-back (DB / O-arrangement): Effective load centers sit further apart ( Leff = L + 2a , adding 207 mm of moment stiffness on a 32068 pair). Axial shaft elongation tends to open axial clearance slightly, whereas radial ring heating narrows it—making DB far more forgiving on long, hot shafts. 3. Quick Python Verification: Thermal Growth & Equivalent Axial/Radial Ratio Before specifying shim thickness or spacer width, check both axial elongation and the equivalent radial clearance conversion ( Gr ≈ Ga / (2e) ) directly in Python: def tapered_setting_check ( d_mm : float , D_mm : float , e_factor : float , span_mm : float , delta_t_c : float , cold_axial_clearance_mm : float , arrangement : str = "DB" , ) -> dict : alpha = 11.5e-6 # 1/degC for bearing & shaft steel axial_growth = alpha * span_mm * delta_t_c # Radial raceway thermal tightening approximation (~0.8 * D) radial_thermal_loss = alpha * ( 0.8 * D_mm ) * delta_t_c axial_equiv_radial_loss = radial_thermal_loss * 2.0 * e_factor if arrangement . upper ( ) == "DF" : hot_axial = cold_axial_clearance_mm - axial_growth - axial_equiv_radial_loss else : # DB: axial shaft growth opens clearance, radial delta-T closes it hot_axial = cold_axial_clearance_mm + axial_growth - axial_equiv_radial_loss hot_radial_equiv = hot_axial / ( 2.0 * e_factor ) return { "arrangement" : arrangement . upper ( ) , "axial_shaft_growth_mm" : round ( axial_growth , 3 ) , "radial_thermal_loss_mm" : round ( radial_thermal_loss , 3 ) , "hot_axial_clearance_mm" : round ( hot_axial , 3 ) , "hot_radial_equiv_mm" : round ( hot_radial_equiv , 3 ) , } # Example: Paired 32068 bearings (d=340 mm, D=520 mm, e=0.37) on 900 mm span, dT=25 C for mode in ( "DB" , "DF" ) : print ( tapered_setting_check ( 340 , 520 , 0.37 , 900 , 25 , 0.25 , mode ) ) Running this check shows the contrast immediately for a 0.250 mm cold axial end-play setting: DB: Hot axial clearance stays positive ( +0.420 mm , radial equivalent +0.568 mm ), preserving oil film stability. DF: Hot axial clearance collapses to -0.097 mm (unintended heavy thermal preload), driving cage heating and rapid roller-end scoring. 4. Shaft Interference Fit & Free Engineering Checks At 340 mm bore under heavy rotating radial load, a loose shaft invites inner-ring creep and fretting corrosion, while an overly tight r6 fit demands controlled induction mounting (110 °C to 120 °C max, never above 125 °C for standard stabilized rings) and raises cone hoop stress. You can cross-check shaft and housing ISO 286 tolerances and clearance budgets using our ISO 286 Fit and Clearance Calculator , or estimate paired service life under combined radial and axial load with the ISO 281 Bearing Life Calculator . Pre-Assembly Checklist for 320-Series Gearbox Rebuilds Verify matched cup and cone seat widths ( T , B , C ) directly against the housing and spacer drawing before final grinding. Never assume catalog C3 radial clearance applies to a single-row tapered roller bearing—specify target bench axial end-play ( Ga ) or preload force explicitly on the print. Confirm oil-lubrication return clearance at the large end of the rollers, where centrifugal pumping drives oil outward. For custom spacer grinding, limiting-speed verification, or matched DB/DF sets, send assembly drawings directly via the ZQM Bearings Engineering Contact Page ( info@zqmbearings.com ).
+
+## Key Insights
+
+This article was discovered from the latest RSS feeds and automatically transformed into a readable blog post.
+
+### What You Should Know
+
+- Trending topic in the developer community
+- Relevant technology discussion
+- Worth exploring for deeper research
+
+## Original Source
+
+https://dev.to/zqmbearings/iso-355-large-bore-tapered-roller-bearings-320-series-axial-setting-interference-fit-thermal-2dcm
+
+## Conclusion
+
+Technology moves quickly. Following curated RSS feeds helps developers stay informed about emerging tools, frameworks, and industry trends.

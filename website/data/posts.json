@@ -6259,6 +6259,17 @@
         "file": "age-verification-is-just-a-precursor-to-automated-attribution-of-speech.md"
     },
     {
+        "title": "Connection refused on SSH right after adding your key: fail2ban did it",
+        "slug": "connection-refused-on-ssh-right-after-adding-your-key-fail2ban-did-it",
+        "author": "Ahmed Adil Abuzaid",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 07:00:04 +0000",
+        "description": "You add your public key to the server, try to log in, and get Permission denied (publickey) . You change something small, try again, and again. Then the erro...",
+        "keywords": "ssh, you, your, connection, user, log, sudo, key",
+        "generated": "2026-12-05T07:00:30.574266",
+        "file": "connection-refused-on-ssh-right-after-adding-your-key-fail2ban-did-it.md"
+    },
+    {
         "title": "Building a DeFi Yield Scanner with Python and AI",
         "slug": "building-a-defi-yield-scanner-with-python-and-ai",
         "author": "Nexus Intelligence Research",
@@ -7260,6 +7271,17 @@
         "file": "why-repeated-chatgpt-runs-change-how-businesses-measure-ai-visibility.md"
     },
     {
+        "title": "Une séquence d'emails automatique : ce que je teste avant l'envoi",
+        "slug": "une-squence-demails-automatique-ce-que-je-teste-avant-lenvoi",
+        "author": "Amine Affif",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 07:00:00 +0000",
+        "description": "Sur une plateforme de réservation, j'ai mis en place une séquence d'emails automatique. Un email qui part tout seul a un défaut : on ne le relit plus. S'il e...",
+        "keywords": "une, email, avant, envoi, part, les, avec, automatique",
+        "generated": "2026-12-05T07:00:30.574415",
+        "file": "une-squence-demails-automatique-ce-que-je-teste-avant-lenvoi.md"
+    },
+    {
         "title": "Create research plots with Claude Code and Academic Plotting",
         "slug": "create-research-plots-with-claude-code-and-academic-plotting",
         "author": "SkillGild",
@@ -7401,6 +7423,17 @@
         "keywords": "your, you, crypto, loan, assets, collateral, can, omnilender",
         "generated": "2026-07-12T13:38:55.220056",
         "file": "need-2500-fast-why-a-secure-crypto-loan-wins.md"
+    },
+    {
+        "title": "I'm 19 and built a Python course that runs entirely in the browser. Here's how it works",
+        "slug": "im-19-and-built-a-python-course-that-runs-entirely-in-the-browser-heres-how-it-works",
+        "author": "Paul Nercessian",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 06:56:52 +0000",
+        "description": "I'm an IB student in Dubai. A few months ago I started teaching a small weekly Python class to friends, and the same thing kept happening every week. Someone...",
+        "keywords": "you, python, few, first, run, people, each, page",
+        "generated": "2026-12-05T07:00:30.572814",
+        "file": "im-19-and-built-a-python-course-that-runs-entirely-in-the-browser-heres-how-it-works.md"
     },
     {
         "title": "Vibe Coding Is Fun Until You Deploy AI-Generated Code",
@@ -8215,6 +8248,17 @@
         "keywords": "python, electra, like, you, eight, hours, negotiating, sitcom",
         "generated": "2026-08-31T22:41:18.926550",
         "file": "eight-hours-negotiating-python-my-ai-sitcom.md"
+    },
+    {
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "slug": "openai-smooth-four-dimensional-poincar-conjecture-disproved-pdf",
+        "author": "xhevahir",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 01:56:13 +0000",
+        "description": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 156 # Comments: 84",
+        "keywords": "openai, https, com, comments, smooth, four, dimensional, conjecture",
+        "generated": "2026-12-05T07:00:30.572553",
+        "file": "openai-smooth-four-dimensional-poincar-conjecture-disproved-pdf.md"
     },
     {
         "title": "Verified LinkedIn Accounts",
@@ -14144,6 +14188,17 @@
         "keywords": "suno, com, warner, download, help, music, wav, pro",
         "generated": "2026-08-06T08:45:23.999093",
         "file": "suno.md"
+    },
+    {
+        "title": "Build a Live-Web Research Agent with LangChain, Thordata SERP and GPT",
+        "slug": "build-a-live-web-research-agent-with-langchain-thordata-serp-and-gpt",
+        "author": "Thordata",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 06:43:49 +0000",
+        "description": "Models don't know what happened this week. They know a lot, and then they hit a cutoff date, and everything after that is guesswork. If you are building anyt...",
+        "keywords": "agent, model, you, search, langchain, api, tool, result",
+        "generated": "2026-12-05T07:00:30.573887",
+        "file": "build-a-live-web-research-agent-with-langchain-thordata-serp-and-gpt.md"
     },
     {
         "title": "How to Calculate Square Footage for Any Room Shape (Rectangle, Circle, Triangle, L-Shape)",
@@ -22361,6 +22416,17 @@
         "keywords": "product, not, useful, pricing, support, users, workflow, what",
         "generated": "2026-09-01T04:32:01.153083",
         "file": "a-practical-workflow-for-testing-what-if-scenarios-with-ai-agents.md"
+    },
+    {
+        "title": "How to Validate an Instruction-Tuning JSONL Dataset Before Training",
+        "slug": "how-to-validate-an-instruction-tuning-jsonl-dataset-before-training",
+        "author": "Thordata",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 06:48:18 +0000",
+        "description": "Generating an instruction-tuning dataset is only the first step. A JSONL file can look correct in a text editor and still contain problems that affect traini...",
+        "keywords": "validation, record, field, json, report, dataset, training, can",
+        "generated": "2026-12-05T07:00:30.573642",
+        "file": "how-to-validate-an-instruction-tuning-jsonl-dataset-before-training.md"
     },
     {
         "title": "Your SearXNG JSON integration works on your own instance and silently breaks on everyone else's. Here's why.",
@@ -32517,6 +32583,17 @@
         "file": "find-aliexpress-best-sellers-in-python-ranked-by-exact-order-count.md"
     },
     {
+        "title": "Get more data: 2,101 clones, 454 GB, 163 MB of product",
+        "slug": "get-more-data-2101-clones-454-gb-163-mb-of-product",
+        "author": "Hrijul Dey",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 07:00:05 +0000",
+        "description": "I said get more data. The machine heard clone everything. 2,101 repos. 454 GB. The durable product: 163 MB. Scaffolding to product: 2,700:1. This is post...",
+        "keywords": "data, clone, disk, product, machine, get, more, its",
+        "generated": "2026-12-05T07:00:30.575278",
+        "file": "get-more-data-2101-clones-454-gb-163-mb-of-product.md"
+    },
+    {
         "title": "Dynamics 365 Finance OData Returns Only One Company: How to Read Them All",
         "slug": "dynamics-365-finance-odata-returns-only-one-company-how-to-read-them-all",
         "author": "Aimpex Resources Group LLC",
@@ -34209,6 +34286,17 @@
         "keywords": "clawk, url, https, com, comments, show, give, coding",
         "generated": "2026-07-13T14:46:38.572905",
         "file": "show-hn-clawk-give-coding-agents-a-disposable-linux-vm-not-your-laptop.md"
+    },
+    {
+        "title": "The Commit Message That Saves You Six Months Later",
+        "slug": "the-commit-message-that-saves-you-six-months-later",
+        "author": "Easy Profit Guide",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 06:58:15 +0000",
+        "description": "The commit message is the cheapest documentation you will ever write, and the one you will read most often. Six months from now, git log is the only record o...",
+        "keywords": "message, you, will, why, what, not, commit, one",
+        "generated": "2026-12-05T07:00:30.575089",
+        "file": "the-commit-message-that-saves-you-six-months-later.md"
     },
     {
         "title": "What it's like to let Claude Code subagents run a company",
@@ -46505,6 +46593,17 @@
         "file": "ms-paint-remote-code-execution-vulnerability.md"
     },
     {
+        "title": "Time trackers that work for Linux developers",
+        "slug": "time-trackers-that-work-for-linux-developers",
+        "author": "Kobe Cuppens",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 07:00:03 +0000",
+        "description": "The right time tracker for a Linux developer depends on where the work happens. TimeUno cannot track a Linux desktop. It has a headless Linux agent for serve...",
+        "keywords": "you, linux, timeuno, time, desktop, agent, your, work",
+        "generated": "2026-12-05T07:00:30.575524",
+        "file": "time-trackers-that-work-for-linux-developers.md"
+    },
+    {
         "title": "Your 2026 Dev.to Masterclass: Syndicating Technical Content for DevRel Outreach &amp; Canonical Backlink Mastery",
         "slug": "your-2026-devto-masterclass-syndicating-technical-content-for-devrel-outreach-amp-canonical-backlink-mastery",
         "author": "Baba Yaga",
@@ -46525,6 +46624,17 @@
         "keywords": "music, game, out, built, clef, studio, godot, ace",
         "generated": "2026-06-15T05:01:58.097897",
         "file": "two-tools-one-goal-music-generation-with-game-dev-in-mind.md"
+    },
+    {
+        "title": "AI Invoice Processing: Costs, Controls and ERP Integration",
+        "slug": "ai-invoice-processing-costs-controls-and-erp-integration",
+        "author": "Norbert E. Boros",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 07:00:00 +0000",
+        "description": "AI invoice processing is worth investigating when your finance team spends too much time moving supplier information from documents into accounting software....",
+        "keywords": "your, not, invoice, extraction, supplier, document, can, review",
+        "generated": "2026-12-05T07:00:30.576371",
+        "file": "ai-invoice-processing-costs-controls-and-erp-integration.md"
     },
     {
         "title": "To deter bioterrorism, U.S. imposes new rules on ordering synthetic DNA",
@@ -46613,6 +46723,17 @@
         "keywords": "agent, article, cost, gsc, aideazz, content, xyz, claude",
         "generated": "2026-07-22T19:34:31.394140",
         "file": "gsc-gap-analysis-from-15-queries-to-automated-publishing.md"
+    },
+    {
+        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+        "slug": "betterspice-is-a-free-open-source-spice-circuit-simulator",
+        "author": "zdw",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 04:52:49 +0000",
+        "description": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 34 # Comments: 8",
+        "keywords": "url, https, com, comments, betterspice, free, open, source",
+        "generated": "2026-12-05T07:00:30.572258",
+        "file": "betterspice-is-a-free-open-source-spice-circuit-simulator.md"
     },
     {
         "title": "How to Set Up a Daily AI Briefing for Your Business",
@@ -55281,6 +55402,17 @@
         "keywords": "memory, agent, one, not, protocol, cell, you, own",
         "generated": "2026-10-04T12:05:49.596225",
         "file": "my-agents-kept-forgetting-each-other-so-i-wrote-a-protocol-about-it.md"
+    },
+    {
+        "title": "ISO 355 Large-Bore Tapered Roller Bearings (320 Series): Axial Setting, Interference Fit & Thermal Margin on 340 mm Shafts",
+        "slug": "iso-355-large-bore-tapered-roller-bearings-320-series-axial-setting-interference-fit-thermal-margin-on-340-mm-shafts",
+        "author": "ZQM Bearings",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 06:48:22 +0000",
+        "description": "On heavy industrial gearboxes, roll-neck drives, and mineral-processing gear units above 300 mm bore, single-row tapered roller bearings in the ISO 355 320 s...",
+        "keywords": "axial, clearance, radial, bearing, shaft, roller, iso, tapered",
+        "generated": "2026-12-05T07:00:30.573281",
+        "file": "iso-355-large-bore-tapered-roller-bearings-320-series-axial-setting-interference-fit-thermal-margin-on-340-mm-shafts.md"
     },
     {
         "title": "Quality video on local hardware: the Elsewhere Unfolds workflow",
@@ -72212,6 +72344,17 @@
         "file": "9-mvp-development-mistakes-that-quietly-delay-launch-in-2026.md"
     },
     {
+        "title": "What broke when I enabled PQC for Git and SSH",
+        "slug": "what-broke-when-i-enabled-pqc-for-git-and-ssh",
+        "author": "tukHelix",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 04:34:53 +0000",
+        "description": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Po...",
+        "keywords": "url, https, comments, what, broke, when, enabled, pqc",
+        "generated": "2026-12-05T07:00:30.572349",
+        "file": "what-broke-when-i-enabled-pqc-for-git-and-ssh.md"
+    },
+    {
         "title": "Nigeria’s critical minerals are attracting fresh global attention.",
         "slug": "nigerias-critical-minerals-are-attracting-fresh-global-attention",
         "author": "Tobs Jesse",
@@ -87520,6 +87663,17 @@
         "file": "getdeved-open-source-system-design-platform.md"
     },
     {
+        "title": "How to Trim Audio for a White Noise Sleep Video — Free, in Your Browser",
+        "slug": "how-to-trim-audio-for-a-white-noise-sleep-video-free-in-your-browser",
+        "author": "zjch022",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 06:59:24 +0000",
+        "description": "A good white noise video is boring in the best way: steady, unchanging sound that masks the world and lets people sleep. The hard part is making ten hours of...",
+        "keywords": "your, noise, video, trim, audio, white, sleep, loop",
+        "generated": "2026-12-05T07:00:30.574942",
+        "file": "how-to-trim-audio-for-a-white-noise-sleep-video-free-in-your-browser.md"
+    },
+    {
         "title": "How to scrape product prices, stock and GTIN from any online store",
         "slug": "how-to-scrape-product-prices-stock-and-gtin-from-any-online-store",
         "author": "Hay Equipos",
@@ -87816,6 +87970,17 @@
         "keywords": "why, ideal, language, assisted, software, engineering, url, https",
         "generated": "2026-08-11T19:08:47.088116",
         "file": "why-go-is-an-ideal-language-for-ai-assisted-software-engineering.md"
+    },
+    {
+        "title": "The Flag Never Measured What the Agent Could See",
+        "slug": "the-flag-never-measured-what-the-agent-could-see",
+        "author": "AheadKit",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 07:00:00 +0000",
+        "description": "I expected the split to dissolve the nine. That was the point of running it: take the nine correct answers still flagged at threshold 2, split the single che...",
+        "keywords": "not, flag, two, use, runs, see, run, answer",
+        "generated": "2026-12-05T07:00:30.576712",
+        "file": "the-flag-never-measured-what-the-agent-could-see.md"
     },
     {
         "title": "FastAPI: rastrea correos duplicados con run IDs",
@@ -95362,6 +95527,17 @@
         "keywords": "print, def, hello, output, functions, function, name, arguments",
         "generated": "2026-06-07T09:24:56.816990",
         "file": "python-function.md"
+    },
+    {
+        "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+        "slug": "caddy-pqc-disabling-256-bit-ecc-using-p-384-lets-encrypt-cert",
+        "author": "reader9274",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 02:33:21 +0000",
+        "description": "Article URL: https://www.triplebit.org/blog/pqc-2026-caddy/ Comments URL: https://news.ycombinator.com/item?id=50769564 Points: 13 # Comments: 0",
+        "keywords": "caddy, pqc, url, https, comments, disabling, bit, ecc",
+        "generated": "2026-12-05T07:00:30.572434",
+        "file": "caddy-pqc-disabling-256-bit-ecc-using-p-384-lets-encrypt-cert.md"
     },
     {
         "title": "Gemini 4 Argon Built the Eiffel Tower and Paris in 3D From 8 Images, in One Night ($48.97)",
@@ -119029,6 +119205,17 @@
         "file": "what-if-your-ai-assistant-could-actually-do-things-while-you-sleep.md"
     },
     {
+        "title": "The 5 Python scripts that replace $50/month small-business tools",
+        "slug": "the-5-python-scripts-that-replace-50month-small-business-tools",
+        "author": "Austin Ackermann",
+        "source": "devto_python",
+        "published": "Sat, 05 Dec 2026 06:49:39 +0000",
+        "description": "A one-person shop ends up paying for a lead cleaner, an inbox sorter, an invoice tracker, a content tool, and a weekly report tool — roughly $50 a month for ...",
+        "keywords": "one, five, sample, small, lead, cleaner, inbox, invoice",
+        "generated": "2026-12-05T07:00:30.572990",
+        "file": "the-5-python-scripts-that-replace-50month-small-business-tools.md"
+    },
+    {
         "title": "Wappalyzer Paywalled Itself in 2023. Here's the OSS-Powered Replacement",
         "slug": "wappalyzer-paywalled-itself-in-2023-heres-the-oss-powered-replacement",
         "author": "NexGenData",
@@ -121502,6 +121689,17 @@
         "keywords": "redis, uuid, websocket, can, user, more, when, you",
         "generated": "2026-11-24T22:10:49.160733",
         "file": "i-built-a-social-app-here-is-what-ive-learned-about-real-time-communication.md"
+    },
+    {
+        "title": "A Website Cost Calculator You Measure Out With a Tape (React + Motion)",
+        "slug": "a-website-cost-calculator-you-measure-out-with-a-tape-react-motion",
+        "author": "Pooja Deliver Website",
+        "source": "devto_webdev",
+        "published": "Sat, 05 Dec 2026 06:59:40 +0000",
+        "description": "Agencies and freelancers have a pricing problem: every project is different, so the pricing page says Contact us, and half the visitors leave without ever ...",
+        "keywords": "tape, phase, piece, price, motion, weeks, pieces, one",
+        "generated": "2026-12-05T07:00:30.574756",
+        "file": "a-website-cost-calculator-you-measure-out-with-a-tape-react-motion.md"
     },
     {
         "title": "I designed a comfort-food landing page for the person who feeds everyone else first",
@@ -130547,6 +130745,17 @@
         "file": "poverty-inspired-me-to-fix-a-wine-cant-do-this-timeout.md"
     },
     {
+        "title": "Pipedream Cybersecurity Incident",
+        "slug": "pipedream-cybersecurity-incident",
+        "author": "xishi",
+        "source": "hackernews",
+        "published": "Sat, 05 Dec 2026 05:43:42 +0000",
+        "description": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 7 # Comme...",
+        "keywords": "url, https, com, comments, pipedream, cybersecurity, incident, article",
+        "generated": "2026-12-05T07:00:30.572117",
+        "file": "pipedream-cybersecurity-incident.md"
+    },
+    {
         "title": "Agent Sentry: a 400-line local sidecar that watches what your AI coding agent is about to do",
         "slug": "agent-sentry-a-400-line-local-sidecar-that-watches-what-your-ai-coding-agent-is-about-to-do",
         "author": "MaxHagl",
@@ -131612,6 +131821,17 @@
         "keywords": "url, https, comments, apt, encounters, third, kind, article",
         "generated": "2026-06-14T04:46:39.565043",
         "file": "apt-encounters-of-the-third-kind.md"
+    },
+    {
+        "title": "Reading Log #5 — It went from 51% to 96%. Here is what that number does not say.",
+        "slug": "reading-log-5-it-went-from-51-to-96-here-is-what-that-number-does-not-say",
+        "author": "Hrijul Dey",
+        "source": "devto_ai",
+        "published": "Sat, 05 Dec 2026 07:00:00 +0000",
+        "description": "Reading Log — a serialized research diary. One system, one gaming GPU, one week of public benchmarks: what broke, what was falsified, and the day it learned ...",
+        "keywords": "what, one, real, not, public, log, never, every",
+        "generated": "2026-12-05T07:00:30.575707",
+        "file": "reading-log-5-it-went-from-51-to-96-here-is-what-that-number-does-not-say.md"
     },
     {
         "title": "MCP 2026-07-28 Specification: transport going stateless",
