@@ -1496,6 +1496,17 @@
         "file": "how-i-built-an-ai-to-read-the-market-every-morning.md"
     },
     {
+        "title": "Web Search on Bedrock Runtime GA: Regions, IAM Trap and Pricing Gaps",
+        "slug": "web-search-on-bedrock-runtime-ga-regions-iam-trap-and-pricing-gaps",
+        "author": "Damien Gallagher",
+        "source": "devto_ai",
+        "published": "Tue, 08 Dec 2026 17:52:31 +0000",
+        "description": "TL;DR Web Search on Amazon Bedrock, the built-in server-side search tool, now works on the bedrock-runtime endpoint for OpenAI GPT frontier models. It alread...",
+        "keywords": "bedrock, search, you, web, runtime, not, guide, what",
+        "generated": "2026-12-08T17:57:13.711607",
+        "file": "web-search-on-bedrock-runtime-ga-regions-iam-trap-and-pricing-gaps.md"
+    },
+    {
         "title": "Best AI Chatbot for Freight Forwarders, Licensed Customs Brokers, Port Drayage, Intermodal LTL Carriers & Bonded Warehouses (2026 Guide)",
         "slug": "best-ai-chatbot-for-freight-forwarders-licensed-customs-brokers-port-drayage-intermodal-ltl-carriers-bonded-warehouses-2026-guide",
         "author": "Thunaivi Support",
@@ -6886,6 +6897,17 @@
         "file": "a-40ms-go-garbage-collector-pause-caused-by-swap.md"
     },
     {
+        "title": "PDF to Text Python: Scanned PDFs, Receipts, Tables",
+        "slug": "pdf-to-text-python-scanned-pdfs-receipts-tables",
+        "author": "dobrebogdan19",
+        "source": "devto_python",
+        "published": "Tue, 08 Dec 2026 17:50:33 +0000",
+        "description": "Your pdf to text python script loops over a folder of PDFs, and some files come back as empty strings. Others return text, but the invoice table is a stream ...",
+        "keywords": "text, pdf, ocr, invoice, page, layer, tables, you",
+        "generated": "2026-12-08T17:57:13.709188",
+        "file": "pdf-to-text-python-scanned-pdfs-receipts-tables.md"
+    },
+    {
         "title": "Three Sets, One Diff: A Write-Set Glossary, a Four-Leaf Tree, and a Worked Example at Every Leaf",
         "slug": "three-sets-one-diff-a-write-set-glossary-a-four-leaf-tree-and-a-worked-example-at-every-leaf",
         "author": "Taylor Lin",
@@ -8611,6 +8633,17 @@
         "keywords": "cpu, device, model, gpu, pocket, inference, not, llama",
         "generated": "2026-07-31T08:56:54.069390",
         "file": "pocket-running-a-35b-model-on-cpu-with-llamacpp-34x-over-bonsai.md"
+    },
+    {
+        "title": "AI writes 300-file PRs now. Here's how to still read them",
+        "slug": "ai-writes-300-file-prs-now-heres-how-to-still-read-them",
+        "author": "Mykola Sedletskyi",
+        "source": "devto_ai",
+        "published": "Tue, 08 Dec 2026 17:51:05 +0000",
+        "description": "AI coding agents made pull requests a lot bigger. The code is often fine, but reviewing it isn't: you open a 60-file PR, GitHub lists the files alphabeticall...",
+        "keywords": "you, code, github, read, then, atlas, cli, file",
+        "generated": "2026-12-08T17:57:13.712060",
+        "file": "ai-writes-300-file-prs-now-heres-how-to-still-read-them.md"
     },
     {
         "title": "The Interim Computer Museum",
@@ -11814,6 +11847,17 @@
         "file": "replacing-a-spreadsheet-report-with-an-automated-workflow-a-practical-checklist.md"
     },
     {
+        "title": "Count the Files Your Workspace Leaves Out",
+        "slug": "count-the-files-your-workspace-leaves-out",
+        "author": "Dakota Lin",
+        "source": "devto_ai",
+        "published": "Tue, 08 Dec 2026 17:53:10 +0000",
+        "description": "Count the Files Your Workspace Leaves Out In WorkBuddy Enterprise, the workspace selector at the lower left of the input box sets the directory for the task;...",
+        "keywords": "not, root, file, outside, work, selected, task, rule",
+        "generated": "2026-12-08T17:57:13.711276",
+        "file": "count-the-files-your-workspace-leaves-out.md"
+    },
+    {
         "title": "LLMs won't break symmetric crypto",
         "slug": "llms-wont-break-symmetric-crypto",
         "author": "rowbin",
@@ -13706,6 +13750,17 @@
         "file": "mcp-vs-simple-scripts-when-to-actually-use-mcp-in-production.md"
     },
     {
+        "title": "Life has seven secrets but I can only remember one at a time",
+        "slug": "life-has-seven-secrets-but-i-can-only-remember-one-at-a-time",
+        "author": "rafaelc",
+        "source": "hackernews",
+        "published": "Tue, 08 Dec 2026 16:36:12 +0000",
+        "description": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 10 #...",
+        "keywords": "life, has, seven, secrets, but, can, url, https",
+        "generated": "2026-12-08T17:57:13.707791",
+        "file": "life-has-seven-secrets-but-i-can-only-remember-one-at-a-time.md"
+    },
+    {
         "title": "AI for Small Shopify Brands: Elevate Your Content & Operations",
         "slug": "ai-for-small-shopify-brands-elevate-your-content-operations",
         "author": "EShopSet",
@@ -14595,6 +14650,17 @@
         "keywords": "land, geographical, mapping, information, data, map, maps, digital",
         "generated": "2026-11-15T05:48:55.491526",
         "file": "how-cadastral-maps-work-understanding-gis-geojson-and-digital-land-mapping.md"
+    },
+    {
+        "title": "I Turned Off Copilot",
+        "slug": "i-turned-off-copilot",
+        "author": "Nolan Miller",
+        "source": "devto_ai",
+        "published": "Tue, 08 Dec 2026 17:51:52 +0000",
+        "description": "About a month ago, I deleted the Github Copilot plugin from my Neovim configuration. I don't think I've ever encountered a technology that I'm more conflicte...",
+        "keywords": "llm, work, off, copilot, than, been, even, have",
+        "generated": "2026-12-08T17:57:13.711893",
+        "file": "i-turned-off-copilot.md"
     },
     {
         "title": "We put a free, unlimited LLM inside a static web page — Transformers.js + a 135M model, zero servers",
@@ -45889,6 +45955,17 @@
         "file": "best-email-subject-lines-for-online-course-launch.md"
     },
     {
+        "title": "5 Free PDF Tools Every Bellhop Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-bellhop-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Tue, 08 Dec 2026 17:49:26 +0000",
+        "description": "5 Free PDF Tools Every Bellhop Needs — No Signup, No Uploads A bellhop's day runs on paper as much as on luggage and lifts: a hand-written luggage tag a gues...",
+        "keywords": "pdf, luggage, one, form, free, delivery, tool, pages",
+        "generated": "2026-12-08T17:57:13.710647",
+        "file": "5-free-pdf-tools-every-bellhop-needs-no-signup-no-uploads.md"
+    },
+    {
         "title": "Converting iPhone HEVC Videos to Telegram Video Avatars with ffmpeg",
         "slug": "converting-iphone-hevc-videos-to-telegram-video-avatars-with-ffmpeg",
         "author": "liveavabot",
@@ -54590,6 +54667,17 @@
         "file": "janitor-ai-api-proxy.md"
     },
     {
+        "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+        "slug": "the-eu-is-sneaking-chat-control-mass-surveillance-through-the-backdoor",
+        "author": "iamnothere",
+        "source": "hackernews",
+        "published": "Tue, 08 Dec 2026 16:59:41 +0000",
+        "description": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 69 # Comme...",
+        "keywords": "sneaking, mass, surveillance, url, https, com, comments, chat",
+        "generated": "2026-12-08T17:57:13.707705",
+        "file": "the-eu-is-sneaking-chat-control-mass-surveillance-through-the-backdoor.md"
+    },
+    {
         "title": "从造Agent到管Agent：2026年7月，AI Agent行业正在经历什么？",
         "slug": "agentagent20267ai-agent",
         "author": "llimage",
@@ -54698,6 +54786,17 @@
         "keywords": "browser, your, webgl, test, three, web, build, graphics",
         "generated": "2026-10-03T20:51:29.011195",
         "file": "how-to-generate-interactive-threejs-3d-web-scenes-with-zero-build-setup.md"
+    },
+    {
+        "title": "I built an open-source calculator for Seedance 2.5 video pricing",
+        "slug": "i-built-an-open-source-calculator-for-seedance-25-video-pricing",
+        "author": "wu zhichao",
+        "source": "devto_python",
+        "published": "Tue, 08 Dec 2026 17:48:11 +0000",
+        "description": "AI video pricing is a mess. Every provider quotes a different unit — per second, per clip, per credit, per month — and the number on the pricing page is rare...",
+        "keywords": "calculator, second, pricing, per, prices, source, seedance, model",
+        "generated": "2026-12-08T17:57:13.709734",
+        "file": "i-built-an-open-source-calculator-for-seedance-25-video-pricing.md"
     },
     {
         "title": "I Built My Own AI Assistant on a $30 SSD — Here's How (Free Course)",
@@ -58713,6 +58812,17 @@
         "file": "deepseek-v4-and-kimi-k3-weights-match-nvidia-blackwell-chips-researchers-allege.md"
     },
     {
+        "title": "How to Trim Audio for a Tag Game Video — Free, in Your Browser",
+        "slug": "how-to-trim-audio-for-a-tag-game-video-free-in-your-browser",
+        "author": "zjch022",
+        "source": "devto_webdev",
+        "published": "Tue, 08 Dec 2026 17:52:18 +0000",
+        "description": "A game of tag moves fast, and the audio should match. Long stretches of running with no talking, wind noise, and shouts that trail off can make a fun game fe...",
+        "keywords": "audio, cut, tag, step, you, keep, trim, game",
+        "generated": "2026-12-08T17:57:13.709933",
+        "file": "how-to-trim-audio-for-a-tag-game-video-free-in-your-browser.md"
+    },
+    {
         "title": "WireGuard: el protocolo VPN que cabe en menos de 4.000 líneas",
         "slug": "wireguard-el-protocolo-vpn-que-cabe-en-menos-de-4000-lneas",
         "author": "lu1tr0n",
@@ -60141,6 +60251,17 @@
         "keywords": "python, tags, tutorial, architecture, devops, password, site, your",
         "generated": "2026-08-21T12:57:11.254880",
         "file": "build-a-configuration-management-system-with-python.md"
+    },
+    {
+        "title": "Frank Miller, Comic Book Titan, Dies at 69",
+        "slug": "frank-miller-comic-book-titan-dies-at-69",
+        "author": "toomanyrichies",
+        "source": "hackernews",
+        "published": "Tue, 08 Dec 2026 17:15:28 +0000",
+        "description": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news...",
+        "keywords": "frank, miller, url, https, com, news, comments, comic",
+        "generated": "2026-12-08T17:57:13.707358",
+        "file": "frank-miller-comic-book-titan-dies-at-69.md"
     },
     {
         "title": "Why Your React Frontend Crashes When an LLM Streams Malformed JSON",
@@ -73081,6 +73202,17 @@
         "file": "mcp-servers-explained-how-ai-agents-connect-to-real-world-services.md"
     },
     {
+        "title": "Wat een stekkerbatterij oplevert na 2027: één regressie op open data per energieleverancier",
+        "slug": "wat-een-stekkerbatterij-oplevert-na-2027-n-regressie-op-open-data-per-energieleverancier",
+        "author": "Stekkergids",
+        "source": "devto_python",
+        "published": "Tue, 08 Dec 2026 17:49:29 +0000",
+        "description": "Op 1 januari 2027 stopt in Nederland de salderingsregeling. Wat je zonnepanelen terugleveren, wordt dan niet meer weggestreept tegen wat je afneemt. Je krijg...",
+        "keywords": "per, een, jaar, dat, kwh, leverancier, het, terugleververgoeding",
+        "generated": "2026-12-08T17:57:13.709460",
+        "file": "wat-een-stekkerbatterij-oplevert-na-2027-n-regressie-op-open-data-per-energieleverancier.md"
+    },
+    {
         "title": "A team name is an identity, a recovery code and a display label, and the only thing we validate is the length",
         "slug": "a-team-name-is-an-identity-a-recovery-code-and-a-display-label-and-the-only-thing-we-validate-is-the-length",
         "author": "Daniel Pertu",
@@ -74399,6 +74531,17 @@
         "keywords": "web, development, best, practices, generative, integration, building, autonomous",
         "generated": "2026-09-02T03:54:59.713989",
         "file": "building-the-autonomous-web-best-practices-for-generative-ai-integration-in-web-development.md"
+    },
+    {
+        "title": "What overtime actually costs an employer: the math behind the 1.5x",
+        "slug": "what-overtime-actually-costs-an-employer-the-math-behind-the-15x",
+        "author": "Mobeen Ahmed",
+        "source": "devto_webdev",
+        "published": "Tue, 08 Dec 2026 17:49:45 +0000",
+        "description": "Most people read an overtime line from the worker's side of the payslip. I build pay calculators, so I keep having to read it from the other side as well: wh...",
+        "keywords": "overtime, hours, rate, worker, pay, not, week, gross",
+        "generated": "2026-12-08T17:57:13.710333",
+        "file": "what-overtime-actually-costs-an-employer-the-math-behind-the-15x.md"
     },
     {
         "title": "LLM-as-Judge Position Bias: Swapping A/B Flipped 87 of 300 Verdicts",
@@ -111947,6 +112090,17 @@
         "file": "nox-metals-yc-s25-is-hiring-swe.md"
     },
     {
+        "title": "Nano Banana 3",
+        "slug": "nano-banana-3",
+        "author": "ollin",
+        "source": "hackernews",
+        "published": "Tue, 08 Dec 2026 17:03:55 +0000",
+        "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=508109...",
+        "keywords": "nano, banana, url, https, models, comments, article, blog",
+        "generated": "2026-12-08T17:57:13.707506",
+        "file": "nano-banana-3.md"
+    },
+    {
         "title": "Sécuriser les agents IA avec un pipeline de vérification en 12 étapes",
         "slug": "scuriser-les-agents-ia-avec-un-pipeline-de-vrification-en-12-tapes",
         "author": "Edison Flores",
@@ -112275,6 +112429,17 @@
         "keywords": "have, today, cpp, till, language, transition, day, covered",
         "generated": "2026-09-01T16:22:54.367623",
         "file": "transition-day-1.md"
+    },
+    {
+        "title": "140 Days of Self-Learning Web Development , What's Next?",
+        "slug": "140-days-of-self-learning-web-development-whats-next",
+        "author": "DevenTest",
+        "source": "devto_webdev",
+        "published": "Tue, 08 Dec 2026 17:49:51 +0000",
+        "description": "Hey everyone! I've been learning full-stack web development as a self-taught developer for the past 140 days, and I've been documenting my entire journey thr...",
+        "keywords": "learning, youtube, days, self, web, development, next, been",
+        "generated": "2026-12-08T17:57:13.710139",
+        "file": "140-days-of-self-learning-web-development-whats-next.md"
     },
     {
         "title": "From Prototype to Production: A Practical EVT/DVT/PVT Readiness Checklist",
@@ -122769,6 +122934,17 @@
         "file": "running-claude-code-and-codex-together-instead-of-choosing-one.md"
     },
     {
+        "title": "I turned my portfolio into a 3D world you explore with a robot",
+        "slug": "i-turned-my-portfolio-into-a-3d-world-you-explore-with-a-robot",
+        "author": "Gabriel Zapata",
+        "source": "devto_webdev",
+        "published": "Tue, 08 Dec 2026 17:49:59 +0000",
+        "description": "I turned my portfolio into a 3D world you explore with a robot. Instead of yet another page with sections, I built a valley of mountains at night: each mount...",
+        "keywords": "you, explore, robot, turned, portfolio, world, built, valley",
+        "generated": "2026-12-08T17:57:13.710051",
+        "file": "i-turned-my-portfolio-into-a-3d-world-you-explore-with-a-robot.md"
+    },
+    {
         "title": "Mistral's New Agents SDK Runs Tool Calls Without Asking by Default. Set a Policy First",
         "slug": "mistrals-new-agents-sdk-runs-tool-calls-without-asking-by-default-set-a-policy-first",
         "author": "Gabriel Anhaia",
@@ -126971,6 +127147,17 @@
         "file": "json-mode-vs-structured-output-vs-zod-parsing-which-guarantees-shape.md"
     },
     {
+        "title": "I built an anti-sycophancy AI skill and black-box audited Cursor, Bolt.new, and Linear with hard HTTP/DOM proof",
+        "slug": "i-built-an-anti-sycophancy-ai-skill-and-black-box-audited-cursor-boltnew-and-linear-with-hard-httpdom-proof",
+        "author": "ropzislaw",
+        "source": "devto_ai",
+        "published": "Tue, 08 Dec 2026 17:54:43 +0000",
+        "description": "Every time you ask an AI assistant to review your new landing page, SaaS, or PR, it gives you the exact same polite lie: Overall great work! Clean UI, solid...",
+        "keywords": "cursor, new, http, code, live, skill, zero, mobile",
+        "generated": "2026-12-08T17:57:13.710941",
+        "file": "i-built-an-anti-sycophancy-ai-skill-and-black-box-audited-cursor-boltnew-and-linear-with-hard-httpdom-proof.md"
+    },
+    {
         "title": "Apple Watch Series 12",
         "slug": "apple-watch-series-12",
         "author": "Lealen",
@@ -130712,6 +130899,17 @@
         "file": "a-free-json-jwt-toolkit-in-the-browser-format-validate-inspect.md"
     },
     {
+        "title": "Gradient Boosting Classifier Explained with Python:",
+        "slug": "gradient-boosting-classifier-explained-with-python",
+        "author": "Rudra prasad Panigrahi",
+        "source": "devto_python",
+        "published": "Tue, 08 Dec 2026 17:52:12 +0000",
+        "description": "Gradient Boosting Classifier Explained with Python: How Can Multiple Weak Models Build One Strong Model? Have you ever wondered whether a machine learning mo...",
+        "keywords": "boosting, model, gradient, learning, trees, can, how, tree",
+        "generated": "2026-12-08T17:57:13.708544",
+        "file": "gradient-boosting-classifier-explained-with-python.md"
+    },
+    {
         "title": "Fallen Victim to an Online Scam OR lost Cryptocurrency or password forgotten. Contact Zeus Crypto Recovery Services",
         "slug": "fallen-victim-to-an-online-scam-or-lost-cryptocurrency-or-password-forgotten-contact-zeus-crypto-recovery-services",
         "author": "Mich Miuel",
@@ -130864,6 +131062,17 @@
         "keywords": "agent, tool, hooks, claude, sdk, not, hook, can",
         "generated": "2026-10-05T23:55:08.862398",
         "file": "pretooluse-or-posttooluse-where-to-put-a-check-in-the-claude-agent-sdk.md"
+    },
+    {
+        "title": "Historical soccer odds in Python: every Premier League match with closing prices per bookmaker",
+        "slug": "historical-soccer-odds-in-python-every-premier-league-match-with-closing-prices-per-bookmaker",
+        "author": "Aurelix Solutions",
+        "source": "devto_python",
+        "published": "Tue, 08 Dec 2026 17:51:23 +0000",
+        "description": "Every Premier League match of past seasons with closing odds per bookmaker, scores and implied probabilities, ready for your betting model. That is what this...",
+        "keywords": "odds, per, bookmaker, league, closing, prices, season, matches",
+        "generated": "2026-12-08T17:57:13.708788",
+        "file": "historical-soccer-odds-in-python-every-premier-league-match-with-closing-prices-per-bookmaker.md"
     },
     {
         "title": "I kept drawing rectangles in Figma to save colors, so I built a color board",
@@ -134934,6 +135143,17 @@
         "keywords": "jwt, your, debugger, tokens, verify, json, web, token",
         "generated": "2026-06-30T04:06:54.984388",
         "file": "jwt-debugger-decode-verify-json-web-tokens-in-your-browser.md"
+    },
+    {
+        "title": "State of AI 2026 by OpenRouter",
+        "slug": "state-of-ai-2026-by-openrouter",
+        "author": "vinhnx",
+        "source": "hackernews",
+        "published": "Tue, 08 Dec 2026 17:00:16 +0000",
+        "description": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 7 # Comments: 0",
+        "keywords": "state, openrouter, url, https, comments, article, news, ycombinator",
+        "generated": "2026-12-08T17:57:13.707596",
+        "file": "state-of-ai-2026-by-openrouter.md"
     },
     {
         "title": "Run Tokens Make Email CI Less Fragile",
