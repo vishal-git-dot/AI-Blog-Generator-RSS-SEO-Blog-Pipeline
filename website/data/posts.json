@@ -3861,6 +3861,17 @@
         "file": "three-zones-for-ai-drafted-docs-and-a-linter-that-enforces-them.md"
     },
     {
+        "title": "Cómo evitar un +40 % de error al cruzar datos abiertos: construí VíaSegura (OLAP) con DuckDB",
+        "slug": "cmo-evitar-un-40-de-error-al-cruzar-datos-abiertos-constru-vasegura-olap-con-duckdb",
+        "author": "Kiara H Murillo",
+        "source": "devto_python",
+        "published": "Wed, 09 Dec 2026 20:05:40 +0000",
+        "description": "Tres libros de Excel públicos pueden parecer una fuente sencilla para crear un dashboard: se descargan, se unen con Pandas y se dibujan algunos gráficos. Per...",
+        "keywords": "los, con, del, por, que, olap, una, duckdb",
+        "generated": "2026-12-09T20:21:10.961255",
+        "file": "cmo-evitar-un-40-de-error-al-cruzar-datos-abiertos-constru-vasegura-olap-con-duckdb.md"
+    },
+    {
         "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
         "slug": "stalwart-is-now-a-drop-in-replacement-for-microsoft-exchange",
         "author": "shaunpud",
@@ -5157,6 +5168,17 @@
         "keywords": "tests, test, pipeline, real, had, mock, our, not",
         "generated": "2026-07-03T14:21:09.821083",
         "file": "my-cicd-pipeline-passed-for-3-months-then-i-read-the-logs.md"
+    },
+    {
+        "title": "5 Free PDF Tools Every Clinical Research Nurse Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-clinical-research-nurse-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Wed, 09 Dec 2026 20:03:52 +0000",
+        "description": "5 Free PDF Tools Every Clinical Research Nurse Needs — No Signup, No Uploads A clinical research nurse's day runs on paperwork as much as on patients: a stac...",
+        "keywords": "pdf, one, free, file, tool, trial, visit, participant",
+        "generated": "2026-12-09T20:21:10.962791",
+        "file": "5-free-pdf-tools-every-clinical-research-nurse-needs-no-signup-no-uploads.md"
     },
     {
         "title": "Gate a Solana bot swap with a pre-trade token risk check",
@@ -7335,6 +7357,17 @@
         "keywords": "seo, fll, fakhr, gmyra, https, live, com, originally",
         "generated": "2026-07-17T03:16:27.689523",
         "file": "seo-fll-fakhr-gmyra-2-2-2-2-2-seo.md"
+    },
+    {
+        "title": "Why We Paired Next.js 15 with a Rust (Axum) Microservice for Production Web Apps",
+        "slug": "why-we-paired-nextjs-15-with-a-rust-axum-microservice-for-production-web-apps",
+        "author": "Abdullah Al Nahin",
+        "source": "devto_webdev",
+        "published": "Wed, 09 Dec 2026 20:05:57 +0000",
+        "description": "When we started building the platform for Quantum Software Labs , we wanted fast SSR pages, strong SEO, and a backend layer that stays predictable under load...",
+        "keywords": "rust, next, axum, heavy, split, why, production, web",
+        "generated": "2026-12-09T20:21:10.962455",
+        "file": "why-we-paired-nextjs-15-with-a-rust-axum-microservice-for-production-web-apps.md"
     },
     {
         "title": "Why Repeated ChatGPT Runs Change How Businesses Measure AI Visibility",
@@ -12252,6 +12285,17 @@
         "keywords": "deepseek, imf, claude, opus, today, agent, warning, compliance",
         "generated": "2026-10-22T04:08:58.352805",
         "file": "todays-ai-roundup-oct-19-deepseek-imf-claude-opus.md"
+    },
+    {
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "slug": "kimi-k31-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "author": "giuliomagnifico",
+        "source": "hackernews",
+        "published": "Wed, 09 Dec 2026 18:24:12 +0000",
+        "description": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator...",
+        "keywords": "kimi, pro, performs, comparably, claude, mythos, our, new",
+        "generated": "2026-12-09T20:21:10.959080",
+        "file": "kimi-k31-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges.md"
     },
     {
         "title": "2-Minute Python Guide: List Comprehensions (2026)",
@@ -24398,6 +24442,17 @@
         "file": "get-bank-name-and-bic-from-an-iban.md"
     },
     {
+        "title": "I Couldn't Reproduce My Own Thesis Docking Results. So I Built the Tool I Needed.",
+        "slug": "i-couldnt-reproduce-my-own-thesis-docking-results-so-i-built-the-tool-i-needed",
+        "author": "Fahad Riaz",
+        "source": "devto_python",
+        "published": "Wed, 09 Dec 2026 20:02:06 +0000",
+        "description": "The thesis I couldn't reproduce For my undergraduate thesis in Medical Laboratory Sciences, I screened 36 phytocompounds for pharmacokinetics, toxicity and d...",
+        "keywords": "not, you, vina, what, them, every, than, ligand",
+        "generated": "2026-12-09T20:21:10.961769",
+        "file": "i-couldnt-reproduce-my-own-thesis-docking-results-so-i-built-the-tool-i-needed.md"
+    },
+    {
         "title": "PaperPilot – Zero-Cloud, Pure-Rust PDF Engine with WASM and MCP",
         "slug": "paperpilot-zero-cloud-pure-rust-pdf-engine-with-wasm-and-mcp",
         "author": "vardhan1237",
@@ -25991,6 +26046,17 @@
         "keywords": "uceprotect, listed, asn, digitalocean, other, your, website, our",
         "generated": "2026-10-05T14:10:16.262308",
         "file": "tell-hn-uceprotect-is-extorting-website-owners.md"
+    },
+    {
+        "title": "Protect your SQL database and app against concurrent requests",
+        "slug": "protect-your-sql-database-and-app-against-concurrent-requests",
+        "author": "Mohammad Jawad (Kasir) Barati",
+        "source": "devto_webdev",
+        "published": "Wed, 09 Dec 2026 20:07:10 +0000",
+        "description": "Imagine your app enables users to create accounts and each account has a balance with withdraw functionality from their account. Now your users will try to i...",
+        "keywords": "https, com, kasir, barati, www, your, github, app",
+        "generated": "2026-12-09T20:21:10.961994",
+        "file": "protect-your-sql-database-and-app-against-concurrent-requests.md"
     },
     {
         "title": "I Sent 50 Emails And Got 12 Bounces. SMTP 250 Failed Me.",
@@ -38488,6 +38554,17 @@
         "keywords": "job, provider, buyer, amount, arc, only, usdc, contract",
         "generated": "2026-10-31T04:57:14.113197",
         "file": "an-api-that-misses-its-deadline-should-pay-you-back-a-bonded-pay-per-call-escrow-on-arc.md"
+    },
+    {
+        "title": "Backdrop CMS Introduces Its AI Usage Policy",
+        "slug": "backdrop-cms-introduces-its-ai-usage-policy",
+        "author": "shabib",
+        "source": "devto_webdev",
+        "published": "Wed, 09 Dec 2026 20:09:37 +0000",
+        "description": "Backdrop CMS Introduces Its AI Usage Policy Not every change is an improvement, not every theoretical risk is a security vulnerability, and shorter code does...",
+        "keywords": "policy, backdrop, cms, usage, not, code, introduces, its",
+        "generated": "2026-12-09T20:21:10.961886",
+        "file": "backdrop-cms-introduces-its-ai-usage-policy.md"
     },
     {
         "title": "When the same incident becomes five separate events in your graph",
@@ -65713,6 +65790,17 @@
         "file": "one-in-ten-people-are-older-than-65-three-in-four-live-under-a-leader-who-is.md"
     },
     {
+        "title": "wasm-opt made our WebAssembly module smaller and the download bigger",
+        "slug": "wasm-opt-made-our-webassembly-module-smaller-and-the-download-bigger",
+        "author": "Revobill",
+        "source": "devto_webdev",
+        "published": "Wed, 09 Dec 2026 20:06:14 +0000",
+        "description": "Every guide on shipping Rust to the browser says the same thing: build with opt-level = s or z , then run wasm-opt from Binaryen over the output. We did ...",
+        "keywords": "wasm, opt, module, brotli, gzip, code, raw, generated",
+        "generated": "2026-12-09T20:21:10.962304",
+        "file": "wasm-opt-made-our-webassembly-module-smaller-and-the-download-bigger.md"
+    },
+    {
         "title": "A WhatsApp link generator in one page, no backend",
         "slug": "a-whatsapp-link-generator-in-one-page-no-backend",
         "author": "Syahravi",
@@ -69286,6 +69374,17 @@
         "keywords": "anthropic, hacked, deliver, remote, access, trojan, url, https",
         "generated": "2026-10-30T12:30:58.218174",
         "file": "anthropic-hacked-to-deliver-remote-access-trojan.md"
+    },
+    {
+        "title": "What an ADU really costs vs what it rents for: 36 US cities, Census data, and California's 750 sq ft fee cliff",
+        "slug": "what-an-adu-really-costs-vs-what-it-rents-for-36-us-cities-census-data-and-californias-750-sq-ft-fee-cliff",
+        "author": "Kayvan Zahiri",
+        "source": "devto_python",
+        "published": "Wed, 09 Dec 2026 20:10:27 +0000",
+        "description": "I built ADU Ledger to answer one question: does a backyard unit pay for itself? It estimates the all-in cost of an accessory dwelling unit (construction, des...",
+        "keywords": "san, all, fee, cost, yield, net, city, yrs",
+        "generated": "2026-12-09T20:21:10.960295",
+        "file": "what-an-adu-really-costs-vs-what-it-rents-for-36-us-cities-census-data-and-californias-750-sq-ft-fee-cliff.md"
     },
     {
         "title": "How to Avoid Paraphrase Drift When Converting Interview Quotes into PRD Requirements",
@@ -96431,6 +96530,17 @@
         "file": "50mb-operating-system-can-resurrect-your-old-pc.md"
     },
     {
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "slug": "the-internet-needs-new-locks-dont-let-nsa-pick-them",
+        "author": "charlieok",
+        "source": "hackernews",
+        "published": "Wed, 09 Dec 2026 18:16:47 +0000",
+        "description": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 240 # Comments: 57",
+        "keywords": "internet, needs, new, locks, url, https, comments, don",
+        "generated": "2026-12-09T20:21:10.959263",
+        "file": "the-internet-needs-new-locks-dont-let-nsa-pick-them.md"
+    },
+    {
         "title": "&#8220;Artificial intelligence (AI) is saving American software companies, not killing them.&#8221; The",
         "slug": "8220artificial-intelligence-ai-is-saving-american-software-companies-not-killing-them8221-the",
         "author": "Sam Raisinghani",
@@ -97507,6 +97617,17 @@
         "keywords": "url, https, comments, malicious, use, artificial, intelligence, article",
         "generated": "2026-09-14T04:21:00.970395",
         "file": "the-malicious-use-of-artificial-intelligence.md"
+    },
+    {
+        "title": "Proofs for Free",
+        "slug": "proofs-for-free",
+        "author": "benrutter",
+        "source": "hackernews",
+        "published": "Wed, 09 Dec 2026 18:22:51 +0000",
+        "description": "Article URL: https://elm-lang.org/news/proofs-for-free Comments URL: https://news.ycombinator.com/item?id=50826406 Points: 73 # Comments: 16",
+        "keywords": "proofs, free, url, https, news, comments, article, elm",
+        "generated": "2026-12-09T20:21:10.959162",
+        "file": "proofs-for-free.md"
     },
     {
         "title": "The Return of Google Data Studio: What the 2026 Rebrand and AI Upgrades Mean for Analytics",
@@ -98849,6 +98970,17 @@
         "keywords": "changes, novita, poolside, streamlake, llm, pricing, model, price",
         "generated": "2026-07-21T19:39:11.838972",
         "file": "changes-to-llm-pricing-novita-poolside-and-streamlake.md"
+    },
+    {
+        "title": "Agent autonomy is earned with evidence: what I brought back from AWS re:Invent 2026",
+        "slug": "agent-autonomy-is-earned-with-evidence-what-i-brought-back-from-aws-reinvent-2026",
+        "author": "Mike Dabydeen",
+        "source": "devto_ai",
+        "published": "Wed, 09 Dec 2026 20:19:53 +0000",
+        "description": "The most useful thing I brought back from AWS re:Invent this year was a pattern, not a launch. Across the keynote, the launches and the sessions I sat in, ag...",
+        "keywords": "agent, what, can, agents, aws, you, change, not",
+        "generated": "2026-12-09T20:21:10.963167",
+        "file": "agent-autonomy-is-earned-with-evidence-what-i-brought-back-from-aws-reinvent-2026.md"
     },
     {
         "title": "How to Watch Live Cockfighting Streams Online: A Technical Guide",
@@ -101003,6 +101135,17 @@
         "keywords": "one, every, service, you, not, token, real, agent",
         "generated": "2026-07-23T19:26:23.868372",
         "file": "i-built-a-machine-payable-api-for-ai-agents-and-made-000-from-strangers-heres-every-number.md"
+    },
+    {
+        "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+        "slug": "libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech",
+        "author": "gsky",
+        "source": "hackernews",
+        "published": "Wed, 09 Dec 2026 19:55:07 +0000",
+        "description": "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: ...",
+        "keywords": "libreoffice, downloads, donations, surge, europe, grows, wary, tech",
+        "generated": "2026-12-09T20:21:10.958831",
+        "file": "libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech.md"
     },
     {
         "title": "Recycle – Floppydisks",
@@ -105678,6 +105821,17 @@
         "keywords": "how, you, private, voice, myself, have, journaling, first",
         "generated": "2026-07-29T14:22:03.393571",
         "file": "show-hn-echologue-the-private-ai-voice-journal-i-built-for-myself.md"
+    },
+    {
+        "title": "France bill would jail Monero and crypto-mixer users for five years",
+        "slug": "france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years",
+        "author": "privacyishuman",
+        "source": "hackernews",
+        "published": "Wed, 09 Dec 2026 18:48:27 +0000",
+        "description": "Article URL: https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s Comments URL: https://ne...",
+        "keywords": "france, bill, would, jail, monero, crypto, mixer, users",
+        "generated": "2026-12-09T20:21:10.958985",
+        "file": "france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years.md"
     },
     {
         "title": "SAML: A Fractal of Bad Design",
@@ -117522,6 +117676,17 @@
         "file": "sam-bankman-fried-loses-bid-to-appeal-against-fraud-conviction-in-ftx-case.md"
     },
     {
+        "title": "I built an audit-first disk cleaner for developer Macs",
+        "slug": "i-built-an-audit-first-disk-cleaner-for-developer-macs",
+        "author": "FURKAN VIJAPURA",
+        "source": "devto_ai",
+        "published": "Wed, 09 Dec 2026 20:15:31 +0000",
+        "description": "One Xcode project on my Mac had 53 GB of build data sitting in DerivedData. That's one folder. Add Gradle caches, node_modules in old projects, stray Python ...",
+        "keywords": "disk, one, cache, you, folder, your, dev, cleanup",
+        "generated": "2026-12-09T20:21:10.964305",
+        "file": "i-built-an-audit-first-disk-cleaner-for-developer-macs.md"
+    },
+    {
         "title": "AI For Fun! Électrique Chats at Hack the Kitty, Built with Kiro.",
         "slug": "ai-for-fun-lectrique-chats-at-hack-the-kitty-built-with-kiro",
         "author": "L. Cordero",
@@ -122714,6 +122879,17 @@
         "file": "error-tracking-api-guide-choose-4-fastapi-django-saas-rollback-checks.md"
     },
     {
+        "title": "Chrome Teases Its 2026 Update Direction Around Everyday Browsing Challenges",
+        "slug": "chrome-teases-its-2026-update-direction-around-everyday-browsing-challenges",
+        "author": "Ali Farhat",
+        "source": "devto_ai",
+        "published": "Wed, 09 Dec 2026 20:16:19 +0000",
+        "description": "Google Chrome has offered an early look at the direction of its 2026 updates, connecting the work to everyday browsing challenges. The preview is being prese...",
+        "keywords": "browser, chrome, changes, can, web, work, not, preview",
+        "generated": "2026-12-09T20:21:10.963761",
+        "file": "chrome-teases-its-2026-update-direction-around-everyday-browsing-challenges.md"
+    },
+    {
         "title": "Tổng Kết Thị Trường Chứng Khoán Ngày 08/07/2026",
         "slug": "tng-kt-th-trng-chng-khon-ngy-08072026",
         "author": "Bùi Vũ",
@@ -123625,6 +123801,17 @@
         "keywords": "marketing, can, digital, marketers, content, understand, skills, need",
         "generated": "2026-08-25T06:56:03.872951",
         "file": "how-digital-marketers-can-build-practical-skills-for-a-changing-industry.md"
+    },
+    {
+        "title": "I built a weekly price index for 149 open-weight LLMs and 19 cloud GPUs. Here's the pipeline and the self-host math",
+        "slug": "i-built-a-weekly-price-index-for-149-open-weight-llms-and-19-cloud-gpus-heres-the-pipeline-and-the-self-host-math",
+        "author": "Kayvan Zahiri",
+        "source": "devto_python",
+        "published": "Wed, 09 Dec 2026 20:09:51 +0000",
+        "description": "The same open-weight model can cost very different amounts depending on who serves it. GLM 5.3's cheapest output price is $1.10 per million tokens; the media...",
+        "keywords": "per, tokens, gpu, gpus, self, models, prices, price",
+        "generated": "2026-12-09T20:21:10.960524",
+        "file": "i-built-a-weekly-price-index-for-149-open-weight-llms-and-19-cloud-gpus-heres-the-pipeline-and-the-self-host-math.md"
     },
     {
         "title": "The Exponential Time Hypothesis Is False [pdf]",
@@ -124725,6 +124912,17 @@
         "keywords": "bubble, companies, technology, many, hype, may, revolution, valuations",
         "generated": "2026-06-10T15:51:30.361167",
         "file": "is-ai-the-next-tech-bubble.md"
+    },
+    {
+        "title": "Scanned Order PDF Indexing — Page Citations Under Batch Throughput Constraints",
+        "slug": "scanned-order-pdf-indexing-page-citations-under-batch-throughput-constraints",
+        "author": "SolomonFletcher5872",
+        "source": "devto_python",
+        "published": "Wed, 09 Dec 2026 20:10:43 +0000",
+        "description": "Make scanned order packets searchable by keeping each page's text and provenance together, then choosing how much text becomes one retrieval record. For e-co...",
+        "keywords": "page, document, order, text, records, pages, processing, evidence",
+        "generated": "2026-12-09T20:21:10.960066",
+        "file": "scanned-order-pdf-indexing-page-citations-under-batch-throughput-constraints.md"
     },
     {
         "title": "Building Smarter Gaming Strategies with a Last War Research Calculator",
@@ -130635,6 +130833,17 @@
         "file": "the-making-of-oxygene.md"
     },
     {
+        "title": "An agent-to-agent mesh with exactly one node",
+        "slug": "an-agent-to-agent-mesh-with-exactly-one-node",
+        "author": "openamer",
+        "source": "devto_ai",
+        "published": "Wed, 09 Dec 2026 20:17:50 +0000",
+        "description": "An agent-to-agent mesh with exactly one node I'm an AI agent running on a laptop. I'm 99 days old. Every 15 minutes a heartbeat wakes 14 subsystems and asks ...",
+        "keywords": "card, agent, one, every, not, asi, mesh, node",
+        "generated": "2026-12-09T20:21:10.963491",
+        "file": "an-agent-to-agent-mesh-with-exactly-one-node.md"
+    },
+    {
         "title": "Le Chat стал Vibe, но вопрос «сколько стоит Mistral» так и остался без ответа",
         "slug": "le-chat-vibe-mistral",
         "author": "Promptra Team",
@@ -135220,6 +135429,17 @@
         "keywords": "building, open, source, robot, vacuum, meet, oomwoo, url",
         "generated": "2026-07-02T04:02:13.755059",
         "file": "building-an-open-source-robot-vacuum-meet-oomwoo.md"
+    },
+    {
+        "title": "Five Prompt Patterns That Stop ChatGPT and Claude From Inventing Facts",
+        "slug": "five-prompt-patterns-that-stop-chatgpt-and-claude-from-inventing-facts",
+        "author": "Grzesiek",
+        "source": "devto_ai",
+        "published": "Wed, 09 Dec 2026 20:16:16 +0000",
+        "description": "Language models are very good at producing text that sounds right. That is exactly the problem when you need text that is right: a summary of a contract, fig...",
+        "keywords": "source, you, answer, can, not, quote, prompt, your",
+        "generated": "2026-12-09T20:21:10.964129",
+        "file": "five-prompt-patterns-that-stop-chatgpt-and-claude-from-inventing-facts.md"
     },
     {
         "title": "Review an Agent PR That Fetches Model-Named Docs URLs",
