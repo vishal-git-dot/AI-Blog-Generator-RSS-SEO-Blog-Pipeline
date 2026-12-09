@@ -1,0 +1,34 @@
+---
+title: "Superheat and Subcooling in Python: Pick the Wrong PT Column and R-407C Lies by 11 F"
+slug: "superheat-and-subcooling-in-python-pick-the-wrong-pt-column-and-r-407c-lies-by-11-f"
+author: "Evgenii Konkin"
+source: "devto_python"
+published: "Wed, 09 Dec 2026 03:10:44 +0000"
+description: "Superheat and subcooling are the two simplest numbers in refrigeration service. Each one is a single subtraction: superheat = suction line temperature - satu..."
+keywords: "dew, bubble, psig, point, liquid, pressure, temperature, fluid"
+generated: "2026-12-09T03:33:55.657298"
+---
+
+# Superheat and Subcooling in Python: Pick the Wrong PT Column and R-407C Lies by 11 F
+
+## Overview
+
+Superheat and subcooling are the two simplest numbers in refrigeration service. Each one is a single subtraction: superheat = suction line temperature - saturation temperature at suction pressure subcooling = saturation temperature at liquid pressure - liquid line temperature The subtraction is never the problem. The problem is the word saturation . For a pure refrigerant, or a near-azeotropic blend like R-410A, there is one saturation temperature at each pressure. For a blend with temperature glide, like R-407C, there are two, and they're about 11°F apart in an evaporator. Pick the wrong one and a perfectly healthy system reads like a starved evaporator or an overcharged condenser. Here's a small Python version that picks the right one automatically. Two saturation temperatures A zeotropic blend doesn't boil at one temperature. At a fixed pressure it starts to boil at the bubble point (first bubble of vapor in the liquid) and finishes at the higher dew point (last drop of liquid in the vapor). The difference is the glide. That's why manufacturer PT charts for R-407C have two pressure columns for each temperature, one for liquid and one for vapor. The rule is short: Superheat is measured on vapor leaving the evaporator, so it uses the dew point (vapor column). Subcooling is measured on liquid leaving the condenser, so it uses the bubble point (liquid column). The code The open-source CoolProp library has both blends as predefined mixtures, so we can ask for the vapor-quality-1 (dew) and quality-0 (bubble) temperatures directly: import CoolProp . CoolProp as CP def f ( kelvin ) : return ( kelvin - 273.15 ) * 9 / 5 + 32 def sat_temps ( fluid , psig ) : """Dew and bubble saturation temperatures (°F) at a gauge pressure.""" p = ( psig + 14.696 ) * 6894.757 # psig -> Pa absolute dew = f ( CP . PropsSI ( "T" , "P" , p , "Q" , 1 , fluid ) ) bubble = f ( CP . PropsSI ( "T" , "P" , p , "Q" , 0 , fluid ) ) return dew , bubble def superheat ( fluid , suction_psig , line_f ) : dew , _ = sat_temps ( fluid , suction_psig ) # vapor side -> dew point return line_f - dew def subcooling ( fluid , liquid_psig , line_f ) : _ , bubble = sat_temps ( fluid , liquid_psig ) # liquid side -> bubble point return bubble - line_f for fluid in ( "R410A.mix" , "R407C.mix" ) : dew , bub = sat_temps ( fluid , 70 ) print ( f "{fluid:10s} @ 70 psig: dew {dew:5.1f} F, bubble {bub:5.1f} F, glide {dew - bub:4.1f} F" ) dew , bub = sat_temps ( "R407C.mix" , 70 ) print ( f "R-407C SH, right column: {superheat('R407C.mix', 70, 55):5.1f} F" ) print ( f "R-407C SH, bubble used: {55 - bub:5.1f} F" ) dew , bub = sat_temps ( "R407C.mix" , 300 ) print ( f "R-407C SC, right column: {subcooling('R407C.mix', 300, 112):5.1f} F" ) print ( f "R-407C SC, dew used: {dew - 112:5.1f} F" ) Output: R410A.mix @ 70 psig: dew 15.0 F, bubble 14.8 F, glide 0.2 F R407C.mix @ 70 psig: dew 44.5 F, bubble 33.6 F, glide 11.0 F R-407C SH, right column: 10.5 F R-407C SH, bubble used: 21.4 F R-407C SC, right column: 8.4 F R-407C SC, dew used: 16.4 F What the wrong column does to a diagnosis Superheat. Suction pressure 70 psig, suction line 55°F. With the dew point (44.5°F) the superheat is 10.5°F, comfortably inside a typical 5–20°F band. With the bubble point (33.6°F) it's 21.4°F. Now it reads "high", which points a technician toward low charge or a starved evaporator. Add refrigerant to fix that, and you've overcharged a system that was fine. Subcooling. Liquid pressure 300 psig, liquid line 112°F. With the bubble point (120.4°F) the subcooling is 8.4°F, a normal reading. With the dew point (128.4°F) it's 16.4°F, which looks like overcharge. Pull refrigerant to fix that, and you've undercharged it. Notice that the glide shrinks at high pressure: 11.0°F at 70 psig, 8.1°F at 300 psig. A fixed "subtract 10°F" correction is wrong on both sides. And averaging the two columns doesn't save you either. The midpoint at 70 psig is 39.0°F, which gives 16.0°F of superheat, still 5.5°F off. For R-410A the same mistake costs 0.2°F. That's why plenty of people never notice the issue until they meet a high-glide blend. Is CoolProp right? Here are four points checked against the Arkema Forane 407C pressure-temperature chart, which lists liquid and vapor pressures for each temperature: vapor at 45°F = 70.7 psig → CoolProp dew point at 70.7 psig: 45.0°F liquid at 34°F = 70.7 psig → CoolProp bubble point: 34.0°F liquid at 120°F = 298.6 psig → CoolProp bubble point: 120.0°F vapor at 128°F = 298.1 psig → CoolProp dew point: 128.0°F All four match to a tenth of a degree. Good enough for field math, and a nice sanity check that the Q=1 / Q=0 mapping is the right way round. Small design rule If you write any tool that turns pressure into saturation temperature, don't expose a single sat_temp(fluid, p) function. Make the caller say which side of the cycle it's on, or hide it inside superheat() and subcooling() as above. The bug isn't in the thermodynamics. It's in an API that lets you ask an ambiguous question. Two more things the code above doesn't handle, on purpose: gauge readings at altitude (psig is relative to local atmosphere, so the 14.696 offset is a sea-level assumption) and pressure drop between the service port and the point where you clamp the thermometer. Both are worth a parameter in a real tool. Example pressures and line temperatures are illustrative. Saturation data from CoolProp 8.1.0, checked against the Arkema Forane 407C PT chart. Always confirm charging targets with the equipment manufacturer. Your turn: have you run into a glide blend in your own code or in the field? And do your tools make you choose dew or bubble explicitly, or do they quietly pick one?
+
+## Key Insights
+
+This article was discovered from the latest RSS feeds and automatically transformed into a readable blog post.
+
+### What You Should Know
+
+- Trending topic in the developer community
+- Relevant technology discussion
+- Worth exploring for deeper research
+
+## Original Source
+
+https://dev.to/evgeniikonkin/superheat-and-subcooling-in-python-pick-the-wrong-pt-column-and-r-407c-lies-by-11degf-475h
+
+## Conclusion
+
+Technology moves quickly. Following curated RSS feeds helps developers stay informed about emerging tools, frameworks, and industry trends.
