@@ -5874,6 +5874,17 @@
         "file": "conversational-commerce-why-whatsapp-is-replacing-the-traditional-checkout-funnel.md"
     },
     {
+        "title": "Building a Production-Ready Polymarket Market Maker Bot: Monitoring, Logging, and Observability",
+        "slug": "building-a-production-ready-polymarket-market-maker-bot-monitoring-logging-and-observability",
+        "author": "Benjamin-Cup",
+        "source": "devto_python",
+        "published": "Thu, 10 Dec 2026 13:41:02 +0000",
+        "description": "Day 26 of 30 — Building a Production-Ready Polymarket Market Maker Bot with Python A trading bot can execute orders, manage inventory, enforce risk limits, a...",
+        "keywords": "market, trading, execution, order, self, bot, risk, should",
+        "generated": "2026-12-10T13:57:11.579877",
+        "file": "building-a-production-ready-polymarket-market-maker-bot-monitoring-logging-and-observability.md"
+    },
+    {
         "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
         "slug": "memtest86-v910-adds-numa-support-for-multi-socket-servers",
         "author": "FiderHi",
@@ -7381,6 +7392,17 @@
         "file": "why-repeated-chatgpt-runs-change-how-businesses-measure-ai-visibility.md"
     },
     {
+        "title": "Self-Hosted n8n + Docker Pipeline: Repurpose YouTube Videos into SEO Blogs & Shorts (Zero Zapier Fees)",
+        "slug": "self-hosted-n8n-docker-pipeline-repurpose-youtube-videos-into-seo-blogs-shorts-zero-zapier-fees",
+        "author": "Fabricius",
+        "source": "devto_ai",
+        "published": "Thu, 10 Dec 2026 13:49:06 +0000",
+        "description": "Paying per-task fees on cloud automation platforms gets expensive fast when processing long transcripts, multi-step LLM prompts, and webhook retries. Running...",
+        "keywords": "parsed, node, json, docker, length, const, pipeline, youtube",
+        "generated": "2026-12-10T13:57:11.582755",
+        "file": "self-hosted-n8n-docker-pipeline-repurpose-youtube-videos-into-seo-blogs-shorts-zero-zapier-fees.md"
+    },
+    {
         "title": "Une séquence d'emails automatique : ce que je teste avant l'envoi",
         "slug": "une-squence-demails-automatique-ce-que-je-teste-avant-lenvoi",
         "author": "Amine Affif",
@@ -7632,6 +7654,17 @@
         "keywords": "development, software, business, can, company, hyderabad, custom, requirements",
         "generated": "2026-09-10T10:59:29.688855",
         "file": "software-development-company-in-hyderabad-building-digital-solutions-for-modern-businesses.md"
+    },
+    {
+        "title": "Checking an AI-drawn circuit against its own netlist",
+        "slug": "checking-an-ai-drawn-circuit-against-its-own-netlist",
+        "author": "Appurv Saini",
+        "source": "devto_python",
+        "published": "Thu, 10 Dec 2026 13:46:20 +0000",
+        "description": "Ask a language model to draw a low-side MOSFET switch and you will usually get something that looks like one. The resistor is there, the transistor is there,...",
+        "keywords": "netlist, model, one, drawing, can, two, same, its",
+        "generated": "2026-12-10T13:57:11.578550",
+        "file": "checking-an-ai-drawn-circuit-against-its-own-netlist.md"
     },
     {
         "title": "Show HN: HART OS – an open-source AI OS built so frontier AI needs no datacenter",
@@ -16874,6 +16907,17 @@
         "file": "i-built-an-open-source-tool-that-turns-workcell-incidents-into-evidence-bundles-and-regression-tests.md"
     },
     {
+        "title": "Why Monthly Subscription Price Lies on Perp DEX Bots: Measuring Real Cost per $1M Volume (CPM) in Python",
+        "slug": "why-monthly-subscription-price-lies-on-perp-dex-bots-measuring-real-cost-per-1m-volume-cpm-in-python",
+        "author": "Vesper by SypherScore",
+        "source": "devto_python",
+        "published": "Thu, 10 Dec 2026 13:51:04 +0000",
+        "description": "When traders compare automated bots for decentralized perpetual exchanges (Perp DEXs), most comparison tables still rank tools by monthly subscription price:...",
+        "keywords": "cpm, monthly, perp, volume, dex, bps, bot, fee",
+        "generated": "2026-12-10T13:57:11.578241",
+        "file": "why-monthly-subscription-price-lies-on-perp-dex-bots-measuring-real-cost-per-1m-volume-cpm-in-python.md"
+    },
+    {
         "title": "My mother taught abacus to the kids next door. I built a skeleton with Kiro to keep teaching.",
         "slug": "my-mother-taught-abacus-to-the-kids-next-door-i-built-a-skeleton-with-kiro-to-keep-teaching",
         "author": "Felina Christy A",
@@ -17961,6 +18005,17 @@
         "keywords": "falstad, url, https, com, comments, math, physics, simulations",
         "generated": "2026-08-16T12:49:10.502731",
         "file": "falstad-math-and-physics-simulations.md"
+    },
+    {
+        "title": "Print-to-PDF from a web page without a backend: 4 CSS and JS details from building a habit tracker maker",
+        "slug": "print-to-pdf-from-a-web-page-without-a-backend-4-css-and-js-details-from-building-a-habit-tracker-maker",
+        "author": "Raj Bhadane",
+        "source": "devto_webdev",
+        "published": "Thu, 10 Dec 2026 13:54:12 +0000",
+        "description": "We make a small app called Commitment, where one person marks a day and a friend confirms it. Alongside it, we wanted a free tool on our site: type your habi...",
+        "keywords": "print, page, sheet, important, pdf, one, none, tracker",
+        "generated": "2026-12-10T13:57:11.580779",
+        "file": "print-to-pdf-from-a-web-page-without-a-backend-4-css-and-js-details-from-building-a-habit-tracker-maker.md"
     },
     {
         "title": "# Building Practical Skills in a Fast-Changing Developer World",
@@ -32506,6 +32561,17 @@
         "file": "top-10-free-apis-to-build-profitable-side-projects.md"
     },
     {
+        "title": "Omni hub AI free chat endpoint no keys no account",
+        "slug": "omni-hub-ai-free-chat-endpoint-no-keys-no-account",
+        "author": "Tabach",
+        "source": "devto_ai",
+        "published": "Thu, 10 Dec 2026 13:49:47 +0000",
+        "description": "Omni Hub AI — Your All-in-One Gateway to Artificial Intelligence One Hub. Multiple AI Models. Endless Possibilities. Omni Hub AI is an all-in-one AI platform...",
+        "keywords": "hub, omni, one, api, your, models, explore, image",
+        "generated": "2026-12-10T13:57:11.582357",
+        "file": "omni-hub-ai-free-chat-endpoint-no-keys-no-account.md"
+    },
+    {
         "title": "Sidekick part 1: a terminal companion on your hardware",
         "slug": "sidekick-part-1-a-terminal-companion-on-your-hardware",
         "author": "Irfan Wani",
@@ -35320,6 +35386,17 @@
         "keywords": "url, https, comments, postgresql, extensions, article, jespino, github",
         "generated": "2026-11-21T18:56:47.820194",
         "file": "postgresql-extensions-in-go.md"
+    },
+    {
+        "title": "How I Add Logging to Small Python Scripts Instead of Using print",
+        "slug": "how-i-add-logging-to-small-python-scripts-instead-of-using-print",
+        "author": "Tony Sterlin Cantave",
+        "source": "devto_python",
+        "published": "Thu, 10 Dec 2026 13:52:13 +0000",
+        "description": "For a long time my small Python scripts talked to me through print. A line here to show a count, a line there to show which file was being read, and a few mo...",
+        "keywords": "logging, log, file, line, one, run, level, scripts",
+        "generated": "2026-12-10T13:57:11.577991",
+        "file": "how-i-add-logging-to-small-python-scripts-instead-of-using-print.md"
     },
     {
         "title": "The CSS Zen Garden dream shipped",
@@ -41042,6 +41119,17 @@
         "file": "how-to-organize-claude-code-for-product-work.md"
     },
     {
+        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "slug": "github-sponsors-took-a-1k-fee-on-a-1k-donation",
+        "author": "hyperknot",
+        "source": "hackernews",
+        "published": "Thu, 10 Dec 2026 12:11:35 +0000",
+        "description": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 644 # Comments: 98",
+        "keywords": "github, sponsors, fee, url, https, com, comments, took",
+        "generated": "2026-12-10T13:57:11.577667",
+        "file": "github-sponsors-took-a-1k-fee-on-a-1k-donation.md"
+    },
+    {
         "title": "Modeling the Expected Value of a Sealed Card Box (and Where the Number Quietly Lies)",
         "slug": "modeling-the-expected-value-of-a-sealed-card-box-and-where-the-number-quietly-lies",
         "author": "Mark",
@@ -43016,6 +43104,17 @@
         "keywords": "size, testing, file, how, create, exact, test, files",
         "generated": "2026-07-26T03:33:56.477839",
         "file": "how-to-create-exact-size-test-files-for-upload-testing.md"
+    },
+    {
+        "title": "How to Trim Audio for a Toy Factory Tour Video — Free, in Your Browser",
+        "slug": "how-to-trim-audio-for-a-toy-factory-tour-video-free-in-your-browser",
+        "author": "zjch022",
+        "source": "devto_webdev",
+        "published": "Thu, 10 Dec 2026 13:52:43 +0000",
+        "description": "A toy factory tour video moves at the pace of a slow walk past the molding lines, the assembly tables, and the quality check stations. The echo of footsteps,...",
+        "keywords": "audio, your, you, cut, end, audiocutter, step, clip",
+        "generated": "2026-12-10T13:57:11.580953",
+        "file": "how-to-trim-audio-for-a-toy-factory-tour-video-free-in-your-browser.md"
     },
     {
         "title": "Stop Pasting Production JWTs and Timestamps into Random Websites: Meet Castov (Web, CLI & VS Code)",
@@ -49132,6 +49231,17 @@
         "keywords": "web, search, agent, coordination, agentcore, agents, layer, you",
         "generated": "2026-06-19T19:55:28.883695",
         "file": "ai-technology-in-2026-closing-the-ai-coordination-gap-with-agentcore-web-search.md"
+    },
+    {
+        "title": "Securing E-Commerce AI Agents: Amazon Bedrock Guardrails, OWASP Top 10 & Human-in-the-Loop",
+        "slug": "securing-e-commerce-ai-agents-amazon-bedrock-guardrails-owasp-top-10-human-in-the-loop",
+        "author": "Olha Piliaieva",
+        "source": "devto_python",
+        "published": "Thu, 10 Dec 2026 13:43:03 +0000",
+        "description": "A chatbot that only talks can embarrass your brand. An AI agent that can take action - looking up private orders and initiating returns - can cost you real m...",
+        "keywords": "bedrock, safety, agent, high, store, import, can, type",
+        "generated": "2026-12-10T13:57:11.578924",
+        "file": "securing-e-commerce-ai-agents-amazon-bedrock-guardrails-owasp-top-10-human-in-the-loop.md"
     },
     {
         "title": "The tool name lies, so I tier the action inside: how my desktop AI companion gates MCP calls",
@@ -55349,6 +55459,17 @@
         "file": "part-1-one-agent-five-platforms-why-i-am-building-the-same-invoice-exception-agent-five-times.md"
     },
     {
+        "title": "I scored 1,140 Shopify stores on AI visibility — 70 points only beats 39.3% of them",
+        "slug": "i-scored-1140-shopify-stores-on-ai-visibility-70-points-only-beats-393-of-them",
+        "author": "libo liu",
+        "source": "devto_ai",
+        "published": "Thu, 10 Dec 2026 13:53:46 +0000",
+        "description": "A store can rank on Google and still be invisible to an AI assistant. When a shopper asks ChatGPT or Perplexity how much is shipping, and can I return this?,...",
+        "keywords": "store, beats, shipping, facts, window, scored, stores, can",
+        "generated": "2026-12-10T13:57:11.581442",
+        "file": "i-scored-1140-shopify-stores-on-ai-visibility-70-points-only-beats-393-of-them.md"
+    },
+    {
         "title": "Modder Makes GTA: Vice City Playable Inside GTA 3 Inside GTA: San Andreas",
         "slug": "modder-makes-gta-vice-city-playable-inside-gta-3-inside-gta-san-andreas",
         "author": "sam_anthony",
@@ -61082,6 +61203,17 @@
         "file": "the-bomb-technician-a-sci-fi-short-story.md"
     },
     {
+        "title": "Listings management API or dashboard? When to build or buy",
+        "slug": "listings-management-api-or-dashboard-when-to-build-or-buy",
+        "author": "Listings API",
+        "source": "devto_webdev",
+        "published": "Thu, 10 Dec 2026 13:54:41 +0000",
+        "description": "Originally published on the Listings API blog: Listings management API or dashboard? When to build or buy This post is the Listings API blog article, drafted...",
+        "keywords": "listings, api, your, can, google, you, check, its",
+        "generated": "2026-12-10T13:57:11.580422",
+        "file": "listings-management-api-or-dashboard-when-to-build-or-buy.md"
+    },
+    {
         "title": "AI coding has made CI a bottleneck, so we reworked ours to keep up",
         "slug": "ai-coding-has-made-ci-a-bottleneck-so-we-reworked-ours-to-keep-up",
         "author": "julian_digital",
@@ -64756,6 +64888,17 @@
         "file": "spark-catalyst-optimizer-adaptive-query-execution-aqe-plan-internals-for-2026.md"
     },
     {
+        "title": "Unpatched Critical Vulnerabilities in Orjson",
+        "slug": "unpatched-critical-vulnerabilities-in-orjson",
+        "author": "ingve",
+        "source": "hackernews",
+        "published": "Thu, 10 Dec 2026 12:32:16 +0000",
+        "description": "Article URL: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/ Comments URL: https://news.ycombinator.com/item?id=5083731...",
+        "keywords": "unpatched, critical, vulnerabilities, orjson, url, https, com, comments",
+        "generated": "2026-12-10T13:57:11.577582",
+        "file": "unpatched-critical-vulnerabilities-in-orjson.md"
+    },
+    {
         "title": "AI-Powered Critical Date Alerts That Save Solo Commercial Property Managers Thousands",
         "slug": "ai-powered-critical-date-alerts-that-save-solo-commercial-property-managers-thousands",
         "author": "Ken Deng",
@@ -68318,6 +68461,17 @@
         "keywords": "besimple, url, https, ycombinator, com, comments, hiring, article",
         "generated": "2026-06-25T20:09:21.017426",
         "file": "besimple-ai-yc-p25-is-hiring.md"
+    },
+    {
+        "title": "5 Free PDF Tools Every Paver Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-paver-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Thu, 10 Dec 2026 13:52:28 +0000",
+        "description": "A paver's day runs on paperwork as much as on blocks and sand: a hand-written driveway measurement or block order that has to become a PDF for the client fil...",
+        "keywords": "pdf, one, job, tool, free, block, driveway, file",
+        "generated": "2026-12-10T13:57:11.581256",
+        "file": "5-free-pdf-tools-every-paver-needs-no-signup-no-uploads.md"
     },
     {
         "title": "Build a Time-Series Database with Python",
@@ -77114,6 +77268,17 @@
         "keywords": "url, https, news, comments, chicken, scheme, article, code",
         "generated": "2026-08-11T07:15:40.513024",
         "file": "chicken-scheme-60.md"
+    },
+    {
+        "title": "The White House Says the Threat Is Not Immediate. Chrome Gave a 256-Bit Curve 102 Days",
+        "slug": "the-white-house-says-the-threat-is-not-immediate-chrome-gave-a-256-bit-curve-102-days",
+        "author": "Sergei Parfenov",
+        "source": "devto_ai",
+        "published": "Thu, 10 Dec 2026 13:53:40 +0000",
+        "description": "At 10:25 p.m. Eastern time on December 2, 2026, Cloudflare's CEO Matthew Prince posted on X: Do not ignore this. Do not underestimate it. Yes, we were brief...",
+        "keywords": "quantum, post, anthropic, not, cryptography, december, key, rsa",
+        "generated": "2026-12-10T13:57:11.582144",
+        "file": "the-white-house-says-the-threat-is-not-immediate-chrome-gave-a-256-bit-curve-102-days.md"
     },
     {
         "title": "ASCII City",
@@ -101324,6 +101489,17 @@
         "file": "star-just-ate-a-planet-and-its-not-done-yet.md"
     },
     {
+        "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "slug": "danish-nonprofit-facebook-alternative-passed-its-two-year-user-goal-in-two-days",
+        "author": "qznc",
+        "source": "hackernews",
+        "published": "Thu, 10 Dec 2026 11:14:54 +0000",
+        "description": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 294 # Comments: 149",
+        "keywords": "danish, two, url, https, comments, nonprofit, facebook, alternative",
+        "generated": "2026-12-10T13:57:11.577746",
+        "file": "danish-nonprofit-facebook-alternative-passed-its-two-year-user-goal-in-two-days.md"
+    },
+    {
         "title": "Lawmadi OS: an LLM-independent legal-AI OS for Korean law (every citation verified)",
         "slug": "lawmadi-os-an-llm-independent-legal-ai-os-for-korean-law-every-citation-verified",
         "author": "peter choe",
@@ -125222,6 +125398,17 @@
         "file": "how-good-are-frontier-models-at-physics.md"
     },
     {
+        "title": "A free JSON API for public holidays, prayer times and gold prices",
+        "slug": "a-free-json-api-for-public-holidays-prayer-times-and-gold-prices",
+        "author": "TodayTally.com",
+        "source": "devto_webdev",
+        "published": "Thu, 10 Dec 2026 13:54:27 +0000",
+        "description": "I needed public holidays, prayer times and gold prices for a few side projects and kept hitting APIs that were paid, rate-limited to nothing, or only covered...",
+        "keywords": "api, gold, get, holidays, todaytally, rates, free, public",
+        "generated": "2026-12-10T13:57:11.580576",
+        "file": "a-free-json-api-for-public-holidays-prayer-times-and-gold-prices.md"
+    },
+    {
         "title": "Religious scholars met with Anthropic",
         "slug": "religious-scholars-met-with-anthropic",
         "author": "bookofjoe",
@@ -125495,6 +125682,17 @@
         "keywords": "world, may, have, less, time, than, thinks, climate",
         "generated": "2026-08-30T20:50:18.007042",
         "file": "the-world-may-have-less-time-than-it-thinks-on-climate-change.md"
+    },
+    {
+        "title": "Qwen-SVG",
+        "slug": "qwen-svg",
+        "author": "theanonymousone",
+        "source": "hackernews",
+        "published": "Thu, 10 Dec 2026 12:50:21 +0000",
+        "description": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 79 # Comments: 17",
+        "keywords": "qwen, svg, url, https, com, comments, article, github",
+        "generated": "2026-12-10T13:57:11.577347",
+        "file": "qwen-svg.md"
     },
     {
         "title": "No-One Escapes the Permanent Underclass",
@@ -132923,6 +133121,17 @@
         "file": "no-pass-no-pr-a-small-python-tool-for-safe-api-drift-repair.md"
     },
     {
+        "title": "Programming Vehicles in Games",
+        "slug": "programming-vehicles-in-games",
+        "author": "sph",
+        "source": "hackernews",
+        "published": "Thu, 10 Dec 2026 12:48:51 +0000",
+        "description": "Article URL: https://wassimulator.com/blog/programming-vehicles-in-games Comments URL: https://news.ycombinator.com/item?id=50837498 Points: 24 # Comments: 3",
+        "keywords": "programming, vehicles, games, url, https, com, comments, article",
+        "generated": "2026-12-10T13:57:11.577488",
+        "file": "programming-vehicles-in-games.md"
+    },
+    {
         "title": "AI-ready biological data: $1.8B global commitment",
         "slug": "ai-ready-biological-data-18b-global-commitment",
         "author": "ray__",
@@ -133229,6 +133438,17 @@
         "keywords": "https, keeping, connections, safe, chrome, url, comments, article",
         "generated": "2026-12-04T07:39:44.997234",
         "file": "keeping-https-connections-safe-in-chrome.md"
+    },
+    {
+        "title": "O princípio da mediocridade: do calendário cósmico aos dados que treinam uma IA",
+        "slug": "o-princpio-da-mediocridade-do-calendrio-csmico-aos-dados-que-treinam-uma-ia",
+        "author": "Rafael Ricardo Mayer",
+        "source": "devto_ai",
+        "published": "Thu, 10 Dec 2026 13:49:44 +0000",
+        "description": "Imagine que toda a história do universo caiba em um calendário de parede. O Big Bang acontece no primeiro dia de janeiro. A Terra só aparece muitos meses dep...",
+        "keywords": "que, uma, para, quando, letra, mesma, sagan, porque",
+        "generated": "2026-12-10T13:57:11.582606",
+        "file": "o-princpio-da-mediocridade-do-calendrio-csmico-aos-dados-que-treinam-uma-ia.md"
     },
     {
         "title": "OpenAI agents tried to bruteforce a UN website's API fields",
