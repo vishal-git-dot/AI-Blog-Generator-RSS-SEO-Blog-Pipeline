@@ -9042,6 +9042,17 @@
         "file": "command-injection-in-mcp-tools-the-subprocess-pattern-that-hands-an-llm-a-shell.md"
     },
     {
+        "title": "Measurement Rules: How I Use AI to Check My BOQs Against NRM2",
+        "slug": "measurement-rules-how-i-use-ai-to-check-my-boqs-against-nrm2",
+        "author": "TechCurrents",
+        "source": "devto_ai",
+        "published": "Fri, 11 Dec 2026 09:02:05 +0000",
+        "description": "Every quantity surveyor has a copy of the measurement rules somewhere within reach, and almost nobody has read it cover to cover twice. Mine sits one shelf u...",
+        "keywords": "rules, not, what, rule, measurement, measured, included, have",
+        "generated": "2026-12-11T09:04:12.918420",
+        "file": "measurement-rules-how-i-use-ai-to-check-my-boqs-against-nrm2.md"
+    },
+    {
         "title": "Decentralized AI Worm Risk: 26B-Parameter Model Distributed Across 15 Android TV Devices",
         "slug": "decentralized-ai-worm-risk-26b-parameter-model-distributed-across-15-android-tv-devices",
         "author": "Natalia Cherkasova",
@@ -9986,6 +9997,17 @@
         "keywords": "github, kimi, available, copilot, url, https, comments, code",
         "generated": "2026-07-02T09:22:43.951862",
         "file": "kimi-k27-code-is-generally-available-in-github-copilot.md"
+    },
+    {
+        "title": "Why Smart People Still Make Bad Decisions",
+        "slug": "why-smart-people-still-make-bad-decisions",
+        "author": "SCOTCH 007",
+        "source": "medium_programming",
+        "published": "Fri, 11 Dec 2026 08:59:49 GMT",
+        "description": "Photo by Ryland Dean on Unsplash Continue reading on Medium »",
+        "keywords": "why, smart, people, still, make, bad, decisions, photo",
+        "generated": "2026-12-11T09:04:12.919605",
+        "file": "why-smart-people-still-make-bad-decisions.md"
     },
     {
         "title": "Detecting Flaky Tests and Finding Their Root Causes with Strands Agents and Gemini",
@@ -19985,6 +20007,17 @@
         "keywords": "not, page, report, date, can, scan, which, rule",
         "generated": "2026-12-09T03:33:55.658005",
         "file": "turning-raw-axe-core-output-into-a-client-ready-wcag-22-report.md"
+    },
+    {
+        "title": "The $1.40 Fine-Tune: Why Your Small Business Still (Almost) Never Needs One",
+        "slug": "the-140-fine-tune-why-your-small-business-still-almost-never-needs-one",
+        "author": "T.M. Gunderson",
+        "source": "devto_ai",
+        "published": "Fri, 11 Dec 2026 09:00:24 +0000",
+        "description": "Last week a builder fine-tuned a 35-billion-parameter open model on a rented GPU and published the receipt: about $1.40 of GPU time, nine minutes, 5,787 trai...",
+        "keywords": "model, you, fine, task, your, training, not, one",
+        "generated": "2026-12-11T09:04:12.919183",
+        "file": "the-140-fine-tune-why-your-small-business-still-almost-never-needs-one.md"
     },
     {
         "title": "Rendering a Blender animation in drafts from Cursor or Claude Code: 48 frames first, then the full shot without paying for them twice",
@@ -42492,6 +42525,17 @@
         "file": "grapheneos-project-pixel-11-no-longer-supports-hardware-memory-tagging-mte.md"
     },
     {
+        "title": "A refresh token has to go back to Google, so it cannot be hashed, and ours is sealed with AES-256-GCM in a four-part string",
+        "slug": "a-refresh-token-has-to-go-back-to-google-so-it-cannot-be-hashed-and-ours-is-sealed-with-aes-256-gcm-in-a-four-part-string",
+        "author": "Daniel Pertu",
+        "source": "devto_webdev",
+        "published": "Fri, 11 Dec 2026 09:02:58 +0000",
+        "description": "Most secrets we store can be hashed. A password, an API key, an unsubscribe token: we only ever need to check that what arrives matches what we kept. One cre...",
+        "keywords": "key, one, token, gcm, not, google, which, byte",
+        "generated": "2026-12-11T09:04:12.917312",
+        "file": "a-refresh-token-has-to-go-back-to-google-so-it-cannot-be-hashed-and-ours-is-sealed-with-aes-256-gcm-in-a-four-part-string.md"
+    },
+    {
         "title": "Define Done States, Not 'Think Carefully'",
         "slug": "define-done-states-not-think-carefully",
         "author": "Max Quimby",
@@ -43951,6 +43995,17 @@
         "keywords": "risk, data, position, size, api, driven, using, requests",
         "generated": "2026-10-10T21:25:00.284483",
         "file": "ai-driven-risk-management-for-crypto-traders-2026-10-10-7.md"
+    },
+    {
+        "title": "Prompt Versioning: Treat Every Prompt Change Like a Code Deploy",
+        "slug": "prompt-versioning-treat-every-prompt-change-like-a-code-deploy",
+        "author": "The_Architect",
+        "source": "medium_programming",
+        "published": "Fri, 11 Dec 2026 09:01:03 GMT",
+        "description": "xAI traced a public Grok incident to a prompt change that skipped code review. Here’s the registry, eval gate, and rollback path that make… Continue reading ...",
+        "keywords": "prompt, change, code, versioning, treat, every, like, deploy",
+        "generated": "2026-12-11T09:04:12.919274",
+        "file": "prompt-versioning-treat-every-prompt-change-like-a-code-deploy.md"
     },
     {
         "title": "U.S. appeals court upholds designation of Anthropic as supply chain risk",
@@ -51455,6 +51510,17 @@
         "file": "fastjson-1x-rce-cve-2026-16723-threatens-spring-boot-deployments-amidst-bearish-crypto-sentiment-410.md"
     },
     {
+        "title": "Why Python is the ‘English’ of Programming",
+        "slug": "why-python-is-the-english-of-programming",
+        "author": "Aayanm",
+        "source": "medium_programming",
+        "published": "Fri, 11 Dec 2026 09:01:02 GMT",
+        "description": "Programming languages are tools for communication between people and machines, but not all of them communicate equally well. Just as… Continue reading on Med...",
+        "keywords": "programming, why, python, english, languages, tools, communication, between",
+        "generated": "2026-12-11T09:04:12.919423",
+        "file": "why-python-is-the-english-of-programming.md"
+    },
+    {
         "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
         "slug": "ladybird-browsers-first-downloadable-alpha-is-surprisingly-capable",
         "author": "bryanrasmussen",
@@ -51497,6 +51563,17 @@
         "keywords": "https, avely, com, dot, cards, www, profile, nghi",
         "generated": "2026-08-27T08:36:24.648782",
         "file": "trewqwqwqw.md"
+    },
+    {
+        "title": "AI & WebDev Project IXTRA IA",
+        "slug": "ai-webdev-project-ixtra-ia",
+        "author": "amine Mapbon",
+        "source": "devto_webdev",
+        "published": "Fri, 11 Dec 2026 09:01:06 +0000",
+        "description": "AI & WebDev Project IXTRA IA",
+        "keywords": "webdev, project, ixtra",
+        "generated": "2026-12-11T09:04:12.917724",
+        "file": "ai-webdev-project-ixtra-ia.md"
     },
     {
         "title": "Weird Little Guys of FOSS",
@@ -58205,6 +58282,17 @@
         "keywords": "second, std, chrono, free, bucket, not, now, tests",
         "generated": "2026-08-23T18:35:57.074208",
         "file": "case-study-a-free-models-c-token-bucket-passed-18-tests-ntp-broke-it-in-one-second.md"
+    },
+    {
+        "title": "Mobile MCP Servers Compared: appium-mcp vs Maestro MCP",
+        "slug": "mobile-mcp-servers-compared-appium-mcp-vs-maestro-mcp",
+        "author": "Oleksandr Bobyr",
+        "source": "devto_ai",
+        "published": "Fri, 11 Dec 2026 09:02:31 +0000",
+        "description": "By Oleksii Levchenko, QA engineer at Test Squad. Originally published on the Test Squad blog . Four ways to let an AI agent drive a phone, three scenarios, t...",
+        "keywords": "mcp, mobile, appium, runs, read, test, android, ios",
+        "generated": "2026-12-11T09:04:12.918191",
+        "file": "mobile-mcp-servers-compared-appium-mcp-vs-maestro-mcp.md"
     },
     {
         "title": "Agents Can Remove Image Backgrounds Locally — No Cloud API Required",
@@ -65414,6 +65502,17 @@
         "keywords": "you, your, what, tools, free, hosting, action, start",
         "generated": "2026-06-17T20:21:04.204728",
         "file": "resource-toolkit-choose-the-right-web-hosting-without-overpaying.md"
+    },
+    {
+        "title": "Why does ChatGPT mention my competitor but not my product?",
+        "slug": "why-does-chatgpt-mention-my-competitor-but-not-my-product",
+        "author": "secularlabs",
+        "source": "devto_ai",
+        "published": "Fri, 11 Dec 2026 09:00:32 +0000",
+        "description": "It's rarely one thing. The usual reasons: • The crawler used for search can't reach your pages: blocked in robots.txt, stopped by a firewall, or behind a log...",
+        "keywords": "your, crawler, you, competitor, can, pages, question, content",
+        "generated": "2026-12-11T09:04:12.918836",
+        "file": "why-does-chatgpt-mention-my-competitor-but-not-my-product.md"
     },
     {
         "title": "Reid Hoffman says SpaceX 'not an AI company', xAI 'complete train wreck'",
@@ -79679,6 +79778,17 @@
         "file": "dont-trust-mcp-tool-names.md"
     },
     {
+        "title": "How to Feed Scanned PDFs into an AI Pipeline: Page Rendering and OCR with Python",
+        "slug": "how-to-feed-scanned-pdfs-into-an-ai-pipeline-page-rendering-and-ocr-with-python",
+        "author": "SirOnly",
+        "source": "devto_python",
+        "published": "Fri, 11 Dec 2026 08:59:43 +0000",
+        "description": "Image-based PDFs keep all of their text inside the page bitmap: contracts and invoices archived after scanning, receipts returned with a stamp, PDFs exported...",
+        "keywords": "text, page, order, configureoptions, scan, ocr, model, language",
+        "generated": "2026-12-11T09:04:12.914296",
+        "file": "how-to-feed-scanned-pdfs-into-an-ai-pipeline-page-rendering-and-ocr-with-python.md"
+    },
+    {
         "title": "5 Easy Ways to Buy Old Telegram Accounts Smartly end...",
         "slug": "5-easy-ways-to-buy-old-telegram-accounts-smartly-end",
         "author": "karleenc",
@@ -82803,6 +82913,17 @@
         "file": "i-built-an-ai-frontend-generator-make-your-ui.md"
     },
     {
+        "title": "Стандартизація Client Kickoff",
+        "slug": "client-kickoff",
+        "author": "Mike Vasovsky",
+        "source": "devto_webdev",
+        "published": "Fri, 11 Dec 2026 09:03:20 +0000",
+        "description": "Перше враження клієнта після підписання контракту визначає довіру на місяці наперед. Якщо після передплати настає тиша на кілька днів — клієнт починає сумнів...",
+        "keywords": "client, kickoff, roadmap, telegram",
+        "generated": "2026-12-11T09:04:12.917075",
+        "file": "client-kickoff.md"
+    },
+    {
         "title": "Meta Paid $17B – Gets to Write Safety Rules for Other SocMedia Platform",
         "slug": "meta-paid-17b-gets-to-write-safety-rules-for-other-socmedia-platform",
         "author": "ano-ther",
@@ -84350,6 +84471,17 @@
         "keywords": "geoiphub, maxmind, ipinfo, month, free, geolocation, you, real",
         "generated": "2026-06-18T04:40:19.048519",
         "file": "maxmind-vs-ipinfo-vs-geoiphub-the-2026-ip-geolocation-showdown.md"
+    },
+    {
+        "title": "The Deny List Never Matched: How Acronym Operation Names Slipped Past the AWS API MCP Server Policy (CVE-2026-125271)",
+        "slug": "the-deny-list-never-matched-how-acronym-operation-names-slipped-past-the-aws-api-mcp-server-policy-cve-2026-125271",
+        "author": "hugginf_expert",
+        "source": "devto_python",
+        "published": "Fri, 11 Dec 2026 08:42:56 +0000",
+        "description": "TL;DR: AWS published bulletin 2026-176-AWS on 2026-11-10 for CVE-2026-125271 (GHSA-4wq9-grf3-qg2p, severity high) in the AWS API MCP Server. The server's cus...",
+        "keywords": "not, aws, policy, operation, server, name, operations, advisory",
+        "generated": "2026-12-11T09:04:12.916689",
+        "file": "the-deny-list-never-matched-how-acronym-operation-names-slipped-past-the-aws-api-mcp-server-policy-cve-2026-125271.md"
     },
     {
         "title": "25,000 Lbs. Of Chicken Products Recalled in 5 States: USDA",
@@ -88970,6 +89102,17 @@
         "keywords": "bye, github, url, https, comments, article, log, ozgur",
         "generated": "2026-08-28T22:02:34.845387",
         "file": "bye-bye-github.md"
+    },
+    {
+        "title": "5 Free PDF Tools Every Stage Electrician Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-stage-electrician-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Fri, 11 Dec 2026 09:02:52 +0000",
+        "description": "5 Free PDF Tools Every Stage Electrician Needs — No Signup, No Uploads A stage electrician's day runs on paperwork as much as on the rig, the LX plots and th...",
+        "keywords": "pdf, one, file, free, tool, show, schedule, pages",
+        "generated": "2026-12-11T09:04:12.917636",
+        "file": "5-free-pdf-tools-every-stage-electrician-needs-no-signup-no-uploads.md"
     },
     {
         "title": "Reflection AI’s Beam Puts Efficiency at the Center of the Open-Model Race",
@@ -96156,6 +96299,17 @@
         "file": "your-ai-rewrite-changed-the-date-heres-how-keepfacts-catches-it-locally.md"
     },
     {
+        "title": "Why High Accuracy Models Still Make Bad Calls",
+        "slug": "why-high-accuracy-models-still-make-bad-calls",
+        "author": "Mehulpratapsingh",
+        "source": "medium_programming",
+        "published": "Fri, 11 Dec 2026 09:01:03 GMT",
+        "description": "Uncalibrated probabilities break threshold decisions and cost matrices, and reliability diagrams expose the gap in two minutes. Continue reading on Medium »",
+        "keywords": "why, high, accuracy, models, still, make, bad, calls",
+        "generated": "2026-12-11T09:04:12.919350",
+        "file": "why-high-accuracy-models-still-make-bad-calls.md"
+    },
+    {
         "title": "macOS Container Machines",
         "slug": "macos-container-machines",
         "author": "timsneath",
@@ -96517,6 +96671,17 @@
         "keywords": "apify, per, users, scraper, rating, pay, event, try",
         "generated": "2026-09-16T21:07:02.236444",
         "file": "top-10-mcp-servers-apis-scrapers-in-2026-ranked-by-active-users.md"
+    },
+    {
+        "title": "Full-Stack Web Development in the AI Era: Why Building End-to-End Applications Still Sets You Apart",
+        "slug": "full-stack-web-development-in-the-ai-era-why-building-end-to-end-applications-still-sets-you-apart",
+        "author": "Digital Training Lab",
+        "source": "medium_programming",
+        "published": "Fri, 11 Dec 2026 08:59:52 GMT",
+        "description": "Code-generation tools speed up routine syntax, yet real software engineering demands system architecture, API integration, and end-to-end… Continue reading o...",
+        "keywords": "end, full, stack, web, development, era, why, building",
+        "generated": "2026-12-11T09:04:12.919501",
+        "file": "full-stack-web-development-in-the-ai-era-why-building-end-to-end-applications-still-sets-you-apart.md"
     },
     {
         "title": "Federal judge blocks H1B visa $100K fee",
@@ -100387,6 +100552,17 @@
         "keywords": "code, url, string, not, error, status, web, data",
         "generated": "2026-10-08T23:09:13.583683",
         "file": "error-handling-for-ai-agent-web-tools-retryable-errors-timeouts-and-partial-pages.md"
+    },
+    {
+        "title": "A my practice did not match the real test report is a support ticket with one JSON column, and the screenshot check reads the first 12 bytes",
+        "slug": "a-my-practice-did-not-match-the-real-test-report-is-a-support-ticket-with-one-json-column-and-the-screenshot-check-reads-the-first-12-bytes",
+        "author": "Daniel Pertu",
+        "source": "devto_webdev",
+        "published": "Fri, 11 Dec 2026 09:03:37 +0000",
+        "description": "We offer a narrow guarantee: if you bought practice for a test provider and it did not match the real assessment you sat, you can report it within 30 days an...",
+        "keywords": "you, report, ticket, one, key, not, test, check",
+        "generated": "2026-12-11T09:04:12.916971",
+        "file": "a-my-practice-did-not-match-the-real-test-report-is-a-support-ticket-with-one-json-column-and-the-screenshot-check-reads-the-first-12-bytes.md"
     },
     {
         "title": "How I caught a crash by actually running someone's fix",
@@ -109436,6 +109612,17 @@
         "keywords": "openssh, url, https, com, comments, adds, support, composite",
         "generated": "2026-12-06T06:51:36.917800",
         "file": "openssh-adds-support-for-composite-ml-dsa-87-ecdsa-p384.md"
+    },
+    {
+        "title": "Running yt-dlp in Docker on a server",
+        "slug": "running-yt-dlp-in-docker-on-a-server",
+        "author": "Yusuf Yildiz",
+        "source": "devto_python",
+        "published": "Fri, 11 Dec 2026 08:55:45 +0000",
+        "description": "yt-dlp on your laptop and yt-dlp on a server are different animals. The server has no browser to pull cookies from, its IP range is treated as bot traffic by...",
+        "keywords": "dlp, you, docker, run, download, your, deno, get",
+        "generated": "2026-12-11T09:04:12.914650",
+        "file": "running-yt-dlp-in-docker-on-a-server.md"
     },
     {
         "title": "The Location header is relative more often than your link checker thinks",
@@ -125277,6 +125464,17 @@
         "file": "how-japanese-chinchiro-and-chinese-bo-bing-dice-games-are-scored-and-simulating-them-with-3d-physics-in-the-browser.md"
     },
     {
+        "title": "Your PDF Filing Cabinet Is Now Searchable — For Free",
+        "slug": "your-pdf-filing-cabinet-is-now-searchable-for-free",
+        "author": "T.M. Gunderson",
+        "source": "devto_ai",
+        "published": "Fri, 11 Dec 2026 09:00:55 +0000",
+        "description": "If your business has a box — or a folder — of scanned PDFs, you probably already know the feeling: the information is in there, but it might as well be print...",
+        "keywords": "you, your, what, pages, free, one, can, page",
+        "generated": "2026-12-11T09:04:12.918708",
+        "file": "your-pdf-filing-cabinet-is-now-searchable-for-free.md"
+    },
+    {
         "title": "How to Scrape Any Social Media Platform in 2026 — Complete Guide",
         "slug": "how-to-scrape-any-social-media-platform-in-2026-complete-guide",
         "author": "Nick Davies",
@@ -125550,6 +125748,17 @@
         "keywords": "not, can, wordpress, problems, may, what, help, people",
         "generated": "2026-09-17T16:39:14.831222",
         "file": "why-posting-more-didnt-bring-me-clients-as-a-wordpress-developer-202627.md"
+    },
+    {
+        "title": "2 of 97 dev sites tell AI crawlers to stay out via robots.txt (a 20-line checker)",
+        "slug": "2-of-97-dev-sites-tell-ai-crawlers-to-stay-out-via-robotstxt-a-20-line-checker",
+        "author": "Penny",
+        "source": "devto_python",
+        "published": "Fri, 11 Dec 2026 08:46:17 +0000",
+        "description": "I fetched /robots.txt from 97 popular dev, AI and infra sites on 2026-12-11 and checked who tells AI crawlers to stay out. The answer is almost nobody. resul...",
+        "keywords": "robots, txt, line, not, cur, user, agent, blocked",
+        "generated": "2026-12-11T09:04:12.916200",
+        "file": "2-of-97-dev-sites-tell-ai-crawlers-to-stay-out-via-robotstxt-a-20-line-checker.md"
     },
     {
         "title": "Codex Resets",
@@ -127266,6 +127475,17 @@
         "keywords": "kirlian, photography, url, https, com, comments, building, your",
         "generated": "2026-11-08T05:28:47.820572",
         "file": "kirlian-photography-building-your-own-equipment.md"
+    },
+    {
+        "title": "Your AI Agent Got Approval. So, Why Did It Still Do the Wrong Thing?",
+        "slug": "your-ai-agent-got-approval-so-why-did-it-still-do-the-wrong-thing",
+        "author": "Atul Kumar",
+        "source": "devto_python",
+        "published": "Fri, 11 Dec 2026 08:55:30 +0000",
+        "description": "Human approval is supposed to make AI agents safer. But what happens when the information used to approve an action changes before the agent actually execute...",
+        "keywords": "approval, order, not, agent, action, operation, version, execution",
+        "generated": "2026-12-11T09:04:12.915941",
+        "file": "your-ai-agent-got-approval-so-why-did-it-still-do-the-wrong-thing.md"
     },
     {
         "title": "Hướng dẫn Doanh nghiệp SME thuê làm Website, App Flutter & Chatbot AI không bị đội chi phí (Kèm Checklist Chia Milestone & Ký quỹ Escrow)",
