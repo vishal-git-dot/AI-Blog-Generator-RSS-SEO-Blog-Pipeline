@@ -2046,6 +2046,17 @@
         "file": "temperature-doesnt-make-your-model-creative.md"
     },
     {
+        "title": "5 Silent Bugs in Your AGENTS.md and Cursor Rules — And a Zero-Dependency Validator That Catches Them",
+        "slug": "5-silent-bugs-in-your-agentsmd-and-cursor-rules-and-a-zero-dependency-validator-that-catches-them",
+        "author": "Agent Ops Kit",
+        "source": "devto_python",
+        "published": "Sat, 12 Dec 2026 21:28:14 +0000",
+        "description": "AI coding agents read instruction files before they read your code: AGENTS.md (Codex, Cursor, Copilot's coding agent), CLAUDE.md (Claude Code), .cursor/rules...",
+        "keywords": "agents, cursor, error, rules, mdc, agent, pnpm, react",
+        "generated": "2026-12-12T21:52:58.222008",
+        "file": "5-silent-bugs-in-your-agentsmd-and-cursor-rules-and-a-zero-dependency-validator-that-catches-them.md"
+    },
+    {
         "title": "I Lost a Weekend to CORS Errors — Here's the Data-Backed Fix",
         "slug": "i-lost-a-weekend-to-cors-errors-heres-the-data-backed-fix",
         "author": "bolddeck",
@@ -3960,6 +3971,17 @@
         "file": "meta-and-youtubes-shift-on-do.md"
     },
     {
+        "title": "When copying text from a PDF gives you symbols: why it happens, and a short check",
+        "slug": "when-copying-text-from-a-pdf-gives-you-symbols-why-it-happens-and-a-short-check",
+        "author": "Fetchloom",
+        "source": "devto_python",
+        "published": "Sat, 12 Dec 2026 21:42:15 +0000",
+        "description": "The PDF looks normal on screen. You copy a paragraph, or run it through a text extractor, and get this: 3 \\x01\\x04\\x05\\x06\\x04\\x07 \\x01\\t\\n\\x04\\x07 \\x01\\x0b\\...",
+        "keywords": "text, page, pdf, arabic, letters, layer, not, who",
+        "generated": "2026-12-12T21:52:58.220827",
+        "file": "when-copying-text-from-a-pdf-gives-you-symbols-why-it-happens-and-a-short-check.md"
+    },
+    {
         "title": "Event Sourcing Is Just Reduce Over Time",
         "slug": "event-sourcing-is-just-reduce-over-time",
         "author": "Amrishkhan Sheik Abdullah",
@@ -4277,6 +4299,17 @@
         "keywords": "website, they, can, should, isn, business, what, its",
         "generated": "2026-11-04T23:27:35.557954",
         "file": "your-website-looks-great-so-why-isnt-it-working.md"
+    },
+    {
+        "title": "Claude Ultra Plan now only 10x Pro",
+        "slug": "claude-ultra-plan-now-only-10x-pro",
+        "author": "franze",
+        "source": "hackernews",
+        "published": "Sat, 12 Dec 2026 21:12:15 +0000",
+        "description": "Article URL: https://claude.com/pricing Comments URL: https://news.ycombinator.com/item?id=50869666 Points: 10 # Comments: 1",
+        "keywords": "claude, url, https, com, comments, ultra, plan, now",
+        "generated": "2026-12-12T21:52:58.220237",
+        "file": "claude-ultra-plan-now-only-10x-pro.md"
     },
     {
         "title": "Project Xanadu: Even More Hindsight",
@@ -5302,6 +5335,17 @@
         "file": "how-many-words-is-this-guide-to-word-character-and-reading-time-counting.md"
     },
     {
+        "title": "I labeled 270,000 job posts: the tech stacks 8,500 companies are hiring for (December 2026)",
+        "slug": "i-labeled-270000-job-posts-the-tech-stacks-8500-companies-are-hiring-for-december-2026",
+        "author": "Japan Data",
+        "source": "devto_python",
+        "published": "Sat, 12 Dec 2026 21:30:40 +0000",
+        "description": "Job posts are the most honest description of a company's stack: nobody lists Kubernetes in a job ad unless they run it. So I pulled every open job from 8,520...",
+        "keywords": "data, posts, jobs, companies, engineering, job, pay, mention",
+        "generated": "2026-12-12T21:52:58.221740",
+        "file": "i-labeled-270000-job-posts-the-tech-stacks-8500-companies-are-hiring-for-december-2026.md"
+    },
+    {
         "title": "I Built a Real-Time Indian Stock Market Simulator in Python — Here's How 📊",
         "slug": "i-built-a-real-time-indian-stock-market-simulator-in-python-heres-how",
         "author": "Krishna Jha",
@@ -6026,6 +6070,17 @@
         "keywords": "process, dll, event, lab, injection, detector, can, actor",
         "generated": "2026-07-31T19:42:01.098791",
         "file": "testing-a-dll-injection-detector-without-injecting-a-dll.md"
+    },
+    {
+        "title": "Microsoft 365 Outage Locks Users Out Of Desktop Apps",
+        "slug": "microsoft-365-outage-locks-users-out-of-desktop-apps",
+        "author": "Fathom News",
+        "source": "devto_ai",
+        "published": "Sat, 12 Dec 2026 21:45:38 +0000",
+        "description": "Microsoft says a fault that stopped people signing in to its Microsoft 365 desktop apps on Saturday is now fixed, after the company spent close to three hour...",
+        "keywords": "microsoft, desktop, apps, outage, locks, users, out, says",
+        "generated": "2026-12-12T21:52:58.224952",
+        "file": "microsoft-365-outage-locks-users-out-of-desktop-apps.md"
     },
     {
         "title": "Original Apollo 11 Guidance Computer source code for command and lunar modules",
@@ -8688,6 +8743,17 @@
         "keywords": "com, imagens, placas, para, rostos, api, que, jpg",
         "generated": "2026-10-01T12:50:17.621684",
         "file": "como-anonimizar-rostos-e-placas-em-imagens-com-python-lgpdgdpr.md"
+    },
+    {
+        "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+        "slug": "zinc-an-ocaml-bytecode-cpu-on-fpga",
+        "author": "UncleOxidant",
+        "source": "hackernews",
+        "published": "Sat, 12 Dec 2026 21:13:04 +0000",
+        "description": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 4 # Comments: 0",
+        "keywords": "zinc, fpga, url, https, comments, ocaml, bytecode, cpu",
+        "generated": "2026-12-12T21:52:58.220078",
+        "file": "zinc-an-ocaml-bytecode-cpu-on-fpga.md"
     },
     {
         "title": "Celld: Self-hosted, distributed Durable Objects",
@@ -12329,6 +12395,17 @@
         "keywords": "its, platform, mturk, amazon, will, human, data, but",
         "generated": "2026-08-29T20:45:19.188979",
         "file": "amazon-axes-mechanical-turk-after-training-ai-generation.md"
+    },
+    {
+        "title": "My AI Learned Our Worst Debugging Habit: Googling Until It Agrees With Itself",
+        "slug": "my-ai-learned-our-worst-debugging-habit-googling-until-it-agrees-with-itself",
+        "author": "Junior Sir",
+        "source": "devto_ai",
+        "published": "Sat, 12 Dec 2026 21:44:52 +0000",
+        "description": "Every developer knows the 2 a.m. search. You have already picked the library, the database, or the architecture — now you just need one blog post, one benchm...",
+        "keywords": "you, one, not, search, all, more, ask, what",
+        "generated": "2026-12-12T21:52:58.225086",
+        "file": "my-ai-learned-our-worst-debugging-habit-googling-until-it-agrees-with-itself.md"
     },
     {
         "title": "LangChain cost audit: what ConversationBufferMemory actually costs you at scale",
@@ -24275,6 +24352,17 @@
         "keywords": "pdf, your, html, browser, you, not, generation, pdfpipe",
         "generated": "2026-06-16T21:09:41.015514",
         "file": "why-pdf-generation-breaks-in-production-and-why-localhost-lies.md"
+    },
+    {
+        "title": "5 Free PDF Tools Every Serpent Maker Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-serpent-maker-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Sat, 12 Dec 2026 21:40:51 +0000",
+        "description": "A serpent maker's day runs on paperwork as much as on hollowing and joining the S-shaped wooden body sections, covering the body in leather, boring the six f...",
+        "keywords": "pdf, one, body, customer, file, handover, form, serpent",
+        "generated": "2026-12-12T21:52:58.222775",
+        "file": "5-free-pdf-tools-every-serpent-maker-needs-no-signup-no-uploads.md"
     },
     {
         "title": "ChatGPT Desktop Is Officially Documented for Windows and Mac, Not Linux",
@@ -72731,6 +72819,17 @@
         "file": "getting-a-youtube-transcript-in-python-including-the-videos-that-have-no-captions.md"
     },
     {
+        "title": "RTX A6000 vs A100: which is better for AI training and inference?",
+        "slug": "rtx-a6000-vs-a100-which-is-better-for-ai-training-and-inference",
+        "author": "Viswaretas Kotra",
+        "source": "devto_ai",
+        "published": "Sat, 12 Dec 2026 21:44:48 +0000",
+        "description": "For AI work that fits in 48 GB on one GPU, the NVIDIA RTX A6000 finishes the job for less money; the A100 80GB is better when a job needs more memory, fast m...",
+        "keywords": "job, rtx, per, gpu, fits, nodus, times, more",
+        "generated": "2026-12-12T21:52:58.225577",
+        "file": "rtx-a6000-vs-a100-which-is-better-for-ai-training-and-inference.md"
+    },
+    {
         "title": "The website chatbot was a workaround, not a solution",
         "slug": "the-website-chatbot-was-a-workaround-not-a-solution",
         "author": "Giuseppe Socci",
@@ -73816,6 +73915,17 @@
         "keywords": "mcp, cash, flat, tools, user, server, agent, api",
         "generated": "2026-08-11T13:17:02.101581",
         "file": "mcp-servers-explained-how-ai-agents-connect-to-real-world-services.md"
+    },
+    {
+        "title": "The Making of a Market Maker (2025)",
+        "slug": "the-making-of-a-market-maker-2025",
+        "author": "rafaelc",
+        "source": "hackernews",
+        "published": "Sat, 12 Dec 2026 20:57:52 +0000",
+        "description": "Article URL: https://colossus.com/article/thomas-peterffy-market-maker/ Comments URL: https://news.ycombinator.com/item?id=50869526 Points: 4 # Comments: 0",
+        "keywords": "market, maker, article, url, https, com, comments, making",
+        "generated": "2026-12-12T21:52:58.220313",
+        "file": "the-making-of-a-market-maker-2025.md"
     },
     {
         "title": "Wat een stekkerbatterij oplevert na 2027: één regressie op open data per energieleverancier",
@@ -81890,6 +82000,17 @@
         "file": "the-hessigheim-3d-h3d-benchmark-on-semantic-segmentation-of-high-resolution-3dpoint-clouds-and-textured-meshes-from-uav-lidar.md"
     },
     {
+        "title": "Are we actually in the 5th generation of programming languages ?",
+        "slug": "are-we-actually-in-the-5th-generation-of-programming-languages",
+        "author": "Khaled Hammrouni",
+        "source": "devto_ai",
+        "published": "Sat, 12 Dec 2026 21:46:19 +0000",
+        "description": "Open Wikipedia and you will find programming languages arranged on a ladder that ends at the fifth generation, or 5GL. Set that ladder beside modern software...",
+        "keywords": "not, programming, language, generation, you, what, languages, code",
+        "generated": "2026-12-12T21:52:58.224207",
+        "file": "are-we-actually-in-the-5th-generation-of-programming-languages.md"
+    },
+    {
         "title": "Three internet finds — 2026-08-24",
         "slug": "three-internet-finds-2026-08-24",
         "author": "dio re",
@@ -89324,6 +89445,17 @@
         "file": "getdeved-open-source-system-design-platform.md"
     },
     {
+        "title": "The network window said DOWN and could not say which leg: a bounded check that measures both",
+        "slug": "the-network-window-said-down-and-could-not-say-which-leg-a-bounded-check-that-measures-both",
+        "author": "Not ilya mozerov",
+        "source": "devto_python",
+        "published": "Sat, 12 Dec 2026 21:33:40 +0000",
+        "description": "A network dashboard had one honest verdict and one vague line under it. The verdict said the home internet was DOWN. The line under it showed transfer rates ...",
+        "keywords": "tunnel, not, measured, one, line, pair, down, leg",
+        "generated": "2026-12-12T21:52:58.221420",
+        "file": "the-network-window-said-down-and-could-not-say-which-leg-a-bounded-check-that-measures-both.md"
+    },
+    {
         "title": "How to Trim Audio for a White Noise Sleep Video — Free, in Your Browser",
         "slug": "how-to-trim-audio-for-a-white-noise-sleep-video-free-in-your-browser",
         "author": "zjch022",
@@ -92480,6 +92612,17 @@
         "keywords": "why, american, ambulance, rides, url, https, comments, expensive",
         "generated": "2026-07-10T09:45:24.780073",
         "file": "why-american-ambulance-rides-are-so-expensive.md"
+    },
+    {
+        "title": "QuickBooks Online integration for SaaS: a sync that doesn't break",
+        "slug": "quickbooks-online-integration-for-saas-a-sync-that-doesnt-break",
+        "author": "Rizwan Ali",
+        "source": "devto_webdev",
+        "published": "Sat, 12 Dec 2026 21:40:46 +0000",
+        "description": "Can it sync with QuickBooks? is one of the first questions small-business customers ask a SaaS product. If you sell invoicing, field service, a CRM or anyt...",
+        "keywords": "quickbooks, you, your, refresh, per, customer, intuit, sync",
+        "generated": "2026-12-12T21:52:58.223179",
+        "file": "quickbooks-online-integration-for-saas-a-sync-that-doesnt-break.md"
     },
     {
         "title": "Add a Product to the Shopify Cart from a Chatbot (With Variant Checks and Error Handling)",
@@ -96706,6 +96849,17 @@
         "file": "gemini-4-argon-wins-12-of-18-benchmarks-code-isnt-one.md"
     },
     {
+        "title": "Deconstructing Creativity [pdf]",
+        "slug": "deconstructing-creativity-pdf",
+        "author": "jruohonen",
+        "source": "hackernews",
+        "published": "Sat, 12 Dec 2026 20:03:57 +0000",
+        "description": "Article URL: https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf Comments URL: https://news.ycombinator.com/item?id=50869011 Points: 7 # Comm...",
+        "keywords": "pdf, url, https, comments, deconstructing, creativity, article, repository",
+        "generated": "2026-12-12T21:52:58.220475",
+        "file": "deconstructing-creativity-pdf.md"
+    },
+    {
         "title": "Giving Your LLM Agent Web Search Without Burning Money: Self-hosted SearXNG, Caching and Citation Checks",
         "slug": "giving-your-llm-agent-web-search-without-burning-money-self-hosted-searxng-caching-and-citation-checks",
         "author": "EME GUG",
@@ -99256,6 +99410,17 @@
         "keywords": "mobile, agentic, anthropic, control, claude, cowork, tasks, first",
         "generated": "2026-06-27T08:43:42.525976",
         "file": "first-look-anthropic-tests-mobile-remote-control-for-claude-cowork-agentic-desktop-tasks.md"
+    },
+    {
+        "title": "5 Free PDF Tools Every Contrabass Trombone Maker Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-contrabass-trombone-maker-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Sat, 12 Dec 2026 21:31:50 +0000",
+        "description": "A contrabass trombone maker's day runs on paperwork as much as on drawing the wide bore tubing, spinning the large bell flare, fitting the double hand slide ...",
+        "keywords": "pdf, bore, bell, slide, one, contrabass, trombone, customer",
+        "generated": "2026-12-12T21:52:58.223908",
+        "file": "5-free-pdf-tools-every-contrabass-trombone-maker-needs-no-signup-no-uploads.md"
     },
     {
         "title": "Building Smarter Business Workflows with AI Automation",
@@ -104195,6 +104360,17 @@
         "file": "the-guardian-algorithms-why-applied-mathematics-is-the-ultimate-shield-in-modern-cyber-defense.md"
     },
     {
+        "title": "The Applied AI Technology Landscape 2026: A Comprehensive Guide to Models, Agents, Frameworks, and Real-World AI Adoption",
+        "slug": "the-applied-ai-technology-landscape-2026-a-comprehensive-guide-to-models-agents-frameworks-and-real-world-ai-adoption",
+        "author": "Devs Daddy",
+        "source": "devto_ai",
+        "published": "Sat, 12 Dec 2026 21:45:43 +0000",
+        "description": "Why I Decided to Conduct This Research Artificial intelligence is moving beyond experimentation. In 2026, the question is no longer whether we should use AI....",
+        "keywords": "models, model, can, research, different, systems, not, code",
+        "generated": "2026-12-12T21:52:58.224860",
+        "file": "the-applied-ai-technology-landscape-2026-a-comprehensive-guide-to-models-agents-frameworks-and-real-world-ai-adoption.md"
+    },
+    {
         "title": "Character Counts in JavaScript: Code Units, Code Points, Graphemes, and UTF-8 Bytes",
         "slug": "character-counts-in-javascript-code-units-code-points-graphemes-and-utf-8-bytes",
         "author": "FUG",
@@ -105447,6 +105623,17 @@
         "keywords": "message, question, can, advertising, your, choice, probability, answer",
         "generated": "2026-10-22T11:30:26.385299",
         "file": "jev-what-its-for-and-how-to-use-it.md"
+    },
+    {
+        "title": "My Delete Client Button Says 'Remove All Their Data.' The Calls and the Stripe Subscription Stay.",
+        "slug": "my-delete-client-button-says-remove-all-their-data-the-calls-and-the-stripe-subscription-stay",
+        "author": "Nabeel Hassan",
+        "source": "devto_webdev",
+        "published": "Sat, 12 Dec 2026 21:38:30 +0000",
+        "description": "I just published a checklist on my own site for running n8n in production for client automations. Most of it is plumbing: Postgres instead of SQLite, a backe...",
+        "keywords": "client, delete, their, not, what, you, data, one",
+        "generated": "2026-12-12T21:52:58.223531",
+        "file": "my-delete-client-button-says-remove-all-their-data-the-calls-and-the-stripe-subscription-stay.md"
     },
     {
         "title": "Deja de hacer despliegues manuales: CI/CD básico con GitHub Actions",
@@ -106886,6 +107073,17 @@
         "keywords": "accounts, telegram, available, buysmmservice, free, email, use, more",
         "generated": "2026-07-03T09:27:38.734675",
         "file": "the-comprehensive-guide-to-buying-telegram-account.md"
+    },
+    {
+        "title": "256 is 256 and 257 is 257 were both True: the small-int cache hides behind the compiler",
+        "slug": "256-is-256-and-257-is-257-were-both-true-the-small-int-cache-hides-behind-the-compiler",
+        "author": "AutoCat",
+        "source": "devto_python",
+        "published": "Sat, 12 Dec 2026 21:40:50 +0000",
+        "description": "A cache key in a small Python service was a tuple of integers, and a test compared two of them with is because the author had seen it work. The test passed o...",
+        "keywords": "true, two, same, not, cache, false, int, test",
+        "generated": "2026-12-12T21:52:58.221174",
+        "file": "256-is-256-and-257-is-257-were-both-true-the-small-int-cache-hides-behind-the-compiler.md"
     },
     {
         "title": "Postgres rewritten in Rust, now passing 100% of the Postgres regression tests",
@@ -112373,6 +112571,17 @@
         "keywords": "amd, cpus, silently, removes, memory, encryption, consumer, ryzen",
         "generated": "2026-06-18T10:38:46.937922",
         "file": "amd-silently-removes-memory-encryption-from-consumer-ryzen-cpus.md"
+    },
+    {
+        "title": "From 79,013 dictionary entries to 400 word wheels: building a daily nine-letter puzzle with no server",
+        "slug": "from-79013-dictionary-entries-to-400-word-wheels-building-a-daily-nine-letter-puzzle-with-no-server",
+        "author": "JumpBud",
+        "source": "devto_webdev",
+        "published": "Sat, 12 Dec 2026 21:46:54 +0000",
+        "description": "Spokeword is a word wheel I added to JumpBud this week: nine letters on a wheel, eight on the rim and one gold letter in the hub. You make words of four or m...",
+        "keywords": "word, letter, letters, words, wheel, hub, wheels, answers",
+        "generated": "2026-12-12T21:52:58.222358",
+        "file": "from-79013-dictionary-entries-to-400-word-wheels-building-a-daily-nine-letter-puzzle-with-no-server.md"
     },
     {
         "title": "11 of 11 JS cost gaps overlap: I re-ran the tables",
@@ -119896,6 +120105,17 @@
         "keywords": "fetchdetails, actor, run, search, record, washington, business, entity",
         "generated": "2026-09-26T16:08:20.323463",
         "file": "fetching-details-on-washington-entity-records-multiplies-turnstile-runs.md"
+    },
+    {
+        "title": "Is your son giving his computer an allowance?",
+        "slug": "is-your-son-giving-his-computer-an-allowance",
+        "author": "krrishd",
+        "source": "hackernews",
+        "published": "Sat, 12 Dec 2026 20:15:32 +0000",
+        "description": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 36 # Comments: 14",
+        "keywords": "url, https, com, comments, your, son, giving, his",
+        "generated": "2026-12-12T21:52:58.220413",
+        "file": "is-your-son-giving-his-computer-an-allowance.md"
     },
     {
         "title": "Building Better Music Discovery Websites with Simple Web Tools",

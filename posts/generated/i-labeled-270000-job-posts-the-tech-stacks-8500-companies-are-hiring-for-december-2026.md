@@ -1,0 +1,34 @@
+---
+title: "I labeled 270,000 job posts: the tech stacks 8,500 companies are hiring for (December 2026)"
+slug: "i-labeled-270000-job-posts-the-tech-stacks-8500-companies-are-hiring-for-december-2026"
+author: "Japan Data"
+source: "devto_python"
+published: "Sat, 12 Dec 2026 21:30:40 +0000"
+description: "Job posts are the most honest description of a company's stack: nobody lists Kubernetes in a job ad unless they run it. So I pulled every open job from 8,520..."
+keywords: "data, posts, jobs, companies, engineering, job, pay, mention"
+generated: "2026-12-12T21:52:58.221740"
+---
+
+# I labeled 270,000 job posts: the tech stacks 8,500 companies are hiring for (December 2026)
+
+## Overview
+
+Job posts are the most honest description of a company's stack: nobody lists Kubernetes in a job ad unless they run it. So I pulled every open job from 8,520 companies that hire through Greenhouse, Lever and Ashby (269,762 postings, December 2026) and labeled each one with fixed rules: job function, seniority, country, and every technology named in the description. Some highlights first: Python is in 40% of engineering and data job posts. The next language, SQL, is at 15%. AWS (23%) still leads, but GCP (12.5%) and Azure (12.1%) are now level with each other. 14.5% of engineering and data posts mention LLMs , and 28% of data posts do. In US engineering posts with a pay range, the ones that mention CUDA, PyTorch or LLMs have the highest median pay (about $212k–$228k), and Power BI, Tableau and Jira the lowest. The data 269,762 open postings from 8,520 companies, collected on December 12, 2026 from the public job-board APIs of Greenhouse, Lever and Ashby (the same feeds that power the companies' careers pages). 63% of postings are in the US, 5% in the UK, then India, Germany and Canada. Function comes from the title (then the department): 24% engineering, 12% sales, 10% healthcare, 4% data. A quarter of postings don't fit any of the 12 functions. Technologies are matched by name in the description text, from a list of about 100. A post that says "no Kubernetes experience needed" still counts as mentioning Kubernetes, so read the shares as "how often it comes up". Languages (74,898 engineering and data jobs) Language Jobs mentioning it Share Companies Python 29,947 40.0% 4,232 SQL 11,345 15.1% 2,849 TypeScript 8,814 11.8% 2,755 C++ 7,881 10.5% 1,286 Java 7,680 10.3% 1,556 JavaScript 5,539 7.4% 1,672 Go 3,468 4.6% 938 Rust 3,154 4.2% 886 C# 2,451 3.3% 741 Kotlin 2,215 3.0% 562 Ruby 1,335 1.8% 445 TypeScript is mentioned more often than JavaScript. Rust (886 companies) is close to Go (938). Cloud and infrastructure Technology Share of engineering and data jobs Companies AWS 22.8% 3,352 Kubernetes 15.5% 2,432 GCP 12.5% 2,154 Azure 12.1% 2,034 Terraform 9.3% 2,165 Docker 8.8% 1,916 Frontend (65,319 engineering jobs) React is in 11.2% of engineering posts at 2,336 companies. Everything else is small: Vue 2.0%, Next.js 1.8%, Angular 1.7%, React Native 1.2%, Flutter 0.4%, Svelte 0.2%. The data stack (9,579 data jobs) Tool Share of data jobs Companies Snowflake 12.7% 646 dbt 12.5% 697 Spark 11.5% 498 Databricks 10.9% 465 Airflow 10.3% 559 Tableau 10.3% 536 Power BI 8.2% 424 BigQuery 8.2% 440 Looker 7.5% 418 Kafka 5.8% 322 Snowflake and Databricks are almost tied in data job posts (12.7% vs 10.9%), and dbt is in as many posts as Snowflake. AI Among engineering and data posts, 14.5% mention LLMs, 3.5% PyTorch, 2.7% OpenAI and 1.3% LangChain. By function, the share of posts mentioning LLMs is: Function Jobs Mention LLMs Data 9,579 28.1% Product 8,011 15.0% Engineering 65,319 12.5% Design 4,544 4.3% Marketing 11,923 3.7% Sales 32,336 1.8% Go-to-market tools (51,845 sales, customer success and marketing jobs) Salesforce is in 19.3% of these posts (2,081 companies), then Excel (10.4%), HubSpot (6.5%), Gong (1.9%) and ZoomInfo (1.7%). Pay by technology (US engineering and data jobs with a USD range) 30,231 US engineering and data posts include a pay range (overall median midpoint $183,600). The median midpoint of the posts that mention each technology: Technology Jobs Median midpoint CUDA 369 $227,500 PyTorch 1,194 $220,000 LLMs 4,325 $212,500 Rust 1,483 $210,000 Go 1,316 $210,000 Kafka 1,157 $204,600 Kubernetes 4,284 $202,500 TypeScript 3,521 $200,000 React 2,635 $200,000 C++ 3,661 $196,000 Snowflake 1,128 $195,650 AWS 6,347 $194,000 Java 2,612 $191,362 Python 12,330 $190,000 Azure 3,184 $184,650 SQL 4,082 $176,675 JavaScript 1,949 $172,500 C# 690 $167,692 Tableau 514 $150,000 Power BI 418 $132,704 This does not control for seniority or company, and seniority matters more than any tool. Here is the same pay by the level in the title: Seniority in title Jobs Median midpoint Intern 646 $82,160 Junior / associate 482 $105,000 No level in title 12,591 $161,500 Senior 7,858 $180,000 Lead 1,004 $190,000 Manager 1,661 $212,500 Principal 1,117 $225,250 Staff 3,631 $227,000 Director 963 $237,500 VP 177 $275,000 Method and caveats Companies come from a directory built from Hacker News "Who is hiring?" threads and Common Crawl links to Greenhouse, Lever and Ashby boards, so it leans toward tech companies and the US. Each posting counts once per board. A company that posts the same role in five cities counts five times. Labels are rules, not a model: a title like "Software Engineer" has no seniority, and a word like "Go" is only counted when the context is clearly the language. Pay ranges are taken from the ATS's structured data when it has them, otherwise from pay-transparency text in the description; hourly and monthly pay is converted to a yearly amount. How to get the data yourself All three ATSs have public, keyless JSON endpoints. I wrote up the endpoints and the pay-range parsing here: Get jobs and salaries from Greenhouse, Lever and Ashby with their public APIs . Pay ranges by role are in I parsed 237,000 job postings from 7,700 companies . The labels above come from a hosted tool I run, ATS Jobs API on Apify . It adds seniority, function, country and technologies to every job, can filter on them (for example "senior data engineers in the US whose posts mention Snowflake, paying at least $150k"), and gives a per-company summary with the technologies its posts mention most. $3 per 1,000 jobs. What would you want to see cut differently? Tell me in the comments.
+
+## Key Insights
+
+This article was discovered from the latest RSS feeds and automatically transformed into a readable blog post.
+
+### What You Should Know
+
+- Trending topic in the developer community
+- Relevant technology discussion
+- Worth exploring for deeper research
+
+## Original Source
+
+https://dev.to/japan_data/i-labeled-270000-job-posts-the-tech-stacks-8500-companies-are-hiring-for-december-2026-3od8
+
+## Conclusion
+
+Technology moves quickly. Following curated RSS feeds helps developers stay informed about emerging tools, frameworks, and industry trends.
