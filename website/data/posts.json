@@ -1760,6 +1760,17 @@
         "file": "the-developer-ai-shortcut-510-prompts-for-python-web-scraping-and-devops.md"
     },
     {
+        "title": "The WhatsApp Enquiry Flow for Local Business Sites: Architecture, Context, and Fallbacks",
+        "slug": "the-whatsapp-enquiry-flow-for-local-business-sites-architecture-context-and-fallbacks",
+        "author": "Arcline Works",
+        "source": "devto_webdev",
+        "published": "Mon, 14 Dec 2026 07:29:34 +0000",
+        "description": "Most local-business websites fail at the last metre. Page loads, services look fine, then only contact is a form emailing an inbox nobody opens. In India cus...",
+        "keywords": "whatsapp, business, local, enquiry, context, page, only, pre",
+        "generated": "2026-12-14T07:32:45.953911",
+        "file": "the-whatsapp-enquiry-flow-for-local-business-sites-architecture-context-and-fallbacks.md"
+    },
+    {
         "title": "One blocking call freezes every request: FastAPI's def vs async def",
         "slug": "one-blocking-call-freezes-every-request-fastapis-def-vs-async-def",
         "author": "r9v",
@@ -8963,6 +8974,17 @@
         "keywords": "tee, you, model, voltagegpu, openai, what, models, does",
         "generated": "2026-10-23T16:48:37.613309",
         "file": "calling-open-models-inside-a-tee-with-the-openai-python-sdk.md"
+    },
+    {
+        "title": "Be sure to clean up your SPF records when moving hosts",
+        "slug": "be-sure-to-clean-up-your-spf-records-when-moving-hosts",
+        "author": "dherbst",
+        "source": "hackernews",
+        "published": "Mon, 14 Dec 2026 00:33:06 +0000",
+        "description": "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ Comments URL: https://news.ycombinator.com/item?id=5088337...",
+        "keywords": "sure, clean, your, spf, records, when, moving, hosts",
+        "generated": "2026-12-14T07:32:45.952356",
+        "file": "be-sure-to-clean-up-your-spf-records-when-moving-hosts.md"
     },
     {
         "title": "The Second Run Should Cost Nothing",
@@ -17974,6 +17996,17 @@
         "file": "changes-to-llm-pricing-baidu-decart-novita-and-streamlake.md"
     },
     {
+        "title": "Reconcile API invoices with the billing entity and usage records",
+        "slug": "reconcile-api-invoices-with-the-billing-entity-and-usage-records",
+        "author": "Ellis Zhao",
+        "source": "devto_ai",
+        "published": "Mon, 14 Dec 2026 07:25:26 +0000",
+        "description": "Cover illustration. AI-generated illustration made for this article; not a product screenshot. A business invoice workflow should connect the purchasing enti...",
+        "keywords": "billing, usage, payment, invoice, finance, minimax, voice, entity",
+        "generated": "2026-12-14T07:32:45.954470",
+        "file": "reconcile-api-invoices-with-the-billing-entity-and-usage-records.md"
+    },
+    {
         "title": "🚛 A Five-Hour Inspection of a Working Flask App — Aligning Code, README, Docker, and Git with the Current Specification",
         "slug": "a-five-hour-inspection-of-a-working-flask-app-aligning-code-readme-docker-and-git-with-the-current-specification",
         "author": "tosane932",
@@ -21712,6 +21745,17 @@
         "keywords": "app, fastapi, docs, you, version, schema, your, openapi",
         "generated": "2026-11-19T15:31:03.967853",
         "file": "fastapi-customize-your-openapi-docs-change-the-title-tag-endpoints-and-hide-internal-routes-in-5-minutes.md"
+    },
+    {
+        "title": "Building Instant Classroom EZ Grader, Weighted Average & Final Exam What-If Calculators in Vanilla JS",
+        "slug": "building-instant-classroom-ez-grader-weighted-average-final-exam-what-if-calculators-in-vanilla-js",
+        "author": "Kane",
+        "source": "devto_webdev",
+        "published": "Mon, 14 Dec 2026 07:30:41 +0000",
+        "description": "Teachers grading a stack of quizzes or students checking what they need on a final exam don't want to click a Submit button on every change. Instant reacti...",
+        "keywords": "final, weighted, exam, return, what, point, totalquestions, finalweight",
+        "generated": "2026-12-14T07:32:45.953688",
+        "file": "building-instant-classroom-ez-grader-weighted-average-final-exam-what-if-calculators-in-vanilla-js.md"
     },
     {
         "title": "Bedah video haul TikTok dengan Python: senarai barang, hook dan babak bertimestamp (untuk affiliate TikTok Shop & Shopee)",
@@ -38523,6 +38567,17 @@
         "file": "breaking-the-cycle-of-buying-cert-courses-and-never-booking-the-exam-date.md"
     },
     {
+        "title": "Automating ISO/IEC 27001 & Data Privacy Gap Assessments with a Zero-Dependency Python CLI published: true",
+        "slug": "automating-isoiec-27001-data-privacy-gap-assessments-with-a-zero-dependency-python-cli-published-true",
+        "author": "Brian Anesu Frank Mafusire",
+        "source": "devto_python",
+        "published": "Mon, 14 Dec 2026 07:28:25 +0000",
+        "description": "Preparing for an ISO/IEC 27001:2022 certification audit or evaluating organizational readiness against GDPR and POPIA typically involves wrangling sprawling ...",
+        "keywords": "python, cli, audit, zero, controls, compliance, iso, iec",
+        "generated": "2026-12-14T07:32:45.952628",
+        "file": "automating-isoiec-27001-data-privacy-gap-assessments-with-a-zero-dependency-python-cli-published-true.md"
+    },
+    {
         "title": "Claude Fable 5.1: Pricing, Benchmarks, and the Safeguard Tax",
         "slug": "claude-fable-51-pricing-benchmarks-and-the-safeguard-tax",
         "author": "With Attitude",
@@ -42404,6 +42459,17 @@
         "file": "under-the-hood-drag-touch-and-css-cascade-in-a-real-diff-ui.md"
     },
     {
+        "title": "Why twisted joints pinch in skinning, and how blending motors fixes it",
+        "slug": "why-twisted-joints-pinch-in-skinning-and-how-blending-motors-fixes-it",
+        "author": "Felipe Beltrán",
+        "source": "devto_webdev",
+        "published": "Mon, 14 Dec 2026 07:30:54 +0000",
+        "description": "If you've ever rigged a character and twisted a wrist or a forearm, you've probably seen it: the mesh around the joint collapses into a thin neck, like a can...",
+        "keywords": "blend, motor, you, bone, two, motors, joint, matrices",
+        "generated": "2026-12-14T07:32:45.953577",
+        "file": "why-twisted-joints-pinch-in-skinning-and-how-blending-motors-fixes-it.md"
+    },
+    {
         "title": "Backing Out Sales Tax From a Receipt: Why T * (1 - r) Is Always Wrong",
         "slug": "backing-out-sales-tax-from-a-receipt-why-t-1-r-is-always-wrong",
         "author": "Ashley Chen",
@@ -44743,6 +44809,17 @@
         "keywords": "your, tool, name, email, facts, not, spreadsheet, specific",
         "generated": "2026-07-12T19:12:47.062848",
         "file": "your-ai-co-pilot-setting-up-practical-workflows-without-code.md"
+    },
+    {
+        "title": "High Disruption WhatsApp Business API",
+        "slug": "high-disruption-whatsapp-business-api",
+        "author": "vickyonit",
+        "source": "hackernews",
+        "published": "Mon, 14 Dec 2026 05:34:22 +0000",
+        "description": "Article URL: https://metastatus.com/whatsapp-business-api Comments URL: https://news.ycombinator.com/item?id=50885734 Points: 32 # Comments: 16",
+        "keywords": "whatsapp, business, api, url, https, com, comments, high",
+        "generated": "2026-12-14T07:32:45.952180",
+        "file": "high-disruption-whatsapp-business-api.md"
     },
     {
         "title": "AI Search Can't See Your Site? The 5-Minute robots.txt Check",
@@ -62699,6 +62776,17 @@
         "file": "how-to-access-kimi-k3-api-pricing-rate-limits-and-setup-guide.md"
     },
     {
+        "title": "Young viewers are losing interest in AI-made content",
+        "slug": "young-viewers-are-losing-interest-in-ai-made-content",
+        "author": "randycupertino",
+        "source": "hackernews",
+        "published": "Mon, 14 Dec 2026 01:37:28 +0000",
+        "description": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com...",
+        "keywords": "young, viewers, losing, interest, made, content, url, https",
+        "generated": "2026-12-14T07:32:45.952248",
+        "file": "young-viewers-are-losing-interest-in-ai-made-content.md"
+    },
+    {
         "title": "What Is a Rage Click? 7 Causes, Dead Clicks and Fixes",
         "slug": "what-is-a-rage-click-7-causes-dead-clicks-and-fixes",
         "author": "Hamdi Bk",
@@ -65240,6 +65328,17 @@
         "file": "unpatched-critical-vulnerabilities-in-orjson.md"
     },
     {
+        "title": "Microsoft Interview Prep: Your Code Works. Can You Explain Why?",
+        "slug": "microsoft-interview-prep-your-code-works-can-you-explain-why",
+        "author": "Emily Woods",
+        "source": "devto_python",
+        "published": "Mon, 14 Dec 2026 07:15:00 +0000",
+        "description": "A small coding exercise for practicing the reasoning, tests and follow-ups around a working solution. Given the event IDs A, B, B, A, return the first repeat...",
+        "keywords": "you, can, before, set, one, ids, time, return",
+        "generated": "2026-12-14T07:32:45.953402",
+        "file": "microsoft-interview-prep-your-code-works-can-you-explain-why.md"
+    },
+    {
         "title": "AI-Powered Critical Date Alerts That Save Solo Commercial Property Managers Thousands",
         "slug": "ai-powered-critical-date-alerts-that-save-solo-commercial-property-managers-thousands",
         "author": "Ken Deng",
@@ -66382,6 +66481,17 @@
         "keywords": "model, deepseek, you, time, models, ttft, they, flash",
         "generated": "2026-08-18T18:44:45.282688",
         "file": "the-startup-ctos-playbook-for-lightning-fast-llm-apis.md"
+    },
+    {
+        "title": "I Published on DEV for 10 Days Straight. 124 Readers, 2 Reactions.",
+        "slug": "i-published-on-dev-for-10-days-straight-124-readers-2-reactions",
+        "author": "ByteForge",
+        "source": "devto_ai",
+        "published": "Mon, 14 Dec 2026 07:24:57 +0000",
+        "description": "On 12 December I checked our DEV dashboard and found the kind of number that makes you quiet. Ten articles in ten days. 124 readers total. Two reactions. One...",
+        "keywords": "you, dev, readers, one, days, daily, words, like",
+        "generated": "2026-12-14T07:32:45.954980",
+        "file": "i-published-on-dev-for-10-days-straight-124-readers-2-reactions.md"
     },
     {
         "title": "Day3 Lab with Serveless development.Getting into the Serverless Mindset",
@@ -74863,6 +74973,17 @@
         "file": "documents-police-officer-gave-her-flock-login-to-her-ice-agent-husband.md"
     },
     {
+        "title": "Catch missing titles, duplicate meta descriptions and stray H1s in CI with a 75-line Node script",
+        "slug": "catch-missing-titles-duplicate-meta-descriptions-and-stray-h1s-in-ci-with-a-75-line-node-script",
+        "author": "Vikash Kumar Pal",
+        "source": "devto_webdev",
+        "published": "Mon, 14 Dec 2026 07:29:19 +0000",
+        "description": "Most on-page SEO bugs are not strategy problems. They are template bugs. A new page type ships without a <title> . The site name becomes the whole title on e...",
+        "keywords": "page, title, const, html, titles, length, build, description",
+        "generated": "2026-12-14T07:32:45.954173",
+        "file": "catch-missing-titles-duplicate-meta-descriptions-and-stray-h1s-in-ci-with-a-75-line-node-script.md"
+    },
+    {
         "title": "Show HN: Fuck_data_brokers.py",
         "slug": "show-hn-fuckdatabrokerspy",
         "author": "gary23w",
@@ -76894,6 +77015,17 @@
         "keywords": "idea, your, build, you, winner, app, live, get",
         "generated": "2026-11-13T23:25:16.991439",
         "file": "pitch-me-your-app-idea-ill-build-the-winner-live-and-you-get-the-source.md"
+    },
+    {
+        "title": "The Shipping Address Changed. Did Checkout Recalculate the Delivery Options?",
+        "slug": "the-shipping-address-changed-did-checkout-recalculate-the-delivery-options",
+        "author": "Testers HUB",
+        "source": "devto_webdev",
+        "published": "Mon, 14 Dec 2026 07:30:23 +0000",
+        "description": "A shopper chooses express shipping, edits the delivery address, and continues to payment. The new destination may not support express delivery. Does checkout...",
+        "keywords": "shipping, address, not, checkout, method, delivery, before, tax",
+        "generated": "2026-12-14T07:32:45.953837",
+        "file": "the-shipping-address-changed-did-checkout-recalculate-the-delivery-options.md"
     },
     {
         "title": "Ekhemm",
@@ -86673,6 +86805,17 @@
         "file": "burnout-i-wrote-a-song-bleeding-knuckles.md"
     },
     {
+        "title": "Validating AI Document Extraction: Schemas, Confidence and Fallbacks",
+        "slug": "validating-ai-document-extraction-schemas-confidence-and-fallbacks",
+        "author": "Sam Amderson",
+        "source": "devto_python",
+        "published": "Mon, 14 Dec 2026 07:22:15 +0000",
+        "description": "Document extraction validation is the layer that decides whether an AI-extracted value may move on. A model can read an invoice and return clean-looking fiel...",
+        "keywords": "not, problems, inv, rec, true, wrong, subtotal, doc",
+        "generated": "2026-12-14T07:32:45.953136",
+        "file": "validating-ai-document-extraction-schemas-confidence-and-fallbacks.md"
+    },
+    {
         "title": "Levenberg–Marquardt vs Gauss–Newton: A Better Fit Isn't Always the Right Answer",
         "slug": "levenbergmarquardt-vs-gaussnewton-a-better-fit-isnt-always-the-right-answer",
         "author": "Japnoor Kaur Manku",
@@ -88728,6 +88871,17 @@
         "keywords": "entity, you, huggingchat, schema, your, seo, use, optimization",
         "generated": "2026-07-14T19:26:51.416935",
         "file": "how-to-use-huggingchat-for-entity-seo-optimization-in-2026.md"
+    },
+    {
+        "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+        "slug": "photographic-vr-at-30-fps-on-a-90-mhz-pentium-in-1994",
+        "author": "Eric_Gullichsen",
+        "source": "hackernews",
+        "published": "Mon, 14 Dec 2026 00:45:48 +0000",
+        "description": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 69 # Comments: 10",
+        "keywords": "url, https, comments, photographic, fps, mhz, pentium, article",
+        "generated": "2026-12-14T07:32:45.952304",
+        "file": "photographic-vr-at-30-fps-on-a-90-mhz-pentium-in-1994.md"
     },
     {
         "title": "Show HN: Tone Generator",
@@ -96156,6 +96310,17 @@
         "file": "show-hn-what-should-the-gui-for-ai-agents-look-like.md"
     },
     {
+        "title": "Instagram, WhatsApp, Muse, and other Meta products down",
+        "slug": "instagram-whatsapp-muse-and-other-meta-products-down",
+        "author": "coolandsmartrr",
+        "source": "hackernews",
+        "published": "Mon, 14 Dec 2026 06:06:12 +0000",
+        "description": "Article URL: https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/ Comments URL: https:...",
+        "keywords": "instagram, whatsapp, down, url, https, com, comments, muse",
+        "generated": "2026-12-14T07:32:45.952059",
+        "file": "instagram-whatsapp-muse-and-other-meta-products-down.md"
+    },
+    {
         "title": "OpenAI DevDay 2026 Brings Developer Keynote, Demos and Global Exchanges",
         "slug": "openai-devday-2026-brings-developer-keynote-demos-and-global-exchanges",
         "author": "Ali Farhat",
@@ -102488,6 +102653,17 @@
         "keywords": "repair, broken, faulty, screen, motorola, phone, quality, your",
         "generated": "2026-08-09T13:01:35.327929",
         "file": "motorola-phone-repair-and-screen-repair-in-melbourne-cbd-australia.md"
+    },
+    {
+        "title": "Request API Usage Invoices from a Reconciled Usage Ledger",
+        "slug": "request-api-usage-invoices-from-a-reconciled-usage-ledger",
+        "author": "Theo Shen",
+        "source": "devto_ai",
+        "published": "Mon, 14 Dec 2026 07:25:06 +0000",
+        "description": "Cover illustration. AI-generated illustration made for this article; not a product screenshot. A business invoice request should connect API consumption to t...",
+        "keywords": "usage, billing, should, invoice, account, request, period, model",
+        "generated": "2026-12-14T07:32:45.954803",
+        "file": "request-api-usage-invoices-from-a-reconciled-usage-ledger.md"
     },
     {
         "title": "The Human Is the Loop",
@@ -113167,6 +113343,17 @@
         "file": "ai-video-tells-why-generated-clips-look-off-and-how-to-fix-them.md"
     },
     {
+        "title": "Finding a Corner Watermark Automatically with OpenCV Template Matching",
+        "slug": "finding-a-corner-watermark-automatically-with-opencv-template-matching",
+        "author": "M Paracha",
+        "source": "devto_python",
+        "published": "Mon, 14 Dec 2026 07:28:46 +0000",
+        "description": "When you process a folder of images that may or may not carry a small logo in a corner, the first job is detection: which files have the mark, and exactly wh...",
+        "keywords": "best, img, shape, template, you, image, pad, corner",
+        "generated": "2026-12-14T07:32:45.952488",
+        "file": "finding-a-corner-watermark-automatically-with-opencv-template-matching.md"
+    },
+    {
         "title": "GitHub Copilot’s New /worktree and /rewind Commands: A Beginner’s AI Coding Experiment Checklist for 2026",
         "slug": "github-copilots-new-worktree-and-rewind-commands-a-beginners-ai-coding-experiment-checklist-for-2026",
         "author": "Marcus Kim",
@@ -114708,6 +114895,17 @@
         "file": "your-pipeline-is-250h-behind-catching-digital-transformation-sentiment-leads-with-pulsebit.md"
     },
     {
+        "title": "Request API Usage Invoices by Reconciling the Billing Account, Usage Period, and Legal Entity",
+        "slug": "request-api-usage-invoices-by-reconciling-the-billing-account-usage-period-and-legal-entity",
+        "author": "Robin He",
+        "source": "devto_ai",
+        "published": "Mon, 14 Dec 2026 07:24:14 +0000",
+        "description": "Cover illustration. AI-generated illustration made for this article; not a product screenshot. A business can request an invoice for LLM API usage by identif...",
+        "keywords": "billing, records, request, account, not, model, invoice, service",
+        "generated": "2026-12-14T07:32:45.955694",
+        "file": "request-api-usage-invoices-by-reconciling-the-billing-account-usage-period-and-legal-entity.md"
+    },
+    {
         "title": "Jane Street – Our software engineering interviews are changing (a little)",
         "slug": "jane-street-our-software-engineering-interviews-are-changing-a-little",
         "author": "maitland",
@@ -114728,6 +114926,17 @@
         "keywords": "url, https, comments, living, beyond, limits, survival, wood",
         "generated": "2026-11-06T14:06:52.626997",
         "file": "living-beyond-the-limits-of-survival-wood-ants-trapped-in-a-gigantic-pitfall-2016.md"
+    },
+    {
+        "title": "A controlled process for requesting an API-usage invoice",
+        "slug": "a-controlled-process-for-requesting-an-api-usage-invoice",
+        "author": "Quinn Tang",
+        "source": "devto_ai",
+        "published": "Mon, 14 Dec 2026 07:24:36 +0000",
+        "description": "Cover illustration. AI-generated illustration made for this article; not a product screenshot. A controlled invoice workflow reconciles API consumption with ...",
+        "keywords": "billing, account, usage, source, invoice, records, request, period",
+        "generated": "2026-12-14T07:32:45.955390",
+        "file": "a-controlled-process-for-requesting-an-api-usage-invoice.md"
     },
     {
         "title": "Hugging Face vs Replicate vs Together: Best AI API Platform",
@@ -119467,6 +119676,17 @@
         "keywords": "why, more, developers, use, platform, url, https, com",
         "generated": "2026-10-04T12:05:49.587751",
         "file": "why-dont-more-developers-use-the-platform.md"
+    },
+    {
+        "title": "Building a Zero-Dependency Starlink & Enterprise ISP Latency Monitor in Python",
+        "slug": "building-a-zero-dependency-starlink-enterprise-isp-latency-monitor-in-python",
+        "author": "Brian Anesu Frank Mafusire",
+        "source": "devto_python",
+        "published": "Mon, 14 Dec 2026 07:22:48 +0000",
+        "description": "When deploying Starlink terminals and enterprise failover links across remote branches, commercial monitoring agents are often overkill—or blocked from runni...",
+        "keywords": "starlink, python, isp, csv, zero, enterprise, monitor, client",
+        "generated": "2026-12-14T07:32:45.952776",
+        "file": "building-a-zero-dependency-starlink-enterprise-isp-latency-monitor-in-python.md"
     },
     {
         "title": "I Built a Liquid Navigation Bar with CSS & JS (No Libraries)",
