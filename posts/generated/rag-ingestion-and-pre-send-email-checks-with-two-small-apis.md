@@ -1,0 +1,34 @@
+---
+title: "RAG ingestion and pre-send email checks with two small APIs"
+slug: "rag-ingestion-and-pre-send-email-checks-with-two-small-apis"
+author: "OmniLertLab"
+source: "devto_python"
+published: "Thu, 17 Dec 2026 21:26:50 +0000"
+description: "Two small, boring HTTP APIs keep showing up in our pipelines because they remove the two most tedious glue jobs in an AI app: getting real-world documents in..."
+keywords: "rapidapi, com, email, you, extraction, const, json, form"
+generated: "2026-12-17T21:55:32.080183"
+---
+
+# RAG ingestion and pre-send email checks with two small APIs
+
+## Overview
+
+Two small, boring HTTP APIs keep showing up in our pipelines because they remove the two most tedious glue jobs in an AI app: getting real-world documents into a form a retriever can use, and checking an email address before you send to it and burn sender reputation. This post shows both, end to end, in TypeScript and Python. Disclosure up front: these are our own APIs, published on RapidAPI with free tiers. Everything below also works if you swap in your own extraction/validation code — the point is the pipeline shape, not the vendor. Part 1: RAG ingestion without a crawler fleet The failure mode we kept hitting: a RAG demo works on three clean markdown files, then dies on a real PDF manual, a DOCX spec, and a pricing page behind a cookie banner. Ingestion is where retrieval quality is actually decided — chunk boundaries, metadata, and de-duplication matter more than the embedding model. Our shape: URL / PDF / DOCX / HTML │ extract (text + tables + metadata) ▼ clean markdown ──► chunk (heading-aware, ~800 tokens, overlap) │ ▼ embed ──► vector store (with source URL + section as metadata) Extraction is one POST. The Document Extraction API takes a URL or file and returns structured text with tables preserved — tables are the first thing naive innerText scraping destroys, and they are usually the part users ask about. const res = await fetch ( "https://document-extraction-api1.p.rapidapi.com/extract" , { method : "POST" , headers : { "content-type" : "application/json" , "x-rapidapi-key" : process . env . RAPIDAPI_KEY ! , "x-rapidapi-host" : "document-extraction-api1.p.rapidapi.com" , } , body : JSON . stringify ( { url : "https://example.com/manual.pdf" } ) , } , ) ; const doc = await res . json ( ) ; // { title, text, tables, metadata } Then chunk on structure, not character count. Splitting mid-table or mid-procedure is how you get confident, wrong answers: function chunkByHeading ( markdown : string , maxTokens = 800 ) { const sections = markdown . split ( / \ n ( ?= # { 1 , 3 } ) / ) ; const chunks : { heading : string ; text : string } [ ] = [ ] ; for ( const section of sections ) { const heading = section . match ( /^ # { 1 , 3 } ( . * ) / ) ? . [ 1 ] ?? "" ; // ~4 chars/token is close enough for chunk sizing for ( let i = 0 ; i < section . length ; i += maxTokens * 4 ) { chunks . push ( { heading , text : section . slice ( i , i + maxTokens * 4 ) } ) ; } } return chunks ; } Keep source_url , heading , and a content hash as metadata on every vector. The hash gives you idempotent re-ingestion (skip unchanged chunks), and the heading/URL pair is what lets your answers cite a section instead of hand-waving. Python is the same shape: import os , requests r = requests . post ( "https://document-extraction-api1.p.rapidapi.com/extract" , headers = { "x-rapidapi-key" : os . environ [ "RAPIDAPI_KEY" ] , "x-rapidapi-host" : "document-extraction-api1.p.rapidapi.com" , } , json = { "url" : "https://example.com/manual.pdf" } , timeout = 60 , ) r . raise_for_status ( ) doc = r . json ( ) print ( doc [ "title" ] , len ( doc [ "text" ] ) , "chars" , len ( doc [ "tables" ] ) , "tables" ) (Check the listing's current endpoint/field names before wiring this in — we keep the docs on RapidAPI as the source of truth.) Part 2: Pre-send email checks that actually protect deliverability The second glue job: a signup form or a lead list full of typos ( gmial.com ), role accounts, disposable domains, and dead mailboxes. Sending to them costs you bounces and spam-trap hits; not sending to real users because your regex was too clever costs you customers. A pre-send check should answer four separate questions, and you should treat the answers differently: Signal Example What to do Syntax / typo user@gmial.com Suggest the correction at the form, don't silently rewrite Disposable x@mailinator.com Block or flag, depending on your abuse model Role account info@company.com Usually fine for B2B, flag for consumer flows MX / deliverability domain has no MX Hard stop — it will bounce Our Email Verification API returns those signals in one call: async function checkEmail ( email : string ) { const res = await fetch ( "https://email-verification-api2.p.rapidapi.com/verify" , { method : "POST" , headers : { "content-type" : "application/json" , "x-rapidapi-key" : process . env . RAPIDAPI_KEY ! , "x-rapidapi-host" : "email-verification-api2.p.rapidapi.com" , } , body : JSON . stringify ( { email } ) , } , ) ; return res . json ( ) ; // { valid, disposable, role, mx, suggestion, ... } } const r = await checkEmail ( form . email ) ; if ( ! r . valid || ! r . mx ) showError ( "That address can't receive mail." ) ; else if ( r . suggestion ) showHint ( `Did you mean ${r.suggestion}?` ) ; else if ( r . disposable ) flagForReview ( form ) ; Two rules that matter more than the API choice: Verify at capture, not at send time. A typo hint while the user is still looking at the form fixes the address; a bounce three days later fixes nothing. Never hard-block on a single soft signal. Disposable/role flags are risk inputs, not verdicts — plenty of legitimate users are behind both. Block on syntax + no-MX, score the rest. Putting both in one pipeline The two meet in a common flow: ingest a vendor's docs for a support bot (Part 1), then email the customer a summary with citations (Part 2's check runs on the address they gave you). Same pattern both times — a small, single-purpose API at the edge, your code owning the policy decisions. If you want these as agent tools instead of raw HTTP, the MCP server kits (document extraction, email verification, and a few siblings) are open source: github.com/omnilertlab/edge-api-mcp-kits . Issues and PRs welcome — especially ingestion edge cases; real-world documents are endlessly creative.
+
+## Key Insights
+
+This article was discovered from the latest RSS feeds and automatically transformed into a readable blog post.
+
+### What You Should Know
+
+- Trending topic in the developer community
+- Relevant technology discussion
+- Worth exploring for deeper research
+
+## Original Source
+
+https://dev.to/omnilertlab/rag-ingestion-and-pre-send-email-checks-with-two-small-apis-4pf7
+
+## Conclusion
+
+Technology moves quickly. Following curated RSS feeds helps developers stay informed about emerging tools, frameworks, and industry trends.
