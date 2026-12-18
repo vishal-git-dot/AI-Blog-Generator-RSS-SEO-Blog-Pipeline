@@ -1,0 +1,34 @@
+---
+title: "Speed Up a Video in the Browser with ffmpeg.wasm (No Server Upload)"
+slug: "speed-up-a-video-in-the-browser-with-ffmpegwasm-no-server-upload"
+author: "Ali Haider"
+source: "devto_webdev"
+published: "Fri, 18 Dec 2026 21:35:50 +0000"
+description: "Trimming a long screen recording is easy. Making it watchable is the harder part. A ten-minute tutorial often becomes much clearer at 1.5x or 2x, but asking ..."
+keywords: "ffmpeg, speed, video, atempo, filter, file, await, browser"
+generated: "2026-12-18T21:45:56.909587"
+---
+
+# Speed Up a Video in the Browser with ffmpeg.wasm (No Server Upload)
+
+## Overview
+
+Trimming a long screen recording is easy. Making it watchable is the harder part. A ten-minute tutorial often becomes much clearer at 1.5x or 2x, but asking users to upload a large video to your server just to change its playback speed is slow, expensive, and a privacy headache. That is where ffmpeg.wasm is useful. It runs FFmpeg inside the browser through WebAssembly, so the file can stay on the user's device. Below is the small pattern I use for speeding up a video, plus the audio and browser details that are easy to miss. The two filters you need Changing speed means changing video timestamps and audio tempo separately: Video: setpts=PTS/2 makes a clip play twice as fast. For 1.5x, use setpts=PTS/1.5 . Audio: atempo=2 doubles the tempo without simply raising the pitch the way naive resampling would. So a 2x version of input.mp4 is conceptually: ffmpeg -i input.mp4 -filter:v "setpts=PTS/2" -filter:a "atempo=2" output.mp4 One catch: older FFmpeg builds limited a single atempo filter to roughly 0.5x-2x. If you offer 4x, chain it as atempo=2,atempo=2 instead of assuming one filter will accept the value everywhere. The same idea works in reverse for slow motion. Loading ffmpeg.wasm Install the browser packages: npm install @ffmpeg/ffmpeg @ffmpeg/util Then load the core files. In production, serve these from your own origin or a CDN you control, and check the current package version rather than copying a version number forever: import { FFmpeg } from "@ffmpeg/ffmpeg" ; import { fetchFile , toBlobURL } from "@ffmpeg/util" ; const ffmpeg = new FFmpeg ( ) ; async function loadFFmpeg ( ) { const baseURL = "https://unpkg.com/@ffmpeg/core@0.12.6/dist/esm" ; await ffmpeg . load ( { coreURL : await toBlobURL ( `${baseURL}/ffmpeg-core.js` , "text/javascript" ) , wasmURL : await toBlobURL ( `${baseURL}/ffmpeg-core.wasm` , "application/wasm" ) , } ) ; } Loading is not instant — the wasm core is a few megabytes — so load it when the user opens the editor, not after they have already pressed Export and started wondering whether the page froze. Building the speed filter This helper builds a safe audio chain for any positive speed: function atempoChain ( speed ) { const parts = [ ] ; let remaining = speed ; while ( remaining > 2 ) { parts . push ( "atempo=2" ) ; remaining /= 2 ; } while ( remaining < 0.5 ) { parts . push ( "atempo=0.5" ) ; remaining /= 0.5 ; } parts . push ( `atempo=${remaining}` ) ; return parts . join ( "," ) ; } For example, atempoChain(4) returns atempo=2,atempo=2 , and atempoChain(1.5) returns atempo=1.5 . Converting the file Write the selected file into FFmpeg's in-memory filesystem, run the command, then read the result back as a Blob: async function speedUpVideo ( file , speed ) { if ( ! ffmpeg . loaded ) await loadFFmpeg ( ) ; await ffmpeg . writeFile ( "input.mp4" , await fetchFile ( file ) ) ; await ffmpeg . exec ( [ "-i" , "input.mp4" , "-filter:v" , `setpts=PTS/${speed}` , "-filter:a" , atempoChain ( speed ) , "-c:v" , "libx264" , "-preset" , "veryfast" , "-c:a" , "aac" , "output.mp4" , ] ) ; const data = await ffmpeg . readFile ( "output.mp4" ) ; const blob = new Blob ( [ data . buffer ] , { type : "video/mp4" } ) ; return URL . createObjectURL ( blob ) ; } You can put that object URL straight into a <video> preview and reuse it as the href of a download link. Remember to call URL.revokeObjectURL() when the user picks a different file, otherwise repeated exports quietly hold on to memory. Also clean up the virtual files with ffmpeg.deleteFile() if the same session will process more than one video. Browser memory is the real limit here: the input, the output, and the encoder all compete for it, so very large or very high-resolution files can fail even when the same command works fine on a desktop. Show progress, and set expectations Re-encoding is the slow part. Changing timestamps still requires writing a new video stream, so a long clip will not finish instantly just because it never left the browser. Listen for progress events and show them in the UI: ffmpeg . on ( "progress" , ( { progress } ) => { console . log ( `Encoding: ${Math.round(progress * 100)}%` ) ; } ) ; A few practical choices help: Offer sensible presets such as 1.25x, 1.5x, 2x, and 4x instead of an unrestricted slider. Warn before processing very large files, and suggest trimming first. Keep the original untouched so the user can export again at a different speed. If the video has no audio track, the audio filter will make the command fail. Probe the file first, or provide a silent-video path that omits -filter:a and -c:a . A note on threads and headers The single-threaded core works in more places with fewer deployment requirements. The multi-threaded core is faster, but it relies on SharedArrayBuffer , which means your page generally needs cross-origin isolation headers: Cross-Origin-Opener-Policy: same-origin Cross-Origin-Embedder-Policy: require-corp Those headers can break third-party embeds and assets that do not send the right CORS or CORP headers, so test the whole page after adding them — not just the export button. When client-side is the wrong tool Browser processing is great for privacy, quick tools, and avoiding upload bandwidth. It is less great for hour-long 4K files, batch jobs, or users on low-memory phones. In those cases, a server queue is still the honest answer. And if you do not need to build this into your own app at all — you just have one recording that needs to be faster — a ready-made speed up video tool can save you wiring up the encoder, progress UI, and download flow yourself. For everything else, setpts plus a chained atempo is really the whole trick. The rest is good UX: clear progress, sensible presets, and being upfront about file-size limits.
+
+## Key Insights
+
+This article was discovered from the latest RSS feeds and automatically transformed into a readable blog post.
+
+### What You Should Know
+
+- Trending topic in the developer community
+- Relevant technology discussion
+- Worth exploring for deeper research
+
+## Original Source
+
+https://dev.to/alihaider0315/speed-up-a-video-in-the-browser-with-ffmpegwasm-no-server-upload-4eab
+
+## Conclusion
+
+Technology moves quickly. Following curated RSS feeds helps developers stay informed about emerging tools, frameworks, and industry trends.

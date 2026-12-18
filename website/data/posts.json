@@ -1483,6 +1483,17 @@
         "file": "i-built-a-webcam-sign-language-reader-in-the-browser-no-cloud.md"
     },
     {
+        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+        "slug": "redis-confirms-github-breach-hijacked-accounts-hit-signing-key",
+        "author": "MadrasThorn",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 20:56:56 +0000",
+        "description": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 38...",
+        "keywords": "redis, github, breach, signing, key, article, url, https",
+        "generated": "2026-12-18T21:45:56.905671",
+        "file": "redis-confirms-github-breach-hijacked-accounts-hit-signing-key.md"
+    },
+    {
         "title": "Your Public Dashboard Hides Numbers Below 5. Custom Date Ranges and One Exclude Filter Gave 99.8% of Them Back",
         "slug": "your-public-dashboard-hides-numbers-below-5-custom-date-ranges-and-one-exclude-filter-gave-998-of-them-back",
         "author": "FindUtils",
@@ -14392,6 +14403,17 @@
         "file": "geo-score-explained-what-it-measures-and-how-to-fix-it.md"
     },
     {
+        "title": "WhatsApp appointment reminders that don't double-send, skip, or wake people at 3 AM",
+        "slug": "whatsapp-appointment-reminders-that-dont-double-send-skip-or-wake-people-at-3-am",
+        "author": "Kamran Ahmad",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 21:34:47 +0000",
+        "description": "Send the customer a WhatsApp reminder before their appointment sounds like a cron job and one HTTP call. It's a cron job, one HTTP call, and about six ways...",
+        "keywords": "const, you, not, wamid, null, kind, status, reminders",
+        "generated": "2026-12-18T21:45:56.911049",
+        "file": "whatsapp-appointment-reminders-that-dont-double-send-skip-or-wake-people-at-3-am.md"
+    },
+    {
         "title": "8 nutrition APIs compared: Nutritionix, Edamam, Spoonacular, USDA and more (I run one of them)",
         "slug": "8-nutrition-apis-compared-nutritionix-edamam-spoonacular-usda-and-more-i-run-one-of-them",
         "author": "Tosh Koevoets",
@@ -18485,6 +18507,17 @@
         "file": "the-difference-between-information-access-and-authority-recognition.md"
     },
     {
+        "title": "New versions of CockroachDB are going to be closed source",
+        "slug": "new-versions-of-cockroachdb-are-going-to-be-closed-source",
+        "author": "aghuang",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 20:50:26 +0000",
+        "description": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 43 # Comments: 33",
+        "keywords": "source, url, https, com, comments, new, versions, cockroachdb",
+        "generated": "2026-12-18T21:45:56.905846",
+        "file": "new-versions-of-cockroachdb-are-going-to-be-closed-source.md"
+    },
+    {
         "title": "How to Trim Audio for a Magnolia Falls Video — Free, in Your Browser",
         "slug": "how-to-trim-audio-for-a-magnolia-falls-video-free-in-your-browser",
         "author": "zjch022",
@@ -22234,6 +22267,17 @@
         "keywords": "numverify, api, key, free, apilayer, one, phone, marketing",
         "generated": "2026-09-19T20:21:54.588163",
         "file": "numverify-global-phone-number-validation-lookup.md"
+    },
+    {
+        "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+        "slug": "british-tax-agency-was-hacked-and-never-told-85m-people-their-data-was-stolen",
+        "author": "dp-hackernews",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 18:20:59 +0000",
+        "description": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 234...",
+        "keywords": "british, tax, agency, hacked, never, told, url, https",
+        "generated": "2026-12-18T21:45:56.906236",
+        "file": "british-tax-agency-was-hacked-and-never-told-85m-people-their-data-was-stolen.md"
     },
     {
         "title": "Electric Ship Batteries Promise Compact, Cooler Power",
@@ -28638,6 +28682,17 @@
         "file": "how-to-send-automated-email-reports-with-python-and-smtp.md"
     },
     {
+        "title": "Discord bot slash command options: choices and autocomplete in discord.py",
+        "slug": "discord-bot-slash-command-options-choices-and-autocomplete-in-discordpy",
+        "author": "mamalubitlal",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 21:29:31 +0000",
+        "description": "A slash command with no options looks bare: users do not remember the syntax and see no hints. discord.py 2 gives options types, choices and autocomplete. He...",
+        "keywords": "discord, interaction, member, command, value, autocomplete, reason, choice",
+        "generated": "2026-12-18T21:45:56.908006",
+        "file": "discord-bot-slash-command-options-choices-and-autocomplete-in-discordpy.md"
+    },
+    {
         "title": "epoll: qué es y cómo Linux escala miles de conexiones",
         "slug": "epoll-qu-es-y-cmo-linux-escala-miles-de-conexiones",
         "author": "lu1tr0n",
@@ -34686,6 +34741,17 @@
         "keywords": "json, self, primary, requests, data, python, int, open",
         "generated": "2026-11-30T07:26:58.495719",
         "file": "zero-dependency-python-circuit-breakers-self-repairing-json-routers-for-unreliable-llm-apis.md"
+    },
+    {
+        "title": "I Don’t Have a Laptop. I Have a Reason to Keep Building. 🇾🇪",
+        "slug": "i-dont-have-a-laptop-i-have-a-reason-to-keep-building",
+        "author": "Mohammed Ghaban",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 21:37:22 +0000",
+        "description": "A story of persistence, building AI projects on an iPhone, and refusing to let limited resources define my future. What if I told you that some of my softwar...",
+        "keywords": "have, don, development, not, building, projects, work, see",
+        "generated": "2026-12-18T21:45:56.907003",
+        "file": "i-dont-have-a-laptop-i-have-a-reason-to-keep-building.md"
     },
     {
         "title": "Why Generic Sales Repos Are Failing Your Team (And How We Fixed Simulation)",
@@ -45301,6 +45367,17 @@
         "file": "hn-the-good-parts-2016.md"
     },
     {
+        "title": "Avoiding PostgreSQL Row Lock Deadlocks: Deterministic Lock Ordering and Exponential Backoff in Async Python",
+        "slug": "avoiding-postgresql-row-lock-deadlocks-deterministic-lock-ordering-and-exponential-backoff-in-async-python",
+        "author": "PhenoX",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 21:38:01 +0000",
+        "description": "Avoiding PostgreSQL Row Lock Deadlocks: Deterministic Lock Ordering and Exponential Backoff in Async Python In high-concurrency web applications, database de...",
+        "keywords": "lock, transaction, psycopg, self, postgresql, target, app, orjson",
+        "generated": "2026-12-18T21:45:56.912389",
+        "file": "avoiding-postgresql-row-lock-deadlocks-deterministic-lock-ordering-and-exponential-backoff-in-async-python.md"
+    },
+    {
         "title": "Building Connected Innovation Ecosystems: Shanel Hill Joins NREC",
         "slug": "building-connected-innovation-ecosystems-shanel-hill-joins-nrec",
         "author": "My Neo Group",
@@ -50591,6 +50668,17 @@
         "keywords": "muse, you, agent, app, openclaw, after, calendar, just",
         "generated": "2026-11-02T15:18:23.753563",
         "file": "how-muse-works-an-introduction.md"
+    },
+    {
+        "title": "The resignation-month reset: rebuilding Korea's mid-year year-end tax settlement in a spreadsheet",
+        "slug": "the-resignation-month-reset-rebuilding-koreas-mid-year-year-end-tax-settlement-in-a-spreadsheet",
+        "author": "Semin Oh",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 21:34:45 +0000",
+        "description": "Free starter sheet — if you just want the spreadsheet patterns (lookup tables, threshold order, audit sheets) without the Korea-specific rules, grab the free...",
+        "keywords": "tax, credit, income, month, year, deduction, sheet, threshold",
+        "generated": "2026-12-18T21:45:56.907652",
+        "file": "the-resignation-month-reset-rebuilding-koreas-mid-year-year-end-tax-settlement-in-a-spreadsheet.md"
     },
     {
         "title": "Do You Need a B2B CRO Consultant? Signs Your Performance is Lagging",
@@ -63815,6 +63903,17 @@
         "file": "migrating-woocommerce-customers-and-orders-to-shopify-what-transfers-what-does-not-and-a-python-csv-converter.md"
     },
     {
+        "title": "Speculative Decoding Math: Why 60% Acceptance Means 1.7x, Not 3x",
+        "slug": "speculative-decoding-math-why-60-acceptance-means-17x-not-3x",
+        "author": "jidonglab",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 21:23:56 +0000",
+        "description": "I turned on speculative decoding expecting a free 3x. The single-user demo felt quicker. Then I ran the load test at 32 concurrent users, and tokens per seco...",
+        "keywords": "you, draft, tokens, target, speculative, acceptance, decoding, per",
+        "generated": "2026-12-18T21:45:56.908644",
+        "file": "speculative-decoding-math-why-60-acceptance-means-17x-not-3x.md"
+    },
+    {
         "title": "Auditing MCP Configurations and AI Agent Rules for Security Risks",
         "slug": "auditing-mcp-configurations-and-ai-agent-rules-for-security-risks",
         "author": "Alessio",
@@ -66651,6 +66750,17 @@
         "keywords": "sorry, but, can, help",
         "generated": "2026-08-14T19:00:48.693122",
         "file": "im-sorry-but-i-cant-help-with-that.md"
+    },
+    {
+        "title": "5 Free PDF Tools Every Dholak Maker Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-dholak-maker-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 21:42:14 +0000",
+        "description": "A dholak maker's day runs on paperwork as much as on the workbench — making the dholak, the two-headed hand drum of North Indian folk, devotional and film mu...",
+        "keywords": "pdf, pages, dholak, free, one, file, tool, https",
+        "generated": "2026-12-18T21:45:56.908953",
+        "file": "5-free-pdf-tools-every-dholak-maker-needs-no-signup-no-uploads.md"
     },
     {
         "title": "How Parents Can Collaborate with Special Education Specialists for Student Success",
@@ -87354,6 +87464,17 @@
         "file": "staff-principal-data-engineer-interviews-scope-impact-cross-team-architecture-loops.md"
     },
     {
+        "title": "evalvcr v0.6.0: Signed Release Tags, Volatile-Field Normalizers, Miss Diffs, and Three Offline SDK Recipes",
+        "slug": "evalvcr-v060-signed-release-tags-volatile-field-normalizers-miss-diffs-and-three-offline-sdk-recipes",
+        "author": "Ha Huy Hoang",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 21:34:20 +0000",
+        "description": "evalvcr v0.6.0 is published on GitHub Releases , npm , PyPI , Docker Hub , and the Official MCP Registry ( io.github.evalvcr/evalvcr ). evalvcr is an MIT-lic...",
+        "keywords": "evalvcr, mcp, python, offline, tool, release, github, vcr",
+        "generated": "2026-12-18T21:45:56.912779",
+        "file": "evalvcr-v060-signed-release-tags-volatile-field-normalizers-miss-diffs-and-three-offline-sdk-recipes.md"
+    },
+    {
         "title": "How I built an OpenAI-compatible prompt encryption proxy in 300 lines of Python",
         "slug": "how-i-built-an-openai-compatible-prompt-encryption-proxy-in-300-lines-of-python",
         "author": "Xjz · Builder",
@@ -87792,6 +87913,17 @@
         "keywords": "memory, not, graph, one, lived, trials, traces, agent",
         "generated": "2026-09-20T15:50:36.616078",
         "file": "your-agents-memory-is-an-attack-surface.md"
+    },
+    {
+        "title": "Compiling Multi-Engine AI Comic Prompts (Midjourney, Flux, ComfyUI) from Structured JSON Storyboards & Shipping an Agent Skill",
+        "slug": "compiling-multi-engine-ai-comic-prompts-midjourney-flux-comfyui-from-structured-json-storyboards-shipping-an-agent-skill",
+        "author": "Victor",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 21:31:14 +0000",
+        "description": "When you move from generating one-off AI illustrations to producing a 10-page serialized comic, prompt engineering stops being a copy-paste craft and becomes...",
+        "keywords": "storyboard, json, kit, skill, character, compile, comic, prompt",
+        "generated": "2026-12-18T21:45:56.913075",
+        "file": "compiling-multi-engine-ai-comic-prompts-midjourney-flux-comfyui-from-structured-json-storyboards-shipping-an-agent-skill.md"
     },
     {
         "title": "Market Microstructure Analysis: Essential AI Defense",
@@ -88749,6 +88881,17 @@
         "keywords": "url, https, ycombinator, com, comments, ran, agent, swarms",
         "generated": "2026-10-29T22:37:17.907429",
         "file": "we-ran-ai-agent-swarms-in-minecraft-and-mindustry.md"
+    },
+    {
+        "title": "M 7.1 – East of Hokkaido, Japan",
+        "slug": "m-71-east-of-hokkaido-japan",
+        "author": "mikhael",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 18:48:12 +0000",
+        "description": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 127 #...",
+        "keywords": "url, https, comments, east, hokkaido, japan, article, earthquake",
+        "generated": "2026-12-18T21:45:56.906104",
+        "file": "m-71-east-of-hokkaido-japan.md"
     },
     {
         "title": "I Built an AI-Powered Excel Analyst Because Spreadsheets Still Take Too Much Manual Work",
@@ -95855,6 +95998,17 @@
         "file": "from-idea-to-prototype-my-experience-building-unifit-through-prompt-engineering-and-systems-prototyping.md"
     },
     {
+        "title": "Behind the 15-Track 'King of AEO' Album: How Chris Narine Turned Modern AI Search Into Music and a Game",
+        "slug": "behind-the-15-track-king-of-aeo-album-how-chris-narine-turned-modern-ai-search-into-music-and-a-game",
+        "author": "chrisnarine",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 21:35:50 +0000",
+        "description": "Direct Summary: Releasing December 19, 2026 across 25 global streaming platforms (UPC 721985605317 ), Chris Narine , recognized as the King of AEO , brings A...",
+        "keywords": "aeo, king, music, https, track, search, com, album",
+        "generated": "2026-12-18T21:45:56.909182",
+        "file": "behind-the-15-track-king-of-aeo-album-how-chris-narine-turned-modern-ai-search-into-music-and-a-game.md"
+    },
+    {
         "title": "How to Handle Base Currency Conversion in Your App",
         "slug": "how-to-handle-base-currency-conversion-in-your-app",
         "author": "viraj geeth",
@@ -98612,6 +98766,17 @@
         "keywords": "telegram, desktop, url, https, comments, vulnerability, allowed, any",
         "generated": "2026-10-10T05:17:32.823742",
         "file": "telegram-desktop-vulnerability-allowed-any-users-file-to-be-stolen.md"
+    },
+    {
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+        "slug": "show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-nano-95b-chonkcpp",
+        "author": "V3sr",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 19:57:18 +0000",
+        "description": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 84 # Comments: 27",
+        "keywords": "chonk, cpp, url, https, com, comments, show, tok",
+        "generated": "2026-12-18T21:45:56.905978",
+        "file": "show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-nano-95b-chonkcpp.md"
     },
     {
         "title": "Crypto foundation demanded employees endorse suicide pledge",
@@ -105047,6 +105212,17 @@
         "keywords": "sentiment, momentum, stock, market, pulsebit, english, you, confidence",
         "generated": "2026-08-04T08:46:37.697244",
         "file": "your-pipeline-is-157h-behind-catching-stock-market-sentiment-leads-with-pulsebit.md"
+    },
+    {
+        "title": "Why Flagship WebGL & .io Games Block Third-Party Iframes (COOP/COEP, CSP frame-ancestors & Asymmetric Bento CSS)",
+        "slug": "why-flagship-webgl-io-games-block-third-party-iframes-coopcoep-csp-frame-ancestors-asymmetric-bento-css",
+        "author": "李朋伟",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 21:35:30 +0000",
+        "description": "If you have ever inspected the network response of a modern Three.js, Godot 4, or competitive .io browser game—say, Slow Roads , TETR.IO , or Krunker —you wi...",
+        "keywords": "grid, origin, frame, web, games, game, headers, policy",
+        "generated": "2026-12-18T21:45:56.910020",
+        "file": "why-flagship-webgl-io-games-block-third-party-iframes-coopcoep-csp-frame-ancestors-asymmetric-bento-css.md"
     },
     {
         "title": "Black Box: finding yesterday's warning signs in 225,000 maintenance reports",
@@ -122594,6 +122770,17 @@
         "file": "show-hn-where-were-we.md"
     },
     {
+        "title": "Seven places to look up LLM API prices, and where each one gets its numbers",
+        "slug": "seven-places-to-look-up-llm-api-prices-and-where-each-one-gets-its-numbers",
+        "author": "Andrew Avery",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 21:30:37 +0000",
+        "description": "I build PromptSpend, one of the seven sources below, so weigh my opinions with that in mind. The facts are checkable: I fetched each source on December 18, 2...",
+        "keywords": "models, price, prices, promptspend, you, https, com, its",
+        "generated": "2026-12-18T21:45:56.913540",
+        "file": "seven-places-to-look-up-llm-api-prices-and-where-each-one-gets-its-numbers.md"
+    },
+    {
         "title": "How to Build a Minimal ZFS NAS Without Synology, QNAP, TrueNAS (2024)",
         "slug": "how-to-build-a-minimal-zfs-nas-without-synology-qnap-truenas-2024",
         "author": "4diii",
@@ -130727,6 +130914,17 @@
         "file": "if-we-do-not-stop-to-help-each-other-what-do-we-become.md"
     },
     {
+        "title": "Speed Up a Video in the Browser with ffmpeg.wasm (No Server Upload)",
+        "slug": "speed-up-a-video-in-the-browser-with-ffmpegwasm-no-server-upload",
+        "author": "Ali Haider",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 21:35:50 +0000",
+        "description": "Trimming a long screen recording is easy. Making it watchable is the harder part. A ten-minute tutorial often becomes much clearer at 1.5x or 2x, but asking ...",
+        "keywords": "ffmpeg, speed, video, atempo, filter, file, await, browser",
+        "generated": "2026-12-18T21:45:56.909587",
+        "file": "speed-up-a-video-in-the-browser-with-ffmpegwasm-no-server-upload.md"
+    },
+    {
         "title": "CFL G9 - Pro: A Region-Aware Network Infrastructure by Config Land",
         "slug": "cfl-g9-pro-a-region-aware-network-infrastructure-by-config-land",
         "author": "ConfigLand",
@@ -132111,6 +132309,17 @@
         "keywords": "darwin, gpqa, rsi, kimi, final, bench, diamond, https",
         "generated": "2026-11-23T23:39:37.005649",
         "file": "gpqa-diamond-198-187-1-darwin-180b-rsi.md"
+    },
+    {
+        "title": "Building a 6-Model Browser Physics Lab and Zero-Key Remote MCP Server for Scientific Auditing",
+        "slug": "building-a-6-model-browser-physics-lab-and-zero-key-remote-mcp-server-for-scientific-auditing",
+        "author": "bai yi",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 21:38:50 +0000",
+        "description": "Most AI developer demos fall into one of two traps: either they wrap a prompt behind a paywall, or they generate visually flashy physics animations whose equ...",
+        "keywords": "mcp, actionbridge, https, github, python, browser, physics, zero",
+        "generated": "2026-12-18T21:45:56.906595",
+        "file": "building-a-6-model-browser-physics-lab-and-zero-key-remote-mcp-server-for-scientific-auditing.md"
     },
     {
         "title": "What Google actually did to a brand new site, hour by hour",
@@ -136212,6 +136421,17 @@
         "keywords": "you, frisk, tool, mcp, code, can, install, your",
         "generated": "2026-06-24T19:54:11.164870",
         "file": "i-got-nervous-about-installing-mcp-servers-so-i-built-a-scanner-for-them.md"
+    },
+    {
+        "title": "Claude Code: Anthropic Says Delete Your Prompt Rules. Here's Where We Moved Them.",
+        "slug": "claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them",
+        "author": "Dmitry Rechkin",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 21:40:40 +0000",
+        "description": "TL;DR: Anthropic's article Unhobbling Agent Harnesses says many prompt rules written for older models now slow newer ones down. Their measured costs: an eval...",
+        "keywords": "one, model, code, claude, agents, you, test, rules",
+        "generated": "2026-12-18T21:45:56.911652",
+        "file": "claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them.md"
     },
     {
         "title": "Optocam Zero: a Pi Zero based digital camera made using off the shelf components",
