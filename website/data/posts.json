@@ -6981,6 +6981,17 @@
         "file": "when-gohighlevel-isnt-enough-custom-api-and-webhook-logic-for-crm-automation.md"
     },
     {
+        "title": "Structuring and Auditing a Public Contract-Terms Dataset: Schema, Sources and Gaps",
+        "slug": "structuring-and-auditing-a-public-contract-terms-dataset-schema-sources-and-gaps",
+        "author": "OFAgency",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 12:18:21 +0000",
+        "description": "Public comparison datasets look simple. The hard part is deciding what a cell may say, where that statement came from, and what to record when the source say...",
+        "keywords": "public, terms, one, term, cell, source, own, not",
+        "generated": "2026-12-18T12:20:05.099719",
+        "file": "structuring-and-auditing-a-public-contract-terms-dataset-schema-sources-and-gaps.md"
+    },
+    {
         "title": "Why current LLM costs are not sustainable",
         "slug": "why-current-llm-costs-are-not-sustainable",
         "author": "adityapatadia",
@@ -8772,6 +8783,17 @@
         "file": "how-to-use-uv-c-air-disinfection-in-industrial-ventilation-systems.md"
     },
     {
+        "title": "When Search Console Says “Couldn't Fetch” Your Sitemap: A Calm Debugging Checklist",
+        "slug": "when-search-console-says-couldnt-fetch-your-sitemap-a-calm-debugging-checklist",
+        "author": "Sammad Raees",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 12:17:03 +0000",
+        "description": "I am Sammad Raees, a digital marketer from Bahawalpur, Pakistan. I am not a full-time developer, but technical SEO has taught me to debug like one: change on...",
+        "keywords": "sitemap, not, page, you, url, pages, https, search",
+        "generated": "2026-12-18T12:20:05.100085",
+        "file": "when-search-console-says-couldnt-fetch-your-sitemap-a-calm-debugging-checklist.md"
+    },
+    {
         "title": "The Most Expensive Next.js SEO Mistake I Still See Developers Making",
         "slug": "the-most-expensive-nextjs-seo-mistake-i-still-see-developers-making",
         "author": "Synfinity Dynamics Pvt Ltd",
@@ -8913,6 +8935,17 @@
         "keywords": "only, positional, keyword, calculate, arguments, parameters, passed, return",
         "generated": "2026-11-21T06:33:10.792255",
         "file": "python-day-7-positional-only-keyword-only-arguments-and-return-statement.md"
+    },
+    {
+        "title": "Alice is offline. Can her lab still test a discovery?",
+        "slug": "alice-is-offline-can-her-lab-still-test-a-discovery",
+        "author": "Richard OShaughnessy",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 12:19:26 +0000",
+        "description": "This is a submission for the OpenClaw Challenge: Round 2 . What it does Alice is offline. Bob has found a way to recover a faint signal. Carol has the noise ...",
+        "keywords": "can, bob, openshell, read, each, project, carol, own",
+        "generated": "2026-12-18T12:20:05.103177",
+        "file": "alice-is-offline-can-her-lab-still-test-a-discovery.md"
     },
     {
         "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
@@ -11464,6 +11497,17 @@
         "keywords": "development, software, technology, engineering, businesses, digital, can, applications",
         "generated": "2026-10-30T12:30:58.228248",
         "file": "10-technology-companies-in-india-helping-businesses-build-digital-solutions-in-2026.md"
+    },
+    {
+        "title": "A $29 wage is a $51 hour: labor burden and margin maths in one 175 KB HTML file",
+        "slug": "a-29-wage-is-a-51-hour-labor-burden-and-margin-maths-in-one-175-kb-html-file",
+        "author": "Plainwork Studio",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 12:14:59 +0000",
+        "description": "Two numbers decide whether a contractor's bid makes money, and both are easy to get wrong. The first: a carpenter paid $29 an hour does not cost $29 an hour....",
+        "keywords": "cost, margin, price, job, role, direct, wage, hours",
+        "generated": "2026-12-18T12:20:05.101084",
+        "file": "a-29-wage-is-a-51-hour-labor-burden-and-margin-maths-in-one-175-kb-html-file.md"
     },
     {
         "title": "Epic vs. Apple AU:Court Orders Alt App Stores,Sideloading and 3rd Party Payments",
@@ -18210,6 +18254,17 @@
         "file": "i-built-an-offline-document-indexer-and-ollama-taught-me-two-things-i-did-not-expect.md"
     },
     {
+        "title": "What we learned putting 1,000+ generative AI models behind one interface",
+        "slug": "what-we-learned-putting-1000-generative-ai-models-behind-one-interface",
+        "author": "MixArt",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 12:19:16 +0000",
+        "description": "MixArt Studio went live on 9 December 2026 and now lists 1,190 active generative models in 129 families, covering video, image, audio and 3D. This post is ab...",
+        "keywords": "video, rows, unit, price, units, one, list, file",
+        "generated": "2026-12-18T12:20:05.103616",
+        "file": "what-we-learned-putting-1000-generative-ai-models-behind-one-interface.md"
+    },
+    {
         "title": "Signing your random numbers is theater. Here's what actually makes randomness trustworthy.",
         "slug": "signing-your-random-numbers-is-theater-heres-what-actually-makes-randomness-trustworthy",
         "author": "Alex",
@@ -20553,6 +20608,17 @@
         "file": "steel-bank-common-lisp-version-267.md"
     },
     {
+        "title": "Machine Speed, Human Plumbing",
+        "slug": "machine-speed-human-plumbing",
+        "author": "Sal Parvez | ML Systems RI",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 12:18:36 +0000",
+        "description": "Eight outages with no attacker, then an AI attack wave. What I built in March, August and December, and why none of it makes us unhackable. Originally publis...",
+        "keywords": "every, one, what, our, december, microsoft, had, security",
+        "generated": "2026-12-18T12:20:05.104436",
+        "file": "machine-speed-human-plumbing.md"
+    },
+    {
         "title": "I Built a Free Calendly Alternative (Because $12/mo is Insane)",
         "slug": "i-built-a-free-calendly-alternative-because-12mo-is-insane",
         "author": "Jack Green",
@@ -22412,6 +22478,17 @@
         "file": "greedy-algorithms-making-the-best-choice-at-every-step.md"
     },
     {
+        "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+        "slug": "show-hn-fredrincom-the-multiplayer-software-factory",
+        "author": "jaequery",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 08:48:20 +0000",
+        "description": "Article URL: https://www.fredrin.com Comments URL: https://news.ycombinator.com/item?id=50948678 Points: 26 # Comments: 16",
+        "keywords": "com, fredrin, url, https, comments, show, multiplayer, software",
+        "generated": "2026-12-18T12:20:05.096555",
+        "file": "show-hn-fredrincom-the-multiplayer-software-factory.md"
+    },
+    {
         "title": "Android 17 is the first since 3.x to add new APIs without releasing to the AOSP",
         "slug": "android-17-is-the-first-since-3x-to-add-new-apis-without-releasing-to-the-aosp",
         "author": "theanonymousone",
@@ -24126,6 +24203,17 @@
         "keywords": "refund, app, store, can, refunds, apple, developers, revenue",
         "generated": "2026-08-24T12:59:46.024126",
         "file": "app-store-refunds-how-to-stop-revenue-loss-and-protect-your-app-business.md"
+    },
+    {
+        "title": "IP address retention by ISPs approved in Germany",
+        "slug": "ip-address-retention-by-isps-approved-in-germany",
+        "author": "ratio53",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 11:30:32 +0000",
+        "description": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950...",
+        "keywords": "url, https, comments, address, retention, isps, approved, germany",
+        "generated": "2026-12-18T12:20:05.096404",
+        "file": "ip-address-retention-by-isps-approved-in-germany.md"
     },
     {
         "title": "Parsing messy CSVs in Python without pandas",
@@ -28229,6 +28317,17 @@
         "keywords": "you, can, aurora, when, pomodoro, timer, actually, like",
         "generated": "2026-06-18T20:32:55.631837",
         "file": "im-18-and-i-built-an-ai-pomodoro-timer-that-actually-forces-you-to-study.md"
+    },
+    {
+        "title": "How to Prevent Supply Chain Attacks in Python: Lessons From the agent-framework Compromise",
+        "slug": "how-to-prevent-supply-chain-attacks-in-python-lessons-from-the-agent-framework-compromise",
+        "author": "Codacy",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 12:09:29 +0000",
+        "description": "TL;DR Installing the package was enough to run the stealer. Each release shipped a .pth file, which Python runs at every interpreter start, so no code had to...",
+        "keywords": "lock, framework, agent, release, package, version, cooldown, malicious",
+        "generated": "2026-12-18T12:20:05.097953",
+        "file": "how-to-prevent-supply-chain-attacks-in-python-lessons-from-the-agent-framework-compromise.md"
     },
     {
         "title": "The Codebase Was 40,000 Lines and the Engagement Was Three Days Long",
@@ -32345,6 +32444,17 @@
         "file": "rvpn-stealth-vpn-with-end-to-end-encryption.md"
     },
     {
+        "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+        "slug": "glasskube-yc-s24-is-hiring-a-founding-gtm-in-chicago",
+        "author": "louis_w_gk",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 12:01:11 +0000",
+        "description": "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 ...",
+        "keywords": "glasskube, founding, gtm, url, https, ycombinator, com, comments",
+        "generated": "2026-12-18T12:20:05.096227",
+        "file": "glasskube-yc-s24-is-hiring-a-founding-gtm-in-chicago.md"
+    },
+    {
         "title": "Demo: https://codei-sync-t72r.onrender.com/",
         "slug": "demo-httpscodei-sync-t72ronrendercom-i-built-a-real-time-collaborative-coding-platform-and-would-love-some-honest-feedback-the-goal-was-to-remove-the-friction-that-often-comes-with-pair-programming-and-collaborative-coding-sessions-instead-of-in",
         "author": "hamza abbasi",
@@ -33234,6 +33344,17 @@
         "keywords": "tenant, auction, bid, event, sequence, publish, out, authorization",
         "generated": "2026-09-01T04:32:01.151297",
         "file": "two-tenant-isolated-realtime-fan-out-paths-for-live-auction-dashboards.md"
+    },
+    {
+        "title": "Best AI Model for Product Videos: Cost vs Quality",
+        "slug": "best-ai-model-for-product-videos-cost-vs-quality",
+        "author": "Abdullah Almania",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 12:15:56 +0000",
+        "description": "Originally published on ClueTrove . If you want an AI model to build a short product or brand video for you, Claude Opus 5.5 makes the best ones in Artificia...",
+        "keywords": "claude, model, video, models, gpt, opus, videos, per",
+        "generated": "2026-12-18T12:20:05.100496",
+        "file": "best-ai-model-for-product-videos-cost-vs-quality.md"
     },
     {
         "title": "12TB Steam leak reveals unseen Half-Life 2: Episode 3 builds",
@@ -56707,6 +56828,17 @@
         "keywords": "outreach, mystrika, sales, more, revenue, follow, tracking, replies",
         "generated": "2026-08-09T02:06:05.286064",
         "file": "mystrika-review-more-replies-more-revenue-less-effort-my-1000-word-hands-on-experience.md"
+    },
+    {
+        "title": "Get new government tenders in a spreadsheet every morning (EU, UK, US, Canada, Australia)",
+        "slug": "get-new-government-tenders-in-a-spreadsheet-every-morning-eu-uk-us-canada-australia",
+        "author": "Tender Data",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 12:04:43 +0000",
+        "description": "If you sell to governments, you probably check a few tender portals every week. TED for the EU, Find a Tender and Contracts Finder for the UK, SAM.gov in the...",
+        "keywords": "you, tenders, every, tender, find, gov, one, run",
+        "generated": "2026-12-18T12:20:05.098228",
+        "file": "get-new-government-tenders-in-a-spreadsheet-every-morning-eu-uk-us-canada-australia.md"
     },
     {
         "title": "How to Watch Live Cockfighting Streams Online: A Technical Guide",
@@ -106314,6 +106446,17 @@
         "file": "im-tin-ai-m-hnh-ngn-ng-ln-llms-ti-c-ngy-14112026.md"
     },
     {
+        "title": "How Do You Design a Multi-Tenant Database Architecture for Scalable SaaS Platforms in Python?",
+        "slug": "how-do-you-design-a-multi-tenant-database-architecture-for-scalable-saas-platforms-in-python",
+        "author": "SoneBoost",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 12:00:00 +0000",
+        "description": "When scaling a SaaS platform or multi-tenant API gateway from serving a handful of clients to thousands of isolated organizations, choosing the right data is...",
+        "keywords": "tenant, database, security, rls, schema, postgresql, level, isolation",
+        "generated": "2026-12-18T12:20:05.099469",
+        "file": "how-do-you-design-a-multi-tenant-database-architecture-for-scalable-saas-platforms-in-python.md"
+    },
+    {
         "title": "OpenAI Halts Astra, Rushes AI Safety In Model Escape",
         "slug": "openai-halts-astra-rushes-ai-safety-in-model-escape",
         "author": "XOOMAR",
@@ -108622,6 +108765,17 @@
         "keywords": "photo, poster, you, original, workflow, half, file, pixels",
         "generated": "2026-12-09T03:33:55.661015",
         "file": "turning-a-photo-into-a-poster-without-overwriting-the-photo.md"
+    },
+    {
+        "title": "Extracting True Brand HEX/CMYK Colors and Transparent PNGs from Vector Logos in the Browser",
+        "slug": "extracting-true-brand-hexcmyk-colors-and-transparent-pngs-from-vector-logos-in-the-browser",
+        "author": "murat yıldırım",
+        "source": "devto_webdev",
+        "published": "Fri, 18 Dec 2026 12:14:32 +0000",
+        "description": "When building UI component libraries, theme tokens, or marketing pages, developers and designers regularly need two things from a brand logo: exact brand col...",
+        "keywords": "white, color, alpha, vector, rgb, outputdata, const, math",
+        "generated": "2026-12-18T12:20:05.101526",
+        "file": "extracting-true-brand-hexcmyk-colors-and-transparent-pngs-from-vector-logos-in-the-browser.md"
     },
     {
         "title": "Build a Custom Dependency Injection Container",
@@ -114177,6 +114331,17 @@
         "keywords": "website, perkfuel, traffic, websites, relevant, can, more, assistants",
         "generated": "2026-08-16T18:35:30.117801",
         "file": "how-perkfuel-generates-highly-targeted-traffic-from-ai-assistants.md"
+    },
+    {
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "slug": "lies-damned-lies-and-ai-benchmarks",
+        "author": "matt_d",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 08:44:07 +0000",
+        "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 114 # Comments: 39",
+        "keywords": "lies, benchmarks, url, https, comments, damned, article, hamel",
+        "generated": "2026-12-18T12:20:05.096680",
+        "file": "lies-damned-lies-and-ai-benchmarks.md"
     },
     {
         "title": "Convergent evidence",
@@ -121087,6 +121252,17 @@
         "file": "us-military-disables-ad-trackers-on-troops-phones.md"
     },
     {
+        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+        "slug": "nomodem-lte-on-a-5-esp32-s3-no-modem-chip-no-sim-card",
+        "author": "goodburb",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 05:40:48 +0000",
+        "description": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 312 # Comments: 84",
+        "keywords": "nomodem, url, https, com, comments, lte, modem, chip",
+        "generated": "2026-12-18T12:20:05.096801",
+        "file": "nomodem-lte-on-a-5-esp32-s3-no-modem-chip-no-sim-card.md"
+    },
+    {
         "title": "Alternatives to MinIO for single-node local S3",
         "slug": "alternatives-to-minio-for-single-node-local-s3",
         "author": "rmoff",
@@ -121833,6 +122009,17 @@
         "keywords": "una, que, test, puede, con, mensaje, del, para",
         "generated": "2026-10-02T12:13:45.781983",
         "file": "fastapi-emails-de-prueba-con-un-buzn-por-ejecucin.md"
+    },
+    {
+        "title": "Shopify Agentic custa US$ 0 por mês: script em Python pra comparar com o Basic",
+        "slug": "shopify-agentic-custa-us-0-por-ms-script-em-python-pra-comparar-com-o-basic",
+        "author": "Nuvem Dev",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 12:11:17 +0000",
+        "description": "A página de preços da Shopify em português tem um plano chamado Agentic: US$ 0 por mês, pensado para vender em canais de IA (ChatGPT, Perplexity, Copilot). S...",
+        "keywords": "ticket, taxa, com, basic, shopify, por, planos, agentic",
+        "generated": "2026-12-18T12:20:05.097054",
+        "file": "shopify-agentic-custa-us-0-por-ms-script-em-python-pra-comparar-com-o-basic.md"
     },
     {
         "title": "Google Hotels API: hotel prices by date as JSON",
@@ -131574,6 +131761,17 @@
         "file": "i-simulated-a-40-qubit-problem-on-free-colab-12gb-ram-without-1tb-of-memory.md"
     },
     {
+        "title": "Same Use Case, Live or Half Price: Put the LLM Batch API Behind a Port",
+        "slug": "same-use-case-live-or-half-price-put-the-llm-batch-api-behind-a-port",
+        "author": "Gabriel Anhaia",
+        "source": "devto_python",
+        "published": "Fri, 18 Dec 2026 12:01:23 +0000",
+        "description": "Book: Hexagonal Architecture in Python Companion code: hexagonal-python-examples — every listing from the book, free on GitHub My project: Hermes IDE | GitHu...",
+        "keywords": "self, str, batch, handle, job, def, return, import",
+        "generated": "2026-12-18T12:20:05.099133",
+        "file": "same-use-case-live-or-half-price-put-the-llm-batch-api-behind-a-port.md"
+    },
+    {
         "title": "Anthropic Claude Riemann Hypothesis Claim Highlights the Need for Verifiable AI Math Research",
         "slug": "anthropic-claude-riemann-hypothesis-claim-highlights-the-need-for-verifiable-ai-math-research",
         "author": "Ali Farhat",
@@ -133321,6 +133519,17 @@
         "keywords": "agent, can, you, open, kryzz, page, search, read",
         "generated": "2026-10-22T16:56:20.012036",
         "file": "my-android-ai-agent-can-only-open-links-it-already-has-a-reason-to-open.md"
+    },
+    {
+        "title": "Best AI Tools for Pest Control Companies in 2026",
+        "slug": "best-ai-tools-for-pest-control-companies-in-2026",
+        "author": "Talha Basheer",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 12:19:32 +0000",
+        "description": "Best AI tools for pest control companies in 2026: GorillaDesk, Jobber, Briostack, FieldRoutes and PestPac compared for routes and scheduling. Read the full g...",
+        "keywords": "best, tools, pest, control, companies, gorilladesk, jobber, briostack",
+        "generated": "2026-12-18T12:20:05.102756",
+        "file": "best-ai-tools-for-pest-control-companies-in-2026.md"
     },
     {
         "title": "BDE Score™: Open-Source Multi-Factor Stock Analysis Tool Covering US, HK & A-Share Markets",
@@ -138278,6 +138487,17 @@
         "keywords": "accounts, usadigitalhub, com, your, github, account, development, when",
         "generated": "2026-08-03T03:30:39.800117",
         "file": "top-10-sites-to-buy-old-github-accounts-in-2026-27.md"
+    },
+    {
+        "title": "Meta Opened Muse Realtime Voice to Developers — And the Interesting Part Isn't the Voice",
+        "slug": "meta-opened-muse-realtime-voice-to-developers-and-the-interesting-part-isnt-the-voice",
+        "author": "Sh Raj",
+        "source": "devto_ai",
+        "published": "Fri, 18 Dec 2026 12:19:57 +0000",
+        "description": "Voice agents have had an awkward architectural problem for years. You can build a fast, natural speech-to-speech model that listens, interrupts gracefully, l...",
+        "keywords": "voice, you, your, agent, model, not, meta, delegation",
+        "generated": "2026-12-18T12:20:05.102603",
+        "file": "meta-opened-muse-realtime-voice-to-developers-and-the-interesting-part-isnt-the-voice.md"
     },
     {
         "title": "The Art of Computer Programming by Donald E. Knuth",
