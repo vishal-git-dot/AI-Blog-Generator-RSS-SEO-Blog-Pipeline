@@ -17429,6 +17429,17 @@
         "file": "the-fall-of-the-theorem-economy.md"
     },
     {
+        "title": "Dependency Doctor: my OpenClaw agent watches requirements.txt so I don't have to",
+        "slug": "dependency-doctor-my-openclaw-agent-watches-requirementstxt-so-i-dont-have-to",
+        "author": "Sai Teja",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 04:33:42 +0000",
+        "description": "This is a submission for the DEV OpenClaw Challenge — Workshop Wonders track. What it does Dependency Doctor is an OpenClaw skill that watches a Python requi...",
+        "keywords": "openclaw, dependency, doctor, scan, skill, requirements, txt, state",
+        "generated": "2026-12-19T04:39:44.688895",
+        "file": "dependency-doctor-my-openclaw-agent-watches-requirementstxt-so-i-dont-have-to.md"
+    },
+    {
         "title": "Build an Overnight Bug Bounty Recon Pipeline With Python (Step-by-Step)",
         "slug": "build-an-overnight-bug-bounty-recon-pipeline-with-python-step-by-step",
         "author": "ULNIT",
@@ -37581,6 +37592,17 @@
         "file": "2027.md"
     },
     {
+        "title": "Your HTTP client says the site is dead. The site is fine.",
+        "slug": "your-http-client-says-the-site-is-dead-the-site-is-fine",
+        "author": "24hTrack",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 04:37:56 +0000",
+        "description": "I maintain a directory of carrier websites for 24hTrack , a free package tracker that covers 3,200+ carriers - paste any tracking number, the carrier is dete...",
+        "keywords": "you, not, http, site, page, carrier, only, one",
+        "generated": "2026-12-19T04:39:44.690947",
+        "file": "your-http-client-says-the-site-is-dead-the-site-is-fine.md"
+    },
+    {
         "title": "AI Consulting Services for Business Strategy and Growth",
         "slug": "ai-consulting-services-for-business-strategy-and-growth",
         "author": "Raja Kumar",
@@ -42155,6 +42177,17 @@
         "file": "your-recipe-app-is-hiding-a-silent-video.md"
     },
     {
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "slug": "three-bugs-in-anthropics-verified-rattle-parser",
+        "author": "modulovalue",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 23:17:24 +0000",
+        "description": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 360 # Comments: 86",
+        "keywords": "bugs, verified, parser, url, https, com, comments, three",
+        "generated": "2026-12-19T04:39:44.688202",
+        "file": "three-bugs-in-anthropics-verified-rattle-parser.md"
+    },
+    {
         "title": "Australian DTC Brands Tackling Rising Meta Ads Costs",
         "slug": "australian-dtc-brands-tackling-rising-meta-ads-costs",
         "author": "Vaishnavi Rajput",
@@ -44375,6 +44408,17 @@
         "keywords": "child, can, parents, may, their, needs, make, appointment",
         "generated": "2026-10-17T20:22:56.708954",
         "file": "how-to-choose-a-pediatrician-your-child-can-rely-on-through-every-stage-of-childhood.md"
+    },
+    {
+        "title": "Muse Video 2",
+        "slug": "muse-video-2",
+        "author": "handfuloflight",
+        "source": "hackernews",
+        "published": "Sat, 19 Dec 2026 01:23:13 +0000",
+        "description": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 71 # Comments: 49",
+        "keywords": "muse, video, url, https, comments, article, dev, meta",
+        "generated": "2026-12-19T04:39:44.688061",
+        "file": "muse-video-2.md"
     },
     {
         "title": "Auto-published test post",
@@ -52692,6 +52736,17 @@
         "keywords": "serena, williams, url, https, comments, fit, dex, article",
         "generated": "2026-07-14T13:57:07.325702",
         "file": "serena-williams-fit-dex.md"
+    },
+    {
+        "title": "Automating CyberPanel Without the UI: Reverse-Engineering an Undocumented v2 API",
+        "slug": "automating-cyberpanel-without-the-ui-reverse-engineering-an-undocumented-v2-api",
+        "author": "Hoelee",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 04:25:30 +0000",
+        "description": "Originally published on my blog — read it there with the full context, code and updates . I run CyberPanel 2.4.4.1 inside an Ubuntu VM on my self-managed inf...",
+        "keywords": "api, you, session, cyberpanel, post, https, csrf, what",
+        "generated": "2026-12-19T04:39:44.690425",
+        "file": "automating-cyberpanel-without-the-ui-reverse-engineering-an-undocumented-v2-api.md"
     },
     {
         "title": "OnePlus 6 Front and Back Camera Repair in Melbourne and Greensborough",
@@ -61965,6 +62020,17 @@
         "keywords": "you, why, return, not, list, matters, key, what",
         "generated": "2026-06-11T10:47:52.347551",
         "file": "top-12-python-interview-problems-for-data-engineers-with-answers.md"
+    },
+    {
+        "title": "No PC? No Problem: How to Build Real Software With AI Using Only an Android Phone",
+        "slug": "no-pc-no-problem-how-to-build-real-software-with-ai-using-only-an-android-phone",
+        "author": "RIZWAN 2.0",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 04:30:46 +0000",
+        "description": "No PC? No Problem: How to Build Real Software With AI Using Only an Android Phone There is an unspoken assumption in the tech world that to be a real devel...",
+        "keywords": "you, your, code, mobile, phone, android, real, arena",
+        "generated": "2026-12-19T04:39:44.695959",
+        "file": "no-pc-no-problem-how-to-build-real-software-with-ai-using-only-an-android-phone.md"
     },
     {
         "title": "Healthcare AI Consulting: Applications, Case Studies & What Buyers Need to Know",
@@ -74518,6 +74584,17 @@
         "file": "shipped-python-study-buddy-matcher-cli-tool.md"
     },
     {
+        "title": "PicResize Alternative, Podcast 3000x3000 Cover Art & Bluesky 1500x500 Banner — Browser Canvas",
+        "slug": "picresize-alternative-podcast-3000x3000-cover-art-bluesky-1500x500-banner-browser-canvas",
+        "author": "SnapShrink Tools",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 04:36:45 +0000",
+        "description": "A creator's week keeps hitting the same three image walls. PicResize is a free batch resizer that runs since 2005 on its own servers: you upload the pictures...",
+        "keywords": "jpeg, png, bytes, var, cover, image, size, banner",
+        "generated": "2026-12-19T04:39:44.695265",
+        "file": "picresize-alternative-podcast-3000x3000-cover-art-bluesky-1500x500-banner-browser-canvas.md"
+    },
+    {
         "title": "AI Can Read a Contract in Seconds. Should You Trust It?",
         "slug": "ai-can-read-a-contract-in-seconds-should-you-trust-it",
         "author": "James Glaser",
@@ -74549,6 +74626,17 @@
         "keywords": "decision, transcript, text, string, context, policy, ctx, audio",
         "generated": "2026-10-02T22:01:18.334375",
         "file": "moderating-spoken-content-explained-why-support-teams-transcribe-text-first.md"
+    },
+    {
+        "title": "유튜브주식디비 실시간주식디비 0.9초 웹훅 vs 익일 엑셀 배치 채널별 초동 연결률 및 지연시간 실측 벤치마크",
+        "slug": "09-vs",
+        "author": "CoreInbound DataLab",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 04:26:06 +0000",
+        "description": "실시간 금융·증권 인바운드 리드( 유튜브주식디비 · 실시간주식디비 · 주식db ) 운영 현장에서 최종 전환율과 유효 단가를 좌우하는 핵심 기술 변수는 단순한 광고 소재가 아닙니다. 신청 완료 시점부터 상담 조직의 시트·CRM에 적재되기까지의 지연 시간(End-to-End Laten...",
+        "keywords": "hmac, str, sha, webhook, return, time, json, digits",
+        "generated": "2026-12-19T04:39:44.689893",
+        "file": "09-vs.md"
     },
     {
         "title": "Vibe coding works until you try to change something",
@@ -74648,6 +74736,17 @@
         "keywords": "api, rapidapi, marketplace, passive, tier, billing, rate, traffic",
         "generated": "2026-09-18T10:56:11.758764",
         "file": "api-passive-rapidapi.md"
+    },
+    {
+        "title": "What Sentry Agent Tracing showed me about my issue triage agent",
+        "slug": "what-sentry-agent-tracing-showed-me-about-my-issue-triage-agent",
+        "author": "Frank Gilroy",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 04:37:32 +0000",
+        "description": "This is a submission for the DEV x Sentry Agent Tracing Challenge What I Built An issue triage agent. It reads the open issues of a public GitHub repo, asks ...",
+        "keywords": "agent, model, call, issue, github, run, what, sentry",
+        "generated": "2026-12-19T04:39:44.688633",
+        "file": "what-sentry-agent-tracing-showed-me-about-my-issue-triage-agent.md"
     },
     {
         "title": "Opaque, Interoperable Passkey Records (and a Go API)",
@@ -76705,6 +76804,17 @@
         "keywords": "agent, langchain, can, api, binance, trading, symbol, you",
         "generated": "2026-06-10T15:51:30.357121",
         "file": "building-a-profitable-ai-agent-with-langchain-a-step-by-step-tutorial.md"
+    },
+    {
+        "title": "Designing a Data Platform with an AI Agent, Starting from a Data Model: My Notes",
+        "slug": "designing-a-data-platform-with-an-ai-agent-starting-from-a-data-model-my-notes",
+        "author": "KOBAYASHI Daisuke",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 04:27:19 +0000",
+        "description": "Starting from a data model someone had already prepared, I built a prototype of an analytics platform that pulls together data from several systems, working ...",
+        "keywords": "data, codex, one, but, had, you, what, good",
+        "generated": "2026-12-19T04:39:44.697532",
+        "file": "designing-a-data-platform-with-an-ai-agent-starting-from-a-data-model-my-notes.md"
     },
     {
         "title": "Libraries: Innovative Tools for Societal Growth",
@@ -86196,6 +86306,17 @@
         "keywords": "festivals, une, des, tsx, france, data, carte, gouv",
         "generated": "2026-07-10T09:45:24.782263",
         "file": "jai-cr-agenda-festivals-une-carte-interactive-des-festivals-en-france-avec-nextjs-et-datagouv.md"
+    },
+    {
+        "title": "The two fastest AI models I tested made up prices (AI Reality Check, Day 1)",
+        "slug": "the-two-fastest-ai-models-i-tested-made-up-prices-ai-reality-check-day-1",
+        "author": "Gk",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 04:30:00 +0000",
+        "description": "For the next 10 days I'm writing up what I learned building a WhatsApp AI on my own server, with no GPU and no external AI API. I measured everything along t...",
+        "keywords": "model, what, one, price, day, test, customer, seconds",
+        "generated": "2026-12-19T04:39:44.696714",
+        "file": "the-two-fastest-ai-models-i-tested-made-up-prices-ai-reality-check-day-1.md"
     },
     {
         "title": "Portable Property Records from LLM Text — json_schema Control for Invalid Response Errors",
@@ -101749,6 +101870,17 @@
         "file": "nvidia-lanza-nemotron-35-decision-un-modelo-de-decisin-abierto-de-8b-para-elecciones-de-agentes-a-unos-18-ms-por-decisin.md"
     },
     {
+        "title": "The 9pm Toothache Search: How Dental Clinics Get Found on Google",
+        "slug": "the-9pm-toothache-search-how-dental-clinics-get-found-on-google",
+        "author": "Sohel Ahmed",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 04:37:39 +0000",
+        "description": "When a tooth starts hurting at 9pm, nobody waits until morning for a friend's recommendation. They search dentist near me and call one of the first clinics...",
+        "keywords": "search, clinics, one, not, how, dental, google, dentist",
+        "generated": "2026-12-19T04:39:44.691476",
+        "file": "the-9pm-toothache-search-how-dental-clinics-get-found-on-google.md"
+    },
+    {
         "title": "How to Choose the Best Embedding Model for Chatbot RAG Semantic Search",
         "slug": "how-to-choose-the-best-embedding-model-for-chatbot-rag-semantic-search",
         "author": "eliasfischer8351",
@@ -105982,6 +106114,17 @@
         "keywords": "gmail, accounts, account, your, buy, you, old, email",
         "generated": "2026-08-12T19:08:00.191220",
         "file": "best-15-sites-to-buy-gmail-accounts-pva-aged-for-2026.md"
+    },
+    {
+        "title": "Route Your Subagents to Gemini Helium: Same Price, 40% Fewer Output Tokens",
+        "slug": "route-your-subagents-to-gemini-helium-same-price-40-fewer-output-tokens",
+        "author": "Shivam Kumar",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 04:30:36 +0000",
+        "description": "Developer angle: if your agent bill hurts, the fix may not be a cheaper model — it may be a model that talks less, re-reads less, and finishes scoped edits w...",
+        "keywords": "helium, google, model, gemini, not, hydrogen, thinking, tokens",
+        "generated": "2026-12-19T04:39:44.696487",
+        "file": "route-your-subagents-to-gemini-helium-same-price-40-fewer-output-tokens.md"
     },
     {
         "title": "The 2026 .cursorrules, CLAUDE.md & MCP Server Config Playbook (Plus Free Interactive Generator)",
@@ -129275,6 +129418,17 @@
         "file": "fastapi-clasifica-fallos-de-email-sin-reintentar-a-ciegas.md"
     },
     {
+        "title": "Ask HN: How can one help improve open models?",
+        "slug": "ask-hn-how-can-one-help-improve-open-models",
+        "author": "qwertyforce",
+        "source": "hackernews",
+        "published": "Sat, 19 Dec 2026 03:07:18 +0000",
+        "description": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.c...",
+        "keywords": "how, can, one, help, improve, open, models, comments",
+        "generated": "2026-12-19T04:39:44.687751",
+        "file": "ask-hn-how-can-one-help-improve-open-models.md"
+    },
+    {
         "title": "So... Vercel doesn't have built-in email?",
         "slug": "so-vercel-doesnt-have-built-in-email",
         "author": "PabloDevRel",
@@ -129713,6 +129867,17 @@
         "keywords": "performance, development, platform, cross, application, applications, while, should",
         "generated": "2026-07-08T08:37:13.651064",
         "file": "building-high-performance-cross-platform-applications-strategies-that-work.md"
+    },
+    {
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "slug": "cyberpunk-2077-playable-at-70fps-on-linux-on-m5-max-macbook",
+        "author": "cwaffles",
+        "source": "hackernews",
+        "published": "Sat, 19 Dec 2026 01:31:44 +0000",
+        "description": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 94 # Comments: 59",
+        "keywords": "cyberpunk, url, https, comments, playable, linux, max, macbook",
+        "generated": "2026-12-19T04:39:44.687931",
+        "file": "cyberpunk-2077-playable-at-70fps-on-linux-on-m5-max-macbook.md"
     },
     {
         "title": "Fail Closed, Not Open: Designing an AI Gateway for Regulated Enterprises",
@@ -131453,6 +131618,17 @@
         "file": "beyond-prompt-engineering-building-a-cognitive-augmented-ai-architecture-for-drug-discovery.md"
     },
     {
+        "title": "MonkeyAI Model Missing? Check Enabled Before Access Lists",
+        "slug": "monkeyai-model-missing-check-enabled-before-access-lists",
+        "author": "Yusuf Ibrahim",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 04:28:24 +0000",
+        "description": "Start with the enabled flag, not the authorization lists A workspace admin or support engineer may get a report that a teammate signed in but cannot select a...",
+        "keywords": "enabled, not, editor, model, access, server, group, decision",
+        "generated": "2026-12-19T04:39:44.697059",
+        "file": "monkeyai-model-missing-check-enabled-before-access-lists.md"
+    },
+    {
         "title": "Building a read-only MCP server where a connector token can never become a login",
         "slug": "building-a-read-only-mcp-server-where-a-connector-token-can-never-become-a-login",
         "author": "Calix",
@@ -132718,6 +132894,17 @@
         "file": "i-built-a-leak-scanner-then-measured-exactly-where-it-fails-heres-both.md"
     },
     {
+        "title": "Part 12: The reviewer role check, and why a header is not authentication",
+        "slug": "part-12-the-reviewer-role-check-and-why-a-header-is-not-authentication",
+        "author": "Shakar Bisetty",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 04:26:15 +0000",
+        "description": "Part 12 · Enterprise Agent Safety Lab The lab checks a role. It doesn't know who you are. Part 11 was about which moves an approval can make. This entry is a...",
+        "keywords": "reviewer, role, one, change, headers, approved, name, header",
+        "generated": "2026-12-19T04:39:44.689522",
+        "file": "part-12-the-reviewer-role-check-and-why-a-header-is-not-authentication.md"
+    },
+    {
         "title": "Cigarette Shayari and Mental Health: What's the Real Connection?",
         "slug": "cigarette-shayari-and-mental-health-whats-the-real-connection",
         "author": "Vibhan Gupta",
@@ -133246,6 +133433,17 @@
         "file": "i-rebuilt-my-windows-video-downloader-from-scratch-yt-dlp-ffmpeg-pyinstaller-1700-downloads-later.md"
     },
     {
+        "title": "How a Spectrogram Works: Seeing Sound as a Picture for Developers",
+        "slug": "how-a-spectrogram-works-seeing-sound-as-a-picture-for-developers",
+        "author": "Tracknit",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 04:37:04 +0000",
+        "description": "If you work with audio, you have seen a waveform. It is one line going up and down. It tells you where sound is loud, quiet, or silent. A spectrogram tells y...",
+        "keywords": "you, sound, each, can, pitch, slice, your, picture",
+        "generated": "2026-12-19T04:39:44.691771",
+        "file": "how-a-spectrogram-works-seeing-sound-as-a-picture-for-developers.md"
+    },
+    {
         "title": "Final weeks of GSoC",
         "slug": "final-weeks-of-gsoc",
         "author": "Satwik Sai Prakash Sahoo",
@@ -133563,6 +133761,17 @@
         "keywords": "data, market, time, real, swiss, line, global, itick",
         "generated": "2026-07-23T08:38:07.281535",
         "file": "swiss-stock-market-api-integration-tutorial-get-real-time-quotes-historical-k-line.md"
+    },
+    {
+        "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+        "slug": "lepallas-lean-assisted-formal-verification-of-tpu-pallas-kernels",
+        "author": "matt_d",
+        "source": "hackernews",
+        "published": "Fri, 18 Dec 2026 23:14:46 +0000",
+        "description": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 23 # Comments: 3",
+        "keywords": "url, https, comments, lepallas, lean, assisted, formal, verification",
+        "generated": "2026-12-19T04:39:44.688344",
+        "file": "lepallas-lean-assisted-formal-verification-of-tpu-pallas-kernels.md"
     },
     {
         "title": "Node SDK 1.3: Run SEO Audits, Track Trends, and Get Slack Alerts from Any Node Project",
@@ -135332,6 +135541,17 @@
         "keywords": "lap, time, his, data, formula, laps, who, story",
         "generated": "2026-07-12T03:28:48.643091",
         "file": "why-the-personal-story-of-a-dad-who-took-his-autistic-son-to-the-british-grand-prix-matters-for-sports-data-engineers.md"
+    },
+    {
+        "title": "Web Push on iPhone Safari: it only works from the Home Screen",
+        "slug": "web-push-on-iphone-safari-it-only-works-from-the-home-screen",
+        "author": "Driftstack",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 04:37:47 +0000",
+        "description": "Web Push on iPhone Safari: it only works from the Home Screen Safari on iPhone supports the Web Push API and the Notification API — with one rule that can ea...",
+        "keywords": "push, notification, safari, page, data, app, event, web",
+        "generated": "2026-12-19T04:39:44.691254",
+        "file": "web-push-on-iphone-safari-it-only-works-from-the-home-screen.md"
     },
     {
         "title": "Pin Walk Order, Symlink Loops, and EACCES Before One Extract",
