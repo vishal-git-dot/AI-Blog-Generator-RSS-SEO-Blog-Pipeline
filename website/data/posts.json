@@ -10608,6 +10608,17 @@
         "file": "deepseeks-new-peak-pricing-model-what-developers-need-to-know.md"
     },
     {
+        "title": "How a $0.174 Seedance 2.5 Flash rehearsal can save a final take",
+        "slug": "how-a-0174-seedance-25-flash-rehearsal-can-save-a-final-take",
+        "author": "chet100",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 11:42:17 +0000",
+        "description": "A five-second 720p Seedance 2.5 Flash rehearsal uses about $0.174 of a fully used double-credit Pro month. A standard 2.5 take uses $0.2691. One well-chosen ...",
+        "keywords": "flash, standard, two, take, door, one, credits, rehearsal",
+        "generated": "2026-12-19T11:44:42.728185",
+        "file": "how-a-0174-seedance-25-flash-rehearsal-can-save-a-final-take.md"
+    },
+    {
         "title": "Rich Text: Edit Blocks on the Page, Plus Framework-Agnostic Rendering",
         "slug": "rich-text-edit-blocks-on-the-page-plus-framework-agnostic-rendering",
         "author": "Tony Spiro",
@@ -11552,6 +11563,17 @@
         "keywords": "name, headers, asyncio, api, requests, async, session, data",
         "generated": "2026-07-23T08:38:07.282116",
         "file": "fetching-instagram-data-at-scale-in-python-from-one-request-to-async.md"
+    },
+    {
+        "title": "Ten thousand jobs at once, and why throughput was never the problem",
+        "slug": "ten-thousand-jobs-at-once-and-why-throughput-was-never-the-problem",
+        "author": "Shivam Agrawal",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 11:40:11 +0000",
+        "description": "A job in the service I owned was one asset, one provider, one time window. At peak there were about ten thousand of them in flight. The first version was wro...",
+        "keywords": "you, job, one, provider, ten, per, thousand, service",
+        "generated": "2026-12-19T11:44:42.726005",
+        "file": "ten-thousand-jobs-at-once-and-why-throughput-was-never-the-problem.md"
     },
     {
         "title": "Stop Writing Python Loops: Vectorization and Broadcasting in NumPy",
@@ -14313,6 +14335,17 @@
         "keywords": "data, rates, tier, source, market, sources, central, rate",
         "generated": "2026-09-19T20:21:54.589138",
         "file": "where-does-exchange-rate-data-come-from-sources-accuracy-and-compliance.md"
+    },
+    {
+        "title": "What's new in Gitify 2.1.0",
+        "slug": "whats-new-in-gitify-210",
+        "author": "Eric Nwaogwugwu",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 11:43:14 +0000",
+        "description": "Gitify 2.1.0 is out. Gitify is a local-first desktop Git client for Windows, macOS and Linux. This release adds two things for people who work with coding ag...",
+        "keywords": "gitify, you, agent, session, scrapbook, chat, terminal, its",
+        "generated": "2026-12-19T11:44:42.728017",
+        "file": "whats-new-in-gitify-210.md"
     },
     {
         "title": "Perform Mail Merge in a Word Document",
@@ -18043,6 +18076,17 @@
         "keywords": "you, code, free, base, json, server, harness, run",
         "generated": "2026-08-30T11:39:35.926225",
         "file": "characterization-tests-need-a-home-run-them-on-a-free-server.md"
+    },
+    {
+        "title": "Our logo upload reads 29 bytes of a file and calls it an image, and a PNG header followed by <script> is accepted on purpose",
+        "slug": "our-logo-upload-reads-29-bytes-of-a-file-and-calls-it-an-image-and-a-png-header-followed-by-script-is-accepted-on-purpose",
+        "author": "Daniel Pertu",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 11:32:06 +0000",
+        "description": "CogniPrep Assess is a hiring tool, and an employer can put their company logo on their public job pages. The upload is a small feature with a nasty reputatio...",
+        "keywords": "png, file, not, one, svg, image, refuse, bytes",
+        "generated": "2026-12-19T11:44:42.727436",
+        "file": "our-logo-upload-reads-29-bytes-of-a-file-and-calls-it-an-image-and-a-png-header-followed-by-script-is-accepted-on-purpose.md"
     },
     {
         "title": "How to copy any UI component from a website into Tailwind v4 (without the DevTools pain)",
@@ -22597,6 +22641,17 @@
         "keywords": "you, your, mailx, deliverability, email, can, actually, emails",
         "generated": "2026-06-13T14:12:06.674727",
         "file": "review-mailx-by-mailwarm-email-deliverability-toolkit-for-humans-and-ai-agents.md"
+    },
+    {
+        "title": "VPS for Algo Trading: How to Choose and Set Up a Server for MT5 and Broker APIs",
+        "slug": "vps-for-algo-trading-how-to-choose-and-set-up-a-server-for-mt5-and-broker-apis",
+        "author": "ThinkStak",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 11:38:05 +0000",
+        "description": "A trading bot needs to run 24/5 (or 24/7 for crypto) without your laptop sleeping, rebooting for updates or losing Wi-Fi. A VPS — a rented virtual server in ...",
+        "keywords": "broker, vps, trading, your, windows, api, you, use",
+        "generated": "2026-12-19T11:44:42.726516",
+        "file": "vps-for-algo-trading-how-to-choose-and-set-up-a-server-for-mt5-and-broker-apis.md"
     },
     {
         "title": "OpenTTD 16.0-Beta1",
@@ -27670,6 +27725,17 @@
         "file": "pytest-for-prompts-a-zero-dependency-cli-diff-to-catch-regressions-before-they-ship.md"
     },
     {
+        "title": "Engineered in Japan for GCC: Zero-Dependency Rust (480 Images in 18.7s / 3.2s CPU) vs. Python 71m/Image (Snow & Sakura GCD)",
+        "slug": "engineered-in-japan-for-gcc-zero-dependency-rust-480-images-in-187s-32s-cpu-vs-python-71mimage-snow-sakura-gcd",
+        "author": "The-Rich-Modern-Magician",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 11:40:52 +0000",
+        "description": "📂 GitHub Full Report & Source Repository: 【إثبات تقني من اليابان لدول الخليج (GCC)】مقارنة الأداء بين Rust و Python في الطوبولوجيا البكسلية غير الخطية: محرك R...",
+        "keywords": "progress, elapsed, remaining, user, python, rust, real, gcd",
+        "generated": "2026-12-19T11:44:42.725660",
+        "file": "engineered-in-japan-for-gcc-zero-dependency-rust-480-images-in-187s-32s-cpu-vs-python-71mimage-snow-sakura-gcd.md"
+    },
+    {
         "title": "Top 7 Trusted Sites to Buy Verified Skrill Accounts Safely.pdf",
         "slug": "top-7-trusted-sites-to-buy-verified-skrill-accounts-safelypdf",
         "author": "jonson",
@@ -31309,6 +31375,17 @@
         "keywords": "anthropic, pope, conscious, being, url, https, comments, tried",
         "generated": "2026-10-03T20:51:29.008591",
         "file": "anthropic-tried-to-persuade-pope-that-ai-could-be-conscious-being.md"
+    },
+    {
+        "title": "Show HN: ML News – Hacker News for machine learning related content",
+        "slug": "show-hn-ml-news-hacker-news-for-machine-learning-related-content",
+        "author": "FailMore",
+        "source": "hackernews",
+        "published": "Sat, 19 Dec 2026 07:25:36 +0000",
+        "description": "I'm learning ML at the moment + having fun creating news sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fy...",
+        "keywords": "https, news, fyi, you, content, mlnews, simple, show",
+        "generated": "2026-12-19T11:44:42.724362",
+        "file": "show-hn-ml-news-hacker-news-for-machine-learning-related-content.md"
     },
     {
         "title": "The AI reviewer found a real bug. Its suggested fix would have broken my app.",
@@ -45455,6 +45532,17 @@
         "file": "i-built-a-grocery-sim-where-the-stock-only-exists-on-my-server.md"
     },
     {
+        "title": "111 five-second Seedance 2.5 takes from one double-credit Pro month",
+        "slug": "111-five-second-seedance-25-takes-from-one-double-credit-pro-month",
+        "author": "chet100",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 11:38:54 +0000",
+        "description": "A $29.90 double-credit Pro month covers 111 five-second Seedance 2.5 shots at 720p. Each uses 54 credits, or $0.2691 at full utilization. The 6,000-credit ba...",
+        "keywords": "credits, can, five, seedance, pro, first, second, takes",
+        "generated": "2026-12-19T11:44:42.728635",
+        "file": "111-five-second-seedance-25-takes-from-one-double-credit-pro-month.md"
+    },
+    {
         "title": "I Wish I Knew AI Coding Models Sooner — Here's the Full Breakdown",
         "slug": "i-wish-i-knew-ai-coding-models-sooner-heres-the-full-breakdown",
         "author": "RileyKim",
@@ -45905,6 +45993,17 @@
         "keywords": "diff, argv, call, subprocess, not, commit, one, claude",
         "generated": "2026-08-11T13:17:02.095176",
         "file": "i-pass-git-diffs-to-my-ai-commit-generator-as-a-command-line-argument-a-big-enough-one-breaks-it.md"
+    },
+    {
+        "title": "4,5 million euro European project to protect ports in Greece and Italy",
+        "slug": "45-million-euro-european-project-to-protect-ports-in-greece-and-italy",
+        "author": "Hacks.gr",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 11:39:25 +0000",
+        "description": "A 4.5 million euro Horizon Europe research proposal details a collaborative framework for securing European port infrastructure against cyberattacks and natu...",
+        "keywords": "ports, system, port, data, company, european, project, greece",
+        "generated": "2026-12-19T11:44:42.728345",
+        "file": "45-million-euro-european-project-to-protect-ports-in-greece-and-italy.md"
     },
     {
         "title": "Buy Aged Nextdoor Accounts - Verified Profile & Neighborhood Access",
@@ -48303,6 +48402,17 @@
         "keywords": "cerebras, url, https, comments, qwen, available, tokens, article",
         "generated": "2026-09-03T20:48:32.215964",
         "file": "qwen-38-27b-available-on-cerebras-at-1500-tokenss.md"
+    },
+    {
+        "title": "How to Rotate PDF Pages Free and Save the Fix",
+        "slug": "how-to-rotate-pdf-pages-free-and-save-the-fix",
+        "author": "Daniel Wilson",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 11:31:11 +0000",
+        "description": "If you need to learn how to rotate PDF pages free, start by checking whether the whole document is sideways or only a few pages are wrong. That one check sav...",
+        "keywords": "pages, page, you, file, pdf, your, degrees, rotate",
+        "generated": "2026-12-19T11:44:42.727771",
+        "file": "how-to-rotate-pdf-pages-free-and-save-the-fix.md"
     },
     {
         "title": "Converting iPhone HEVC to Telegram Video Avatars with ffmpeg",
@@ -62088,6 +62198,17 @@
         "file": "i-built-an-audit-first-disk-cleaner-for-developer-macs.md"
     },
     {
+        "title": "AI task queue priority: Serve urgent jobs first",
+        "slug": "ai-task-queue-priority-serve-urgent-jobs-first",
+        "author": "Graham Roger",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 11:38:56 +0000",
+        "description": "Published by Paloren Drafted with AI assistance. The code and expected results were tested together. Give every job a priority number and an arrival counter,...",
+        "keywords": "jobs, name, heap, order, level, priority, urgent, job",
+        "generated": "2026-12-19T11:44:42.726170",
+        "file": "ai-task-queue-priority-serve-urgent-jobs-first.md"
+    },
+    {
         "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
         "slug": "show-hn-undertone-offline-encrypted-messaging-using-near-ultrasonic-sound",
         "author": "1sairajbalaji",
@@ -64231,6 +64352,17 @@
         "keywords": "ollama, model, you, your, openai, ticket, local, models",
         "generated": "2026-10-22T04:08:58.348930",
         "file": "ollama-run-llms-locally-and-swap-them-into-your-app-with-one-baseurl-change.md"
+    },
+    {
+        "title": "Make your SQS consumer safe to retry",
+        "slug": "make-your-sqs-consumer-safe-to-retry",
+        "author": "Shivam Agrawal",
+        "source": "devto_python",
+        "published": "Sat, 19 Dec 2026 11:41:07 +0000",
+        "description": "SQS standard queues deliver each message at least once. Not exactly once. That's in the documentation, and almost every consumer I've read is still written a...",
+        "keywords": "you, message, event, consumer, key, claim, your, work",
+        "generated": "2026-12-19T11:44:42.724977",
+        "file": "make-your-sqs-consumer-safe-to-retry.md"
     },
     {
         "title": "Show HN: Shirei, cross-platform GUI framework in native Go",
@@ -71724,6 +71856,17 @@
         "file": "script-em-python-pra-validar-margem-antes-de-abrir-sua-loja-online.md"
     },
     {
+        "title": "Our CV check counts words by whitespace, so 300 words joined by hyphens are 'quite short' and 600 words on 600 lines are fine",
+        "slug": "our-cv-check-counts-words-by-whitespace-so-300-words-joined-by-hyphens-are-quite-short-and-600-words-on-600-lines-are-fine",
+        "author": "Daniel Pertu",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 11:34:57 +0000",
+        "description": "I wrote earlier about running a made-up CV through our redactor. That was the half that removes personal details. This post is about a different, smaller fun...",
+        "keywords": "words, read, contact, job, not, dates, length, text",
+        "generated": "2026-12-19T11:44:42.726826",
+        "file": "our-cv-check-counts-words-by-whitespace-so-300-words-joined-by-hyphens-are-quite-short-and-600-words-on-600-lines-are-fine.md"
+    },
+    {
         "title": "Agent Series (20): Harness in Production — From Single File to Reusable Package",
         "slug": "agent-series-20-harness-in-production-from-single-file-to-reusable-package",
         "author": "WonderLab",
@@ -74736,6 +74879,17 @@
         "keywords": "api, rapidapi, marketplace, passive, tier, billing, rate, traffic",
         "generated": "2026-09-18T10:56:11.758764",
         "file": "api-passive-rapidapi.md"
+    },
+    {
+        "title": "I built a free way to advertise your site or game: swap banners",
+        "slug": "i-built-a-free-way-to-advertise-your-site-or-game-swap-banners",
+        "author": "rkdsxd",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 11:31:23 +0000",
+        "description": "I made AdPum, a place where websites, games and mobile apps swap banners. You put a banner slot on yours, and it shows other members' banners. Yours gets sho...",
+        "keywords": "you, your, banner, banners, mobile, slot, credits, one",
+        "generated": "2026-12-19T11:44:42.727582",
+        "file": "i-built-a-free-way-to-advertise-your-site-or-game-swap-banners.md"
     },
     {
         "title": "What Sentry Agent Tracing showed me about my issue triage agent",
@@ -79125,6 +79279,17 @@
         "keywords": "day, building, peek, beautiful, what, htop, codebases, days",
         "generated": "2026-08-10T13:20:58.523100",
         "file": "im-building-htop-for-codebases-in-5-days-follow-along.md"
+    },
+    {
+        "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+        "slug": "reject-all-didnt-stop-tracking-on-popular-websites-where-the-click-worked",
+        "author": "ravipatib",
+        "source": "hackernews",
+        "published": "Sat, 19 Dec 2026 05:17:10 +0000",
+        "description": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 292 # Comments: 142",
+        "keywords": "popular, websites, url, https, com, comments, reject, all",
+        "generated": "2026-12-19T11:44:42.724585",
+        "file": "reject-all-didnt-stop-tracking-on-popular-websites-where-the-click-worked.md"
     },
     {
         "title": "Certified Data Analytics: Building Practical Skills for Modern Analytics",
@@ -95668,6 +95833,17 @@
         "file": "day-2130-how-to-stop-hallucinated-mcp-tool-calls-from-escaping-your-python-sandbox.md"
     },
     {
+        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+        "slug": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
+        "author": "0-day",
+        "source": "hackernews",
+        "published": "Sat, 19 Dec 2026 08:04:59 +0000",
+        "description": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and onl...",
+        "keywords": "wix, domain, refunded, transfer, account, only, code, com",
+        "generated": "2026-12-19T11:44:42.724156",
+        "file": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership.md"
+    },
+    {
         "title": "Revenue Strategies for AI API Services",
         "slug": "revenue-strategies-for-ai-api-services",
         "author": "Nexus Intelligence Research",
@@ -102847,6 +103023,17 @@
         "keywords": "schema, knowledge, search, https, answer, aeo, iseul, glow",
         "generated": "2026-09-09T16:19:02.766255",
         "file": "answer-engine-optimization-aeo-structuring-e-commerce-knowledge-graphs-for-llm-agents.md"
+    },
+    {
+        "title": "Gitlab.com now supports post-quantum SSH keys",
+        "slug": "gitlabcom-now-supports-post-quantum-ssh-keys",
+        "author": "kuahyeow",
+        "source": "hackernews",
+        "published": "Sat, 19 Dec 2026 03:32:27 +0000",
+        "description": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 107 #...",
+        "keywords": "com, gitlab, now, supports, post, quantum, ssh, url",
+        "generated": "2026-12-19T11:44:42.724677",
+        "file": "gitlabcom-now-supports-post-quantum-ssh-keys.md"
     },
     {
         "title": "How to Scope and Price an HVAC Contractor Website",
@@ -117490,6 +117677,17 @@
         "file": "eeg-shows-brain-can-simultaneous-encode-two-speech-streams.md"
     },
     {
+        "title": "The desktop agent passed. Why didn’t the task count?",
+        "slug": "the-desktop-agent-passed-why-didnt-the-task-count",
+        "author": "孔鹏城",
+        "source": "devto_ai",
+        "published": "Sat, 19 Dec 2026 11:39:20 +0000",
+        "description": "Three people needed seats. Only two standard seats were left. Open Skydive with DeepSeek Flash switched to backups and the page accepted the reservation for ...",
+        "keywords": "two, skydive, page, five, english, agent, task, seats",
+        "generated": "2026-12-19T11:44:42.728472",
+        "file": "the-desktop-agent-passed-why-didnt-the-task-count.md"
+    },
+    {
         "title": "CFTC declares market emergency, orders Kalshi to continue to operate in New York",
         "slug": "cftc-declares-market-emergency-orders-kalshi-to-continue-to-operate-in-new-york",
         "author": "michaefe",
@@ -130397,6 +130595,17 @@
         "file": "the-ai-scam-nobody-warned-your-parents-about-and-the-free-5-minute-fix-that-stops-it-cold.md"
     },
     {
+        "title": "Our '30 day' API key lives between 30 and 31 days, and 'expires today' stays true until the last millisecond",
+        "slug": "our-30-day-api-key-lives-between-30-and-31-days-and-expires-today-stays-true-until-the-last-millisecond",
+        "author": "Daniel Pertu",
+        "source": "devto_webdev",
+        "published": "Sat, 19 Dec 2026 11:33:08 +0000",
+        "description": "I have written before about how CogniPrep Assess API keys are made and stored. A key is cpa_ and 40 random characters, shown once, and only its SHA-256 hash ...",
+        "keywords": "key, days, day, date, jan, expires, not, list",
+        "generated": "2026-12-19T11:44:42.727132",
+        "file": "our-30-day-api-key-lives-between-30-and-31-days-and-expires-today-stays-true-until-the-last-millisecond.md"
+    },
+    {
         "title": "Design a File Uploader That Survives a Dead Connection",
         "slug": "design-a-file-uploader-that-survives-a-dead-connection",
         "author": "Nadeem Ur-Rehman",
@@ -134663,6 +134872,17 @@
         "keywords": "open, weight, you, api, models, your, const, model",
         "generated": "2026-07-22T03:17:44.193363",
         "file": "seamless-open-weight-llm-integration-a-practical-guide-to-api-usage.md"
+    },
+    {
+        "title": "Discord: Enabling Project Phoenix",
+        "slug": "discord-enabling-project-phoenix",
+        "author": "aadishv",
+        "source": "hackernews",
+        "published": "Sat, 19 Dec 2026 06:16:28 +0000",
+        "description": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/ Comments URL: https://news.ycombinator.com/item?id=50962124 Points: 24 # Comments: 20",
+        "keywords": "url, com, comments, discord, enabling, project, phoenix, article",
+        "generated": "2026-12-19T11:44:42.724461",
+        "file": "discord-enabling-project-phoenix.md"
     },
     {
         "title": "Abaixo dos 60 mil: o Bitcoin caiu num dia de pânico nas bolsas, e eu não apertei nenhum botão (#20)",
