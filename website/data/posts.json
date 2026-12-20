@@ -7773,6 +7773,17 @@
         "file": "hash-chain-your-free-model-responses-before-you-trust-them.md"
     },
     {
+        "title": "Your AI video looks fine. It's just too quiet to ship.",
+        "slug": "your-ai-video-looks-fine-its-just-too-quiet-to-ship",
+        "author": "Framecheck Studio",
+        "source": "devto_ai",
+        "published": "Sun, 20 Dec 2026 04:18:01 +0000",
+        "description": "Real one from our own reject pile: a clip that passed every visual check measured -22.8 LUFS integrated. Delivered ads usually sit around -18 to -15 LUFS, so...",
+        "keywords": "lufs, you, your, video, loud, pack, fine, just",
+        "generated": "2026-12-20T04:28:34.771300",
+        "file": "your-ai-video-looks-fine-its-just-too-quiet-to-ship.md"
+    },
+    {
         "title": "Stop Guessing Your Context Budget: Practical KV Cache Sizing for Local LLMs",
         "slug": "stop-guessing-your-context-budget-practical-kv-cache-sizing-for-local-llms",
         "author": "Lyra",
@@ -21697,6 +21708,17 @@
         "file": "sequoyahs-syllabary-created-a-written-language-for-the-cherokee.md"
     },
     {
+        "title": "Your Automation Worked. So Why Did Someone Have to Check Everything Again?",
+        "slug": "your-automation-worked-so-why-did-someone-have-to-check-everything-again",
+        "author": "Oleksandr",
+        "source": "devto_ai",
+        "published": "Sun, 20 Dec 2026 04:21:28 +0000",
+        "description": "There's a strange thing about automation. Sometimes the more successfully it runs, the more manual work it quietly creates. A script processes 200 invoices. ...",
+        "keywords": "automation, how, someone, work, but, system, many, another",
+        "generated": "2026-12-20T04:28:34.770606",
+        "file": "your-automation-worked-so-why-did-someone-have-to-check-everything-again.md"
+    },
+    {
         "title": "Why Prompt Firewalls Miss AI Agent Privilege Escalation (and How to Intercept Tool Calls at Runtime)",
         "slug": "why-prompt-firewalls-miss-ai-agent-privilege-escalation-and-how-to-intercept-tool-calls-at-runtime",
         "author": "Purvansh Bhatt",
@@ -26051,6 +26073,17 @@
         "keywords": "food, prices, data, what, price, paid, github, https",
         "generated": "2026-09-21T21:51:47.196263",
         "file": "show-hn-a-website-that-tracks-us-food-prices-every-day.md"
+    },
+    {
+        "title": "Hands-On Teardown of NailTry: How a Native SwiftUI, StoreKit iPhone Tool Nails Native On-Device iOS Utility",
+        "slug": "hands-on-teardown-of-nailtry-how-a-native-swiftui-storekit-iphone-tool-nails-native-on-device-ios-utility",
+        "author": "Leo · Tech & AI",
+        "source": "devto_ai",
+        "published": "Sun, 20 Dec 2026 04:20:41 +0000",
+        "description": "Why NailTry Earned a Spot in My Daily iPhone Stack NailTry solves a focused daily workflow natively on iPhone without accounts or cloud round-trips. Testing ...",
+        "keywords": "nailtry, iphone, native, device, stack, zero, you, workflow",
+        "generated": "2026-12-20T04:28:34.770760",
+        "file": "hands-on-teardown-of-nailtry-how-a-native-swiftui-storekit-iphone-tool-nails-native-on-device-ios-utility.md"
     },
     {
         "title": "Hash the Entrypoint Before You Extract One Module",
@@ -33346,6 +33379,17 @@
         "file": "i-added-magic-pen-to-peepnote-draw-around-screen-content-and-ask-ai.md"
     },
     {
+        "title": "AMD's Venice SoC: Navigating the Data Canals",
+        "slug": "amds-venice-soc-navigating-the-data-canals",
+        "author": "zdw",
+        "source": "hackernews",
+        "published": "Sun, 20 Dec 2026 03:36:13 +0000",
+        "description": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 6 # Comment...",
+        "keywords": "venice, soc, navigating, data, url, https, com, comments",
+        "generated": "2026-12-20T04:28:34.766765",
+        "file": "amds-venice-soc-navigating-the-data-canals.md"
+    },
+    {
         "title": "AI Test Automation Is Useful, but It Is Not Magic",
         "slug": "ai-test-automation-is-useful-but-it-is-not-magic",
         "author": "David Frei",
@@ -34521,6 +34565,17 @@
         "keywords": "one, you, tools, tool, side, actually, which, pricing",
         "generated": "2026-06-06T13:56:22.892817",
         "file": "i-tested-17-ai-tools-side-by-side-heres-what-actually-matters.md"
+    },
+    {
+        "title": "Catch broken {placeholders} in en.json, ko.json and ja.json before your users do",
+        "slug": "catch-broken-placeholders-in-enjson-kojson-and-jajson-before-your-users-do",
+        "author": "kneb",
+        "source": "devto_webdev",
+        "published": "Sun, 20 Dec 2026 04:22:13 +0000",
+        "description": "Your app ships in three languages. en.json is fine. Then a toast in ko.json reads undefined , and one button says Přihlásit se where the price should be. Whe...",
+        "keywords": "json, app, keys, key, html, csv, base, file",
+        "generated": "2026-12-20T04:28:34.770088",
+        "file": "catch-broken-placeholders-in-enjson-kojson-and-jajson-before-your-users-do.md"
     },
     {
         "title": "Reading an IP Address Like a Security Analyst: A Field Guide",
@@ -36195,6 +36250,17 @@
         "file": "fix-python-memory-leaks-in-production-debugging-profiling-and-prevention.md"
     },
     {
+        "title": "4 Zero-Config MIT CLIs & GitHub Actions for Borderless PDF Diffs, Leading-Zero SKUs, i18n Font Fallback, and Podcast RAG",
+        "slug": "4-zero-config-mit-clis-github-actions-for-borderless-pdf-diffs-leading-zero-skus-i18n-font-fallback-and-podcast-rag",
+        "author": "StructMint",
+        "source": "devto_python",
+        "published": "Sun, 20 Dec 2026 04:11:53 +0000",
+        "description": "Why do developers bounce off SaaS automation wrappers? Because nobody wants to sign up for an API key just to test if a tool actually catches real production...",
+        "keywords": "pdf, zero, github, podcast, rag, uvx, page, font",
+        "generated": "2026-12-20T04:28:34.768638",
+        "file": "4-zero-config-mit-clis-github-actions-for-borderless-pdf-diffs-leading-zero-skus-i18n-font-fallback-and-podcast-rag.md"
+    },
+    {
         "title": "Profit Margins of the Largest Companies",
         "slug": "profit-margins-of-the-largest-companies",
         "author": "teleforce",
@@ -37700,6 +37766,17 @@
         "keywords": "que, report, canal, por, cada, discord, broadcast, canales",
         "generated": "2026-08-15T18:36:33.512295",
         "file": "notificar-a-varios-canales-sin-que-un-fallo-tumbe-al-resto.md"
+    },
+    {
+        "title": "An idle bot that eats CPU: six causes",
+        "slug": "an-idle-bot-that-eats-cpu-six-causes",
+        "author": "BotSlots",
+        "source": "devto_python",
+        "published": "Sun, 20 Dec 2026 04:24:03 +0000",
+        "description": "The panel shows the bot at 100% CPU and not one message has arrived. Something in the code never waits. A bot that waits for messages uses almost no CPU. Loo...",
+        "keywords": "bot, one, cpu, message, once, sleep, not, cause",
+        "generated": "2026-12-20T04:28:34.767378",
+        "file": "an-idle-bot-that-eats-cpu-six-causes.md"
     },
     {
         "title": "RSI in Python: Wilder’s Formula and Live Candle Updates",
@@ -55653,6 +55730,17 @@
         "file": "deploy-a-static-site-on-alibaba-cloud-codeup-flow-oss-and-esa.md"
     },
     {
+        "title": "Building a Global University Rankings & Academic Evaluation Pipeline with REST APIs (TypeScript & Python)",
+        "slug": "building-a-global-university-rankings-academic-evaluation-pipeline-with-rest-apis-typescript-python",
+        "author": "GuGuData",
+        "source": "devto_python",
+        "published": "Sun, 20 Dec 2026 04:15:41 +0000",
+        "description": "Applications in EdTech, international admissions, HR credential verification, and academic analytics frequently hit the same bottleneck: university ranking a...",
+        "keywords": "university, global, get, ranking, api, params, data, appkey",
+        "generated": "2026-12-20T04:28:34.768348",
+        "file": "building-a-global-university-rankings-academic-evaluation-pipeline-with-rest-apis-typescript-python.md"
+    },
+    {
         "title": "Preventing Cache Stampedes Caused by Synchronized Redis TTL Expiration: Jitter Implementation Patterns & Runtime Pitfalls",
         "slug": "preventing-cache-stampedes-caused-by-synchronized-redis-ttl-expiration-jitter-implementation-patterns-runtime-pitfalls",
         "author": "PhenoX",
@@ -59965,6 +60053,17 @@
         "file": "benchmarking-paperclip-agent-orchestration-concurrent-task-throughput-and-memory-overhead-under-load.md"
     },
     {
+        "title": "How many T-shirts should a packing list say? The three lines of math behind it",
+        "slug": "how-many-t-shirts-should-a-packing-list-say-the-three-lines-of-math-behind-it",
+        "author": "Two Tap Studio",
+        "source": "devto_webdev",
+        "published": "Sun, 20 Dec 2026 04:24:48 +0000",
+        "description": "Most packing lists say T-shirts and stop. I wanted one that says how many. The rule looks simple: one shirt per day. But a 5-night trip is 6 days of clothe...",
+        "keywords": "rule, day, days, you, one, every, not, how",
+        "generated": "2026-12-20T04:28:34.769883",
+        "file": "how-many-t-shirts-should-a-packing-list-say-the-three-lines-of-math-behind-it.md"
+    },
+    {
         "title": "How to Find Companies Using MySQL: API Guide for 2026",
         "slug": "how-to-find-companies-using-mysql-api-guide-for-2026",
         "author": "MikeL",
@@ -64134,6 +64233,17 @@
         "file": "the-developers-guide-to-abm-7-tools-to-supercharge-your-sales-pipeline.md"
     },
     {
+        "title": "JavaScript date parsing on iOS Safari: the formats that return Invalid Date",
+        "slug": "javascript-date-parsing-on-ios-safari-the-formats-that-return-invalid-date",
+        "author": "Driftstack",
+        "source": "devto_webdev",
+        "published": "Sun, 20 Dec 2026 04:26:41 +0000",
+        "description": "JavaScript date parsing on iOS Safari: the formats that return Invalid Date A date string from an API or a database column can work in Chrome on your laptop ...",
+        "keywords": "date, invalid, string, safari, not, only, new, parsing",
+        "generated": "2026-12-20T04:28:34.769256",
+        "file": "javascript-date-parsing-on-ios-safari-the-formats-that-return-invalid-date.md"
+    },
+    {
         "title": "Build Your First Scikit-learn Pipeline",
         "slug": "build-your-first-scikit-learn-pipeline",
         "author": "EricMWaimiri",
@@ -64253,6 +64363,17 @@
         "keywords": "tools, they, what, tool, you, work, timer, html",
         "generated": "2026-09-26T04:26:44.940560",
         "file": "i-built-two-free-productivity-tools-in-pure-html-heres-how-they-work.md"
+    },
+    {
+        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "slug": "the-rank-conjecture-of-birch-and-swinnerton-dyer-for-elliptic-curves-over-q",
+        "author": "aghuang",
+        "source": "hackernews",
+        "published": "Sun, 20 Dec 2026 00:59:15 +0000",
+        "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 128 # Comments: 104",
+        "keywords": "https, com, comments, rank, conjecture, birch, swinnerton, dyer",
+        "generated": "2026-12-20T04:28:34.767182",
+        "file": "the-rank-conjecture-of-birch-and-swinnerton-dyer-for-elliptic-curves-over-q.md"
     },
     {
         "title": "Migrating WooCommerce customers and orders to Shopify: what transfers, what does not, and a Python CSV converter",
@@ -73955,6 +74076,17 @@
         "keywords": "agent, model, tool, sandboxing, will, most, call, isn",
         "generated": "2026-07-10T14:40:05.902133",
         "file": "agent-sandboxing-will-be-the-default-by-mid-2027-and-most-teams-arent-ready.md"
+    },
+    {
+        "title": "How to audit a FedEx or UPS invoice for late-delivery refunds (and the 2026 holiday rule that causes false claims)",
+        "slug": "how-to-audit-a-fedex-or-ups-invoice-for-late-delivery-refunds-and-the-2026-holiday-rule-that-causes-false-claims",
+        "author": "CedarandComet",
+        "source": "devto_webdev",
+        "published": "Sun, 20 Dec 2026 04:26:36 +0000",
+        "description": "If your business ships with FedEx or UPS, some of the money on your invoices may be refundable. Both carriers refund the transportation charges when a guaran...",
+        "keywords": "fedex, delivery, ups, overnight, not, invoice, date, day",
+        "generated": "2026-12-20T04:28:34.769512",
+        "file": "how-to-audit-a-fedex-or-ups-invoice-for-late-delivery-refunds-and-the-2026-holiday-rule-that-causes-false-claims.md"
     },
     {
         "title": "# 🎤 Sviluppare Oreste AI: cosa sto imparando creando un assistente vocale italiano",
@@ -85131,6 +85263,17 @@
         "file": "ai-fan-wikis-riddled-with-errors-are-muddying-the-waters-of-games-culture.md"
     },
     {
+        "title": "Claudnt: A chatbot that refuses every request",
+        "slug": "claudnt-a-chatbot-that-refuses-every-request",
+        "author": "brian-bfz",
+        "source": "hackernews",
+        "published": "Sun, 20 Dec 2026 02:16:33 +0000",
+        "description": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 170 # Comments: 31",
+        "keywords": "url, https, com, comments, claudnt, chatbot, refuses, every",
+        "generated": "2026-12-20T04:28:34.767106",
+        "file": "claudnt-a-chatbot-that-refuses-every-request.md"
+    },
+    {
         "title": "How to Cut 80% of Browser Agent Proxy Costs: An Intelligent Proxy Routing MCP Server in Python",
         "slug": "how-to-cut-80-of-browser-agent-proxy-costs-an-intelligent-proxy-routing-mcp-server-in-python",
         "author": "johann",
@@ -85503,6 +85646,17 @@
         "keywords": "you, kelly, probability, const, market, vig, yes, price",
         "generated": "2026-06-05T15:19:56.045304",
         "file": "the-math-behind-prediction-market-prices-implied-probability-the-vig-ev-and-kelly-in-plain-js.md"
+    },
+    {
+        "title": "Vapi vs Retell AI vs ElevenAgents Pricing (2026): Real Per-Minute Cost Breakdown",
+        "slug": "vapi-vs-retell-ai-vs-elevenagents-pricing-2026-real-per-minute-cost-breakdown",
+        "author": "TAIME Editorial",
+        "source": "devto_ai",
+        "published": "Sun, 20 Dec 2026 04:21:30 +0000",
+        "description": "TL;DR: Vapi ($0.05/min) and Retell ($0.055/min) look cheaper than ElevenAgents ($0.080/min) on sticker price—until you add STT, ElevenLabs voice fees, concur...",
+        "keywords": "min, elevenlabs, llm, voice, vapi, retell, concurrent, pricing",
+        "generated": "2026-12-20T04:28:34.770379",
+        "file": "vapi-vs-retell-ai-vs-elevenagents-pricing-2026-real-per-minute-cost-breakdown.md"
     },
     {
         "title": "How I Pick Multimodal APIs Without Going Broke — A 2026 Field Guide",
@@ -98407,6 +98561,17 @@
         "file": "your-ai-gave-that-fix-92-confidence-nothing-checked-it.md"
     },
     {
+        "title": "The 33,500-won phone bill discount: rebuilding Korea's 2027 telecom relief calculator in an 18-sheet spreadsheet",
+        "slug": "the-33500-won-phone-bill-discount-rebuilding-koreas-2027-telecom-relief-calculator-in-an-18-sheet-spreadsheet",
+        "author": "Semin Oh",
+        "source": "devto_python",
+        "published": "Sun, 20 Dec 2026 04:08:46 +0000",
+        "description": "Want the spreadsheet pattern without the calculator? A free starter sheet is here: itch.io free starter · Gumroad ($0+) . The Korean workbook (18 sheets, 19-...",
+        "keywords": "won, livelihood, bill, one, december, sheet, vat, cap",
+        "generated": "2026-12-20T04:28:34.769023",
+        "file": "the-33500-won-phone-bill-discount-rebuilding-koreas-2027-telecom-relief-calculator-in-an-18-sheet-spreadsheet.md"
+    },
+    {
         "title": "Build a Voice Assistant with Python and Whisper",
         "slug": "build-a-voice-assistant-with-python-and-whisper",
         "author": "qing",
@@ -101012,6 +101177,17 @@
         "file": "decoding-web3-architecture-a-comprehensive-technical-guide-to-blockchain-development-foundations.md"
     },
     {
+        "title": "Diagnosing Prompt Cache Breaks Across Anthropic, OpenAI, and Gemini (At Byte 82)",
+        "slug": "diagnosing-prompt-cache-breaks-across-anthropic-openai-and-gemini-at-byte-82",
+        "author": "Sina Estavi",
+        "source": "devto_ai",
+        "published": "Sun, 20 Dec 2026 04:19:03 +0000",
+        "description": "Open the Prompt Cache Diff (100% offline in your browser, zero uploads) and compare the first pair. The weather tool defines two properties, city and date . ...",
+        "keywords": "tools, cache, gemini, prompt, openai, tool, two, request",
+        "generated": "2026-12-20T04:28:34.771149",
+        "file": "diagnosing-prompt-cache-breaks-across-anthropic-openai-and-gemini-at-byte-82.md"
+    },
+    {
         "title": "Building a Search Engine That Actually Helps Patients Find Trials",
         "slug": "building-a-search-engine-that-actually-helps-patients-find-trials",
         "author": "AI Predictions Dev",
@@ -101219,6 +101395,17 @@
         "keywords": "garden, change, bad, neighborhood, url, https, comments, tld",
         "generated": "2026-06-29T20:06:45.984754",
         "file": "garden-tlds-change-to-a-bad-neighborhood.md"
+    },
+    {
+        "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+        "slug": "show-hn-esp-dect-a-dect-base-station-on-a-5-esp32-s3-no-dect-chip",
+        "author": "coderion",
+        "source": "hackernews",
+        "published": "Sun, 20 Dec 2026 02:43:03 +0000",
+        "description": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 15 # Comments: 0",
+        "keywords": "dect, esp, url, https, com, comments, show, base",
+        "generated": "2026-12-20T04:28:34.767023",
+        "file": "show-hn-esp-dect-a-dect-base-station-on-a-5-esp32-s3-no-dect-chip.md"
     },
     {
         "title": "A map of 5000+ midterm ads",
@@ -103683,6 +103870,17 @@
         "keywords": "tikz, code, source, latex, app, editor, wysiwyg, figures",
         "generated": "2026-06-23T15:13:55.039633",
         "file": "show-hn-tikz-editor-wysiwyg-editor-for-figures-in-latex.md"
+    },
+    {
+        "title": "I Built a Website That AI Agents Can Interact With Using WebMCP",
+        "slug": "i-built-a-website-that-ai-agents-can-interact-with-using-webmcp",
+        "author": "Mohamed Amjad",
+        "source": "devto_webdev",
+        "published": "Sun, 20 Dec 2026 04:25:02 +0000",
+        "description": "What happens if you ask a browser assistant, “How much would a website with payments cost if I need it in under four weeks?” On Techvorn , our project planne...",
+        "keywords": "visitor, project, browser, our, planner, can, webmcp, you",
+        "generated": "2026-12-20T04:28:34.769713",
+        "file": "i-built-a-website-that-ai-agents-can-interact-with-using-webmcp.md"
     },
     {
         "title": "Codex 0.162 Lets the Model Create Git Worktrees. Its Own Working Directory Doesn't Move",
@@ -116434,6 +116632,17 @@
         "file": "situational-awareness-down-67-in-july-in-ai-stock-rout.md"
     },
     {
+        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+        "slug": "cheapestfastest-uncensored-deepseek-v41-1214-flash-812-tokens",
+        "author": "ethicsNotFound",
+        "source": "hackernews",
+        "published": "Sun, 20 Dec 2026 02:44:21 +0000",
+        "description": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 60 # Comments: 19",
+        "keywords": "deepseek, flash, url, https, comments, cheapest, fastest, uncensored",
+        "generated": "2026-12-20T04:28:34.766926",
+        "file": "cheapestfastest-uncensored-deepseek-v41-1214-flash-812-tokens.md"
+    },
+    {
         "title": "Launching my Dev journey",
         "slug": "launching-my-dev-journey",
         "author": "Ishika Pandey",
@@ -118995,6 +119204,17 @@
         "keywords": "const, await, your, playwright, browser, context, data, console",
         "generated": "2026-08-01T08:27:56.505865",
         "file": "building-scalable-web-scraping-pipelines-with-playwright.md"
+    },
+    {
+        "title": "I pointed an AI referee at AI crawlers, then used Sentry to referee the referee",
+        "slug": "i-pointed-an-ai-referee-at-ai-crawlers-then-used-sentry-to-referee-the-referee",
+        "author": "sky",
+        "source": "devto_python",
+        "published": "Sun, 20 Dec 2026 04:23:06 +0000",
+        "description": "This is a submission for the Sentry Agent Tracing Challenge What I Built Robots Referee is a small agent that reads request logs from a honeypot and rules on...",
+        "keywords": "model, tool, call, agent, referee, tokens, one, run",
+        "generated": "2026-12-20T04:28:34.768050",
+        "file": "i-pointed-an-ai-referee-at-ai-crawlers-then-used-sentry-to-referee-the-referee.md"
     },
     {
         "title": "The Visual 6502",
