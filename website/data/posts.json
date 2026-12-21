@@ -12566,6 +12566,17 @@
         "file": "agents-wont-forgive-your-docs.md"
     },
     {
+        "title": "I built a CI gate that catches AI agents weakening tests. Then it survived five adversarial audits.",
+        "slug": "i-built-a-ci-gate-that-catches-ai-agents-weakening-tests-then-it-survived-five-adversarial-audits",
+        "author": "zyel",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 14:32:36 +0000",
+        "description": "AI coding agents have a failure mode that green CI cannot see: when a test fails, the cheapest way to make the build pass is not to fix the code. It is to we...",
+        "keywords": "head, gate, tests, not, base, test, code, run",
+        "generated": "2026-12-21T14:43:59.803793",
+        "file": "i-built-a-ci-gate-that-catches-ai-agents-weakening-tests-then-it-survived-five-adversarial-audits.md"
+    },
+    {
         "title": "Add a drag and drop email builder to your Angular app (full tutorial)",
         "slug": "add-a-drag-and-drop-email-builder-to-your-angular-app-full-tutorial",
         "author": "Mailkaro",
@@ -32466,6 +32477,17 @@
         "file": "raymond-roussels-1914-novel-anticipated-the-age-of-digital-resurrection.md"
     },
     {
+        "title": "I am not afraid for the future of mathematics",
+        "slug": "i-am-not-afraid-for-the-future-of-mathematics",
+        "author": "fcse",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 12:25:03 +0000",
+        "description": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 ...",
+        "keywords": "mathematics, url, https, com, comments, not, afraid, future",
+        "generated": "2026-12-21T14:43:59.803132",
+        "file": "i-am-not-afraid-for-the-future-of-mathematics.md"
+    },
+    {
         "title": "US threatens Europe over Starlink restrictions",
         "slug": "us-threatens-europe-over-starlink-restrictions",
         "author": "mraniki",
@@ -38791,6 +38813,17 @@
         "file": "i-scraped-100-sports-matches-here-is-what-i-found-england-2026-world-cup-squad-player-by-player-ratings.md"
     },
     {
+        "title": "How to tell if a phone number is VoIP or a burner before you send an SMS (Node.js and Python)",
+        "slug": "how-to-tell-if-a-phone-number-is-voip-or-a-burner-before-you-send-an-sms-nodejs-and-python",
+        "author": "Trustgate",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 14:30:00 +0000",
+        "description": "Every verification SMS costs you money, and some people make a living from that. A script that requests codes in a loop can run up a bill in minutes, and a p...",
+        "keywords": "number, voip, sms, input, carrier, you, true, numbers",
+        "generated": "2026-12-21T14:43:59.805097",
+        "file": "how-to-tell-if-a-phone-number-is-voip-or-a-burner-before-you-send-an-sms-nodejs-and-python.md"
+    },
+    {
         "title": "One Query, Six Ranked Lists, One Answer: Tuning Rank Fusion for Multilingual Search",
         "slug": "one-query-six-ranked-lists-one-answer-tuning-rank-fusion-for-multilingual-search",
         "author": "dqj",
@@ -43913,6 +43946,17 @@
         "keywords": "you, industrial, scaling, aiot, world, your, real, isn",
         "generated": "2026-07-16T14:05:41.533128",
         "file": "beyond-the-hype-the-engineering-reality-of-scaling-industrial-aiot.md"
+    },
+    {
+        "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+        "slug": "brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        "author": "frostbyte7",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 12:54:46 +0000",
+        "description": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/...",
+        "keywords": "brain, adapts, robotic, third, thumb, almost, instantly, study",
+        "generated": "2026-12-21T14:43:59.803019",
+        "file": "brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds.md"
     },
     {
         "title": "Both URLs followed main, so my residual could mix two dates",
@@ -52881,6 +52925,17 @@
         "file": "the-best-free-sports-data-apis-in-2025-a-developers-practical-review.md"
     },
     {
+        "title": "My SEO report died on step one. The disk still had 59 verdicts.",
+        "slug": "my-seo-report-died-on-step-one-the-disk-still-had-59-verdicts",
+        "author": "superfire0625",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 14:31:21 +0000",
+        "description": "At 22:25 tonight my weekly ops script stopped on the first of its four steps. The log is 2,322 bytes and ends like this: [1/4] GSC … http.client.RemoteDiscon...",
+        "keywords": "one, page, pages, not, title, its, files, missing",
+        "generated": "2026-12-21T14:43:59.804392",
+        "file": "my-seo-report-died-on-step-one-the-disk-still-had-59-verdicts.md"
+    },
+    {
         "title": "Hybrid Search for RAG: Why Your Vector Search Misses TS-999 (and the 20-Line Fix)",
         "slug": "hybrid-search-for-rag-why-your-vector-search-misses-ts-999-and-the-20-line-fix",
         "author": "M.T.Ramkrushna",
@@ -53561,6 +53616,17 @@
         "keywords": "lithuanian, startup, launches, open, source, network, detect, shahed",
         "generated": "2026-06-20T14:15:47.237700",
         "file": "lithuanian-startup-launches-open-source-network-to-detect-shahed-type-drones.md"
+    },
+    {
+        "title": "Deploying a Django app to AWS EC2 with Nginx, Gunicorn and CodePipeline",
+        "slug": "deploying-a-django-app-to-aws-ec2-with-nginx-gunicorn-and-codepipeline",
+        "author": "Yong Sheng Lye (Prosper)",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 14:25:11 +0000",
+        "description": "Originally published on my blog, Black and white Computer . Deploying Django by hand over SSH gets old fast. In this tutorial you’ll set up a Django app on a...",
+        "keywords": "gunicorn, nginx, your, mysite, user, you, codedeploy, instance",
+        "generated": "2026-12-21T14:43:59.805635",
+        "file": "deploying-a-django-app-to-aws-ec2-with-nginx-gunicorn-and-codepipeline.md"
     },
     {
         "title": "I Have a Confession: I Built This Site with AI – Please Forgive Me",
@@ -54353,6 +54419,17 @@
         "keywords": "code, security, secure, software, can, your, development, generated",
         "generated": "2026-08-02T13:39:46.252139",
         "file": "building-secure-software-in-the-age-of-ai-coding-assistants.md"
+    },
+    {
+        "title": "Facebook Marketplace Automation on Android: Listing Checks, Inbox Triage and Cross-Posting in the App",
+        "slug": "facebook-marketplace-automation-on-android-listing-checks-inbox-triage-and-cross-posting-in-the-app",
+        "author": "Phonebox",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 14:40:41 +0000",
+        "description": "To automate Facebook Marketplace, run the Facebook Android app on a cloud Android device and let your workflow or AI agent work inside the app. Phonebox, the...",
+        "keywords": "marketplace, device, facebook, android, phonebox, app, your, listing",
+        "generated": "2026-12-21T14:43:59.810786",
+        "file": "facebook-marketplace-automation-on-android-listing-checks-inbox-triage-and-cross-posting-in-the-app.md"
     },
     {
         "title": "Nobel Prize in Chemistry 2026 to Henri B. Kagan and Kenso Soai",
@@ -57950,6 +58027,17 @@
         "keywords": "bitcoin, your, you, ltv, loan, day, same, platforms",
         "generated": "2026-07-15T13:53:37.363104",
         "file": "secure-a-low-interest-2500-digital-asset-loan-in-minutes.md"
+    },
+    {
+        "title": "Merancang WhatsApp API Gateway: Cloud API Resmi, Pindai QR, Webhook, dan Antrean Pesan",
+        "slug": "merancang-whatsapp-api-gateway-cloud-api-resmi-pindai-qr-webhook-dan-antrean-pesan",
+        "author": "RCS Digital",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 14:37:35 +0000",
+        "description": "Ketika pesan pelanggan menumpuk di satu ponsel, balasan terlambat dan tim sulit berbagi tugas. WhatsApp API Gateway memindahkan operasional pesan itu ke sist...",
+        "keywords": "dan, pesan, api, yang, untuk, dengan, resmi, satu",
+        "generated": "2026-12-21T14:43:59.807144",
+        "file": "merancang-whatsapp-api-gateway-cloud-api-resmi-pindai-qr-webhook-dan-antrean-pesan.md"
     },
     {
         "title": "X sends in the lawyers to shut down open source project",
@@ -68875,6 +68963,17 @@
         "file": "facebook-ads-are-so-hard-to-block-that-ublock-origin-stopped-filtering-them.md"
     },
     {
+        "title": "How to Plan a Budget-Friendly Family Vacation in 2027",
+        "slug": "how-to-plan-a-budget-friendly-family-vacation-in-2027",
+        "author": "Travel Guide Expert",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 14:37:46 +0000",
+        "description": "A family holiday can get expensive fast. Every ticket, room, meal and entry fee is multiplied by the number of people, and the total often surprises you at c...",
+        "keywords": "family, budget, travel, you, your, can, trip, costs",
+        "generated": "2026-12-21T14:43:59.806817",
+        "file": "how-to-plan-a-budget-friendly-family-vacation-in-2027.md"
+    },
+    {
         "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
         "slug": "kimi-k31-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
         "author": "giuliomagnifico",
@@ -69346,6 +69445,17 @@
         "keywords": "url, https, comments, built, tool, track, what, leaders",
         "generated": "2026-10-14T04:22:01.691911",
         "file": "i-built-a-tool-to-track-what-ai-leaders-say-and-how-their-views-change-on-video.md"
+    },
+    {
+        "title": "LinkedIn Automation on Android: Run Outreach, Inbox and Posting Workflows on a Cloud Android Device",
+        "slug": "linkedin-automation-on-android-run-outreach-inbox-and-posting-workflows-on-a-cloud-android-device",
+        "author": "Phonebox",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 14:41:07 +0000",
+        "description": "To automate LinkedIn outreach, inbox replies and mobile workflows on your own account, run the LinkedIn Android app on a cloud Android device and let your wo...",
+        "keywords": "linkedin, device, phonebox, android, your, app, cloud, account",
+        "generated": "2026-12-21T14:43:59.810340",
+        "file": "linkedin-automation-on-android-run-outreach-inbox-and-posting-workflows-on-a-cloud-android-device.md"
     },
     {
         "title": "Your agent forgot a decision you made last week. Mine did too.",
@@ -70732,6 +70842,17 @@
         "keywords": "welcome, medical, clinic, interplanetary, relay, station, url, https",
         "generated": "2026-09-27T04:44:48.251535",
         "file": "welcome-to-the-medical-clinic-at-the-interplanetary-relay-station.md"
+    },
+    {
+        "title": "How I built the statement of purpose rubric reviewer in StatementLab",
+        "slug": "how-i-built-the-statement-of-purpose-rubric-reviewer-in-statementlab",
+        "author": "Jay",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 14:40:38 +0000",
+        "description": "I'm the developer of StatementLab, a writing coach for application essays. One of the features I get the most questions about is the rubric review for a stat...",
+        "keywords": "review, not, paragraph, comments, rubric, than, free, one",
+        "generated": "2026-12-21T14:43:59.811161",
+        "file": "how-i-built-the-statement-of-purpose-rubric-reviewer-in-statementlab.md"
     },
     {
         "title": "How Many Direct Reports Is Too Many? Manage 16+ With AI",
@@ -98077,6 +98198,17 @@
         "file": "how-i-built-trialsleuth-ai-simulating-clinical-trial-safety-before-exposing-human-participants.md"
     },
     {
+        "title": "Meta Spies on Muse Conversations",
+        "slug": "meta-spies-on-muse-conversations",
+        "author": "ndr",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 12:23:01 +0000",
+        "description": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599...",
+        "keywords": "meta, spies, muse, conversations, url, https, com, comments",
+        "generated": "2026-12-21T14:43:59.803232",
+        "file": "meta-spies-on-muse-conversations.md"
+    },
+    {
         "title": "Event Driven Orchestration vs Request Response for Agent Fleets",
         "slug": "event-driven-orchestration-vs-request-response-for-agent-fleets",
         "author": "Rausal Bahtiar Fadhli",
@@ -116709,6 +116841,17 @@
         "file": "which-development-tasks-are-worth-delegating-to-an-ai-agent.md"
     },
     {
+        "title": "CloudHike without MCP: wire up Postgres, Auth, Storage and Redis with one prompt.md",
+        "slug": "cloudhike-without-mcp-wire-up-postgres-auth-storage-and-redis-with-one-promptmd",
+        "author": "CloudHike Team",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 14:35:37 +0000",
+        "description": "This is week 11 of Build with CloudHike , a weekly series where we build a small, real-world app with an AI coding agent and let CloudHike handle the backend...",
+        "keywords": "cloudhike, env, you, prompt, agent, your, dev, project",
+        "generated": "2026-12-21T14:43:59.808117",
+        "file": "cloudhike-without-mcp-wire-up-postgres-auth-storage-and-redis-with-one-promptmd.md"
+    },
+    {
         "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
         "slug": "google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement",
         "author": "malshe",
@@ -117411,6 +117554,17 @@
         "keywords": "space, year, connect, tech, you, dev, engineering, what",
         "generated": "2026-07-10T19:40:31.690692",
         "file": "launching-my-dev-journey.md"
+    },
+    {
+        "title": "OpenAI Voyager announced",
+        "slug": "openai-voyager-announced",
+        "author": "thm",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 13:58:01 +0000",
+        "description": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 71 # Comments: 38",
+        "keywords": "openai, voyager, url, https, com, comments, announced, article",
+        "generated": "2026-12-21T14:43:59.802719",
+        "file": "openai-voyager-announced.md"
     },
     {
         "title": "Ask HN: What Are You Working On?",
@@ -120361,6 +120515,17 @@
         "file": "can-thai-ai-models-beat-global-models-at-thai-here-is-where-they-win.md"
     },
     {
+        "title": "Passing veraPDF (ISO 19005-3 PDF/A-3b) & GoBD Credit Notes for Stripe Ahead of Germany's Jan 1, 2027 E-Invoice Mandate",
+        "slug": "passing-verapdf-iso-19005-3-pdfa-3b-gobd-credit-notes-for-stripe-ahead-of-germanys-jan-1-2027-e-invoice-mandate",
+        "author": "zsqo",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 14:33:24 +0000",
+        "description": "On January 1, 2027 (11 days away), Germany's Wachstumschancengesetz mandatory B2B structured e-invoice issuance takes effect for businesses above the initial...",
+        "keywords": "pdf, invoice, gobd, stripe, verapdf, vat, german, xml",
+        "generated": "2026-12-21T14:43:59.809054",
+        "file": "passing-verapdf-iso-19005-3-pdfa-3b-gobd-credit-notes-for-stripe-ahead-of-germanys-jan-1-2027-e-invoice-mandate.md"
+    },
+    {
         "title": "How to Check Password Strength: Entropy, Crack Time, and What Developers Should Know",
         "slug": "how-to-check-password-strength-entropy-crack-time-and-what-developers-should-know",
         "author": "MahaVault",
@@ -121459,6 +121624,17 @@
         "keywords": "version, you, not, cache, schedule, ttl, one, when",
         "generated": "2026-11-04T23:27:35.554751",
         "file": "cache-consistency-when-the-data-changes-rarely.md"
+    },
+    {
+        "title": "Treat Your AI Character Like Code: A Simple Spec and Prompt Builder",
+        "slug": "treat-your-ai-character-like-code-a-simple-spec-and-prompt-builder",
+        "author": "Ai",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 14:24:21 +0000",
+        "description": "Anyone who has generated a story with an AI image tool knows the problem. Scene one looks great. Scene two has a different face, new hair, and a jacket that ...",
+        "keywords": "scene, spec, character, you, step, change, one, light",
+        "generated": "2026-12-21T14:43:59.805946",
+        "file": "treat-your-ai-character-like-code-a-simple-spec-and-prompt-builder.md"
     },
     {
         "title": "Check each agent action after you grant the tool",
@@ -123276,6 +123452,17 @@
         "file": "how-i-built-a-real-time-biometric-telemetry-pipeline-to-detect-ai-code-injections-in-vs-code.md"
     },
     {
+        "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+        "slug": "gptada-helps-physicists-make-progress-on-decades-old-problems",
+        "author": "chaos_emergent",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 13:56:21 +0000",
+        "description": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 5 # Comments: 1",
+        "keywords": "gpt, ada, url, https, com, comments, helps, physicists",
+        "generated": "2026-12-21T14:43:59.802896",
+        "file": "gptada-helps-physicists-make-progress-on-decades-old-problems.md"
+    },
+    {
         "title": "Domain-Driven Agents",
         "slug": "domain-driven-agents",
         "author": "AlarQ",
@@ -124396,6 +124583,17 @@
         "keywords": "communication, can, digital, account, information, google, messages, professional",
         "generated": "2026-08-11T07:15:40.517987",
         "file": "buy-google-voice-accounts-safely-best-process-forever.md"
+    },
+    {
+        "title": "Why Your Suno Song Sounds Quiet on TikTok and How to Make a 9:16 Lyric Video",
+        "slug": "why-your-suno-song-sounds-quiet-on-tiktok-and-how-to-make-a-916-lyric-video",
+        "author": "Laliga Hel",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 14:42:03 +0000",
+        "description": "You export a song from Suno or Udio. The chorus sounds great in headphones, but on a phone it seems to disappear between two louder clips. Before turning up ...",
+        "keywords": "you, song, check, before, peak, your, export, true",
+        "generated": "2026-12-21T14:43:59.809882",
+        "file": "why-your-suno-song-sounds-quiet-on-tiktok-and-how-to-make-a-916-lyric-video.md"
     },
     {
         "title": "Suno AI 有意思的授權條款",
@@ -135237,6 +135435,17 @@
         "file": "why-a-web-game-slows-down-at-15-battery-and-why-the-battery-is-not-the-cause.md"
     },
     {
+        "title": "I built a C# CMS where plugins hot swap at runtime (no restart, no locked DLLs)",
+        "slug": "i-built-a-c-cms-where-plugins-hot-swap-at-runtime-no-restart-no-locked-dlls",
+        "author": "Voidborn",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 14:35:06 +0000",
+        "description": "Every CMS plugin system Ive used has the same anoying habit: you change a plugin, you restart the site. On a personal blog, whatever. Go grab a cofee. On a m...",
+        "keywords": "you, plugin, sharppress, plugins, its, want, public, site",
+        "generated": "2026-12-21T14:43:59.808778",
+        "file": "i-built-a-c-cms-where-plugins-hot-swap-at-runtime-no-restart-no-locked-dlls.md"
+    },
+    {
         "title": "Fingerprint, iris, or voice: which biometric fails first, and why fusion saves you",
         "slug": "fingerprint-iris-or-voice-which-biometric-fails-first-and-why-fusion-saves-you",
         "author": "Martins Chibueze",
@@ -137697,6 +137906,17 @@
         "keywords": "trellis, product, lead, url, https, ycombinator, com, comments",
         "generated": "2026-06-17T20:21:04.200623",
         "file": "trellis-ai-yc-w24-hiring-a-product-lead-to-build-agents-for-healthcare-access.md"
+    },
+    {
+        "title": "OpenAI & GPT-6.3 Astra Persistent Mode Audit: Official vs Virtual Card (RedotPay/Wise/PinkCard) vs Direct Top-Up",
+        "slug": "openai-gpt-63-astra-persistent-mode-audit-official-vs-virtual-card-redotpaywisepinkcard-vs-direct-top-up",
+        "author": "Speaker God",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 14:42:11 +0000",
+        "description": "Running GPT-6.3 Astra in Codex Persistent Mode (autonomous multi-hour runs up to 24 hours) or using GPT-Live-1.2 full-duplex camera and screen sharing requir...",
+        "keywords": "card, pro, virtual, gpt, stripe, chatgpt, plus, your",
+        "generated": "2026-12-21T14:43:59.809576",
+        "file": "openai-gpt-63-astra-persistent-mode-audit-official-vs-virtual-card-redotpaywisepinkcard-vs-direct-top-up.md"
     },
     {
         "title": "De-mystifying the GenAI Stack: From LLMs to RAG (A Systems Perspective)",
