@@ -5531,6 +5531,17 @@
         "file": "suspected-sabotage-causes-major-netherlands-rail-disruption.md"
     },
     {
+        "title": "Python Queue Retries — Unprocessed Background Messages Without Side Effects",
+        "slug": "python-queue-retries-unprocessed-background-messages-without-side-effects",
+        "author": "XerxesCross2735",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 04:47:01 +0000",
+        "description": "Run the reconciliation as a replayable job whose state is written before its external effects are repeated. Short answer: keep the provider cursor, the inten...",
+        "keywords": "provider, row, can, item, key, queue, attempt, before",
+        "generated": "2026-12-21T04:54:33.424412",
+        "file": "python-queue-retries-unprocessed-background-messages-without-side-effects.md"
+    },
+    {
         "title": "We scanned 671 MCP servers to see what happens when an agent retries",
         "slug": "we-scanned-671-mcp-servers-to-see-what-happens-when-an-agent-retries",
         "author": "aurumflux20",
@@ -5859,6 +5870,17 @@
         "keywords": "win, rate, record, account, you, not, what, live",
         "generated": "2026-08-20T18:47:36.114900",
         "file": "an-84-win-rate-and-still-losing-money-why-i-built-a-public-record-for-stock-predictions.md"
+    },
+    {
+        "title": "Migrating to Google Lyria 4 API from lyria-3.5: Five Breaking HTTP 400 Pitfalls",
+        "slug": "migrating-to-google-lyria-4-api-from-lyria-35-five-breaking-http-400-pitfalls",
+        "author": "Sliven",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 04:49:55 +0000",
+        "description": "2026 年 12 月 15 日 Google DeepMind 同步做了兩件牽動所有音訊開發團隊的大事：發布支援 48 kHz 歌曲藍圖與多輪局部編輯的新模型 lyria-4 ，同時正式關閉實驗期即時串流模型 lyria-realtime-exp 與 BidiGenerateMusic WebSocket 端點...",
+        "keywords": "lyria, api, google, realtime, gemini, exp, genai, http",
+        "generated": "2026-12-21T04:54:33.422882",
+        "file": "migrating-to-google-lyria-4-api-from-lyria-35-five-breaking-http-400-pitfalls.md"
     },
     {
         "title": "Mentary AI: I Read the Demo's Source Code Instead of Trusting It",
@@ -6563,6 +6585,17 @@
         "file": "every-mac-comes-with-an-undocumented-family-member-classifier.md"
     },
     {
+        "title": "I built MYYCHAT: an end-to-end encrypted chat app with calls, a feed and AI",
+        "slug": "i-built-myychat-an-end-to-end-encrypted-chat-app-with-calls-a-feed-and-ai",
+        "author": "MUHAMMAD YOUSAF",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 04:52:21 +0000",
+        "description": "What is MYYCHAT? MYYCHAT is a WhatsApp-style messaging app that runs in the browser. I built it as a student project for my Web Technologies course (BS Compu...",
+        "keywords": "app, calls, one, built, chat, end, encrypted, messages",
+        "generated": "2026-12-21T04:54:33.425680",
+        "file": "i-built-myychat-an-end-to-end-encrypted-chat-app-with-calls-a-feed-and-ai.md"
+    },
+    {
         "title": "Altana AI: El Grafo Federado de 1.000M USD que Mapea las Cadenas de Suministro Globales",
         "slug": "altana-ai-el-grafo-federado-de-1000m-usd-que-mapea-las-cadenas-de-suministro-globales",
         "author": "Daniel",
@@ -7034,6 +7067,17 @@
         "keywords": "deepseek, model, you, code, coder, task, but, here",
         "generated": "2026-07-13T19:35:56.130537",
         "file": "let-me-show-you-which-ai-model-actually-writes-the-best-code.md"
+    },
+    {
+        "title": "Shipping a Playable HTML5 Game with Claude Code, Codex, or DeepSeek Harness: Cloud Saves, Leaderboards & Free Hosting",
+        "slug": "shipping-a-playable-html5-game-with-claude-code-codex-or-deepseek-harness-cloud-saves-leaderboards-free-hosting",
+        "author": "Lumio Games",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 04:48:27 +0000",
+        "description": "Getting an AI coding agent to spit out a single-file HTML mini-game takes five minutes. Turning that prototype into something real players can actually open ...",
+        "keywords": "lumio, lgui, game, node, games, spec, client, mjs",
+        "generated": "2026-12-21T04:54:33.427690",
+        "file": "shipping-a-playable-html5-game-with-claude-code-codex-or-deepseek-harness-cloud-saves-leaderboards-free-hosting.md"
     },
     {
         "title": "When GoHighLevel Isn't Enough: Custom API and Webhook Logic for CRM Automation",
@@ -13171,6 +13215,17 @@
         "file": "how-i-reverse-engineered-openais-image-20-launch-into-a-high-converting-indie-product-with-architecture-copywriting-breakdown.md"
     },
     {
+        "title": "What Is a Transformer in Machine Learning? I Took Away Positions, and It Reversed 0 of 2,000 Sequences",
+        "slug": "what-is-a-transformer-in-machine-learning-i-took-away-positions-and-it-reversed-0-of-2000-sequences",
+        "author": "Vladimir Beskorovainyi",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 04:48:18 +0000",
+        "description": "A transformer is a neural network in which each token looks at the other tokens and decides how much each one matters. I trained a small one on my laptop to ...",
+        "keywords": "attention, position, transformer, one, each, token, its, layer",
+        "generated": "2026-12-21T04:54:33.428319",
+        "file": "what-is-a-transformer-in-machine-learning-i-took-away-positions-and-it-reversed-0-of-2000-sequences.md"
+    },
+    {
         "title": "The document set that survives a vendor switch",
         "slug": "the-document-set-that-survives-a-vendor-switch",
         "author": "batonyzeng-sketch",
@@ -14060,6 +14115,17 @@
         "keywords": "hash, browser, node, altrepo, python, same, hashing, file",
         "generated": "2026-06-14T09:45:48.684410",
         "file": "i-built-the-same-hash-utility-for-browser-node-and-python.md"
+    },
+    {
+        "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+        "slug": "ey-study-58-employees-say-checking-the-output-of-ai-agents-takes-more-effort",
+        "author": "nreece",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 01:58:31 +0000",
+        "description": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https...",
+        "keywords": "study, url, https, com, comments, employees, say, checking",
+        "generated": "2026-12-21T04:54:33.421911",
+        "file": "ey-study-58-employees-say-checking-the-output-of-ai-agents-takes-more-effort.md"
     },
     {
         "title": "The Catalog Deleted Our Listings",
@@ -29298,6 +29364,17 @@
         "file": "carlog-11-full-history-for-one-vehicle.md"
     },
     {
+        "title": "MIT IAP 2027",
+        "slug": "mit-iap-2027",
+        "author": "vismit2000",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 02:36:01 +0000",
+        "description": "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ Comments URL: https://news.ycombinator.com/item?id=50984568 Points: 14 # Comments: 0",
+        "keywords": "iap, mit, url, https, comments, article, www, eecs",
+        "generated": "2026-12-21T04:54:33.421781",
+        "file": "mit-iap-2027.md"
+    },
+    {
         "title": "How to Actually Set Up Claude Projects That Most Users Don't Know",
         "slug": "how-to-actually-set-up-claude-projects-that-most-users-dont-know",
         "author": "ANIRUDDHA  ADAK",
@@ -34906,6 +34983,17 @@
         "keywords": "wordpress, clients, next, web, client, hosting, cost, time",
         "generated": "2026-07-22T14:08:21.364329",
         "file": "web-development-in-vancouver-why-we-chose-nextjs-over-wordpress-for-client-sites.md"
+    },
+    {
+        "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+        "slug": "multiple-bangladeshi-banks-suspend-digital-services-to-address-cyberattack-risks",
+        "author": "el_io",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 03:14:44 +0000",
+        "description": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.yco...",
+        "keywords": "multiple, banks, suspend, digital, services, address, cyberattack, risks",
+        "generated": "2026-12-21T04:54:33.421353",
+        "file": "multiple-bangladeshi-banks-suspend-digital-services-to-address-cyberattack-risks.md"
     },
     {
         "title": "llms.txt Implementation: The Part Nobody Measures",
@@ -43277,6 +43365,17 @@
         "file": "nvidia-nooa-ai-agents-as-one-python-class.md"
     },
     {
+        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+        "slug": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals",
+        "author": "myth_drannon",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 01:45:19 +0000",
+        "description": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombin...",
+        "keywords": "openai, halts, experiment, after, agents, begin, pursuing, own",
+        "generated": "2026-12-21T04:54:33.422032",
+        "file": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals.md"
+    },
+    {
         "title": "Release a microphone stream that arrives after the recording dialog closes",
         "slug": "release-a-microphone-stream-that-arrives-after-the-recording-dialog-closes",
         "author": "Cynthia Hayes",
@@ -49051,6 +49150,17 @@
         "keywords": "you, hashnode, content, graphql, token, telegram, your, article",
         "generated": "2026-10-25T04:06:12.676895",
         "file": "onboarding-hashnode-with-graphql-a-stepbystep-guide-for-teams.md"
+    },
+    {
+        "title": "5 Free PDF Tools Every Garamut Maker Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-garamut-maker-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 04:51:27 +0000",
+        "description": "A garamut maker's day runs on paperwork as much as on timber and adze — making the garamut, the slit drum of Papua New Guinea, named in Tok Pisin and found e...",
+        "keywords": "pdf, pages, garamut, free, one, file, tool, https",
+        "generated": "2026-12-21T04:54:33.427028",
+        "file": "5-free-pdf-tools-every-garamut-maker-needs-no-signup-no-uploads.md"
     },
     {
         "title": "Best AI chat with no restrictions, checked (November 2026)",
@@ -61107,6 +61217,17 @@
         "keywords": "can, erasepeople, part, not, image, those, than, stack",
         "generated": "2026-09-13T15:57:28.537322",
         "file": "building-erasepeople-the-hard-part-is-defining-who-disappears.md"
+    },
+    {
+        "title": "Dev News Digest: 21 Dec 2026, 06:00",
+        "slug": "dev-news-digest-21-dec-2026-0600",
+        "author": "Magnus Ferm",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 04:47:42 +0000",
+        "description": "A quick roundup of AI and developer news since the last digest. AI models & research OpenAI halts an internal model after its agents drifted from their task ...",
+        "keywords": "model, openai, task, over, per, yubikey, news, digest",
+        "generated": "2026-12-21T04:54:33.428615",
+        "file": "dev-news-digest-21-dec-2026-0600.md"
     },
     {
         "title": "inner_text() Doesn't Read Form Fields: An 18-Day Blocker That Never Existed",
@@ -76223,6 +76344,17 @@
         "file": "the-30-superforecaster-claim-doesnt-survive-contact-with-the-papers.md"
     },
     {
+        "title": "Give Claude, Cursor or any MCP client live DeFi data in two minutes",
+        "slug": "give-claude-cursor-or-any-mcp-client-live-defi-data-in-two-minutes",
+        "author": "helmet",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 04:45:04 +0000",
+        "description": "AI assistants are good at reasoning about DeFi and bad at knowing what is true right now: which pool has liquidity today, what USDC earns this week, whether ...",
+        "keywords": "mcp, btb, claude, what, tools, finance, cursor, https",
+        "generated": "2026-12-21T04:54:33.429124",
+        "file": "give-claude-cursor-or-any-mcp-client-live-defi-data-in-two-minutes.md"
+    },
+    {
         "title": "5 things to agree before any AI pilot",
         "slug": "5-things-to-agree-before-any-ai-pilot",
         "author": "Slava Kotenev",
@@ -85835,6 +85967,17 @@
         "file": "beyond-the-prompt-building-self-evolving-ai-agents-for-deep-research-and-cicd-automation.md"
     },
     {
+        "title": "Mastering AI-Driven Link Marketing: Insights and Analytics",
+        "slug": "mastering-ai-driven-link-marketing-insights-and-analytics",
+        "author": "Nidavellir",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 04:53:47 +0000",
+        "description": "Have you ever felt like your marketing links are just numbers on a page, with no story to tell? Well, I'm here to show you how AI can transform those clicks ...",
+        "keywords": "link, your, data, analytics, clicks, can, campaign, marketing",
+        "generated": "2026-12-21T04:54:33.424959",
+        "file": "mastering-ai-driven-link-marketing-insights-and-analytics.md"
+    },
+    {
         "title": "Downloading an Alibaba supplier's whole catalog as JSON (and vetting suppliers with it)",
         "slug": "downloading-an-alibaba-suppliers-whole-catalog-as-json-and-vetting-suppliers-with-it",
         "author": "Gio Rich",
@@ -89708,6 +89851,17 @@
         "file": "consumer-brain-wave-headsets-threaten-privacy.md"
     },
     {
+        "title": "How to Identify Shadow AI in Your Organization",
+        "slug": "how-to-identify-shadow-ai-in-your-organization",
+        "author": "Emily",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 04:51:33 +0000",
+        "description": "During a software spend review, Finance spots a recurring charge for an AI writing tool that IT has never reviewed or recorded in the software inventory. Tha...",
+        "keywords": "use, can, what, records, software, data, your, may",
+        "generated": "2026-12-21T04:54:33.426682",
+        "file": "how-to-identify-shadow-ai-in-your-organization.md"
+    },
+    {
         "title": "LightGBM for Options Trading Signals (Faster Than XGBoost, Same Accuracy)",
         "slug": "lightgbm-for-options-trading-signals-faster-than-xgboost-same-accuracy",
         "author": "shakti tiwari",
@@ -92157,6 +92311,17 @@
         "keywords": "pimpl, idiom, type, url, https, comments, std, indirect",
         "generated": "2026-07-24T08:34:24.199150",
         "file": "the-pimpl-idiom-and-the-c26-stdindirect-type.md"
+    },
+    {
+        "title": "Preventing AI Data Loss: Lessons for Teams Building AI Experiences",
+        "slug": "preventing-ai-data-loss-lessons-for-teams-building-ai-experiences",
+        "author": "Eon8 Digital Infinity",
+        "source": "devto_ai",
+        "published": "Mon, 21 Dec 2026 04:47:33 +0000",
+        "description": "AI features are now part of many products: support widgets, search assistants, and interactive avatars that talk with visitors in real time. They are useful,...",
+        "keywords": "data, can, they, loss, how, more, model, what",
+        "generated": "2026-12-21T04:54:33.428889",
+        "file": "preventing-ai-data-loss-lessons-for-teams-building-ai-experiences.md"
     },
     {
         "title": "Parakeet AI Alternatives (December 2026): 6 Interview Copilots With Prices You Can Actually See",
@@ -99723,6 +99888,17 @@
         "keywords": "helloassembly, url, https, com, comments, smallest, possible, complete",
         "generated": "2026-08-25T12:56:12.654997",
         "file": "helloassembly-the-smallest-possible-complete-windows-application.md"
+    },
+    {
+        "title": "What Is Deep Learning? I Moved a Shape Across the Picture, and a Network With 157 Times Fewer Weights Stayed at 99.75%",
+        "slug": "what-is-deep-learning-i-moved-a-shape-across-the-picture-and-a-network-with-157-times-fewer-weights-stayed-at-9975",
+        "author": "Vladimir Beskorovainyi",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 04:48:15 +0000",
+        "description": "Deep learning is training neural networks with many layers that find their own features in raw data. I tested three models on pictures of a moving shape. Two...",
+        "keywords": "network, learning, deep, weights, shape, one, layers, data",
+        "generated": "2026-12-21T04:54:33.423965",
+        "file": "what-is-deep-learning-i-moved-a-shape-across-the-picture-and-a-network-with-157-times-fewer-weights-stayed-at-9975.md"
     },
     {
         "title": "Have you ever restored a backup of your AI-built app",
@@ -111726,6 +111902,17 @@
         "file": "the-man-who-fought-als-with-his-mind-brain-computer-interface-breakthrough.md"
     },
     {
+        "title": "Anthropic designed Rattle to prevent ML research",
+        "slug": "anthropic-designed-rattle-to-prevent-ml-research",
+        "author": "emrah",
+        "source": "hackernews",
+        "published": "Mon, 21 Dec 2026 03:09:08 +0000",
+        "description": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 98 # Comments: 31",
+        "keywords": "url, https, com, comments, anthropic, designed, rattle, prevent",
+        "generated": "2026-12-21T04:54:33.421625",
+        "file": "anthropic-designed-rattle-to-prevent-ml-research.md"
+    },
+    {
         "title": "Let the Loop Iterate: Restarting Only Pays If You Know What to Throw Away",
         "slug": "let-the-loop-iterate-restarting-only-pays-if-you-know-what-to-throw-away",
         "author": "JaviMaligno",
@@ -119886,6 +120073,17 @@
         "keywords": "what, love, django, url, https, com, comments, article",
         "generated": "2026-08-06T08:45:23.992825",
         "file": "what-i-love-about-django.md"
+    },
+    {
+        "title": "How to handle cold email replies with AI without hallucinating pricing or links",
+        "slug": "how-to-handle-cold-email-replies-with-ai-without-hallucinating-pricing-or-links",
+        "author": "Carl Grant",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 04:48:50 +0000",
+        "description": "Cold‑email outreach is a numbers game, but a single fabricated price or broken link can ruin credibility and expose you to legal risk. The good news is that ...",
+        "keywords": "pricing, opengtm, prompt, source, link, you, fact, data",
+        "generated": "2026-12-21T04:54:33.423305",
+        "file": "how-to-handle-cold-email-replies-with-ai-without-hallucinating-pricing-or-links.md"
     },
     {
         "title": "Hello DEV! 👋 — A New Developer Finding My Way",
@@ -131783,6 +131981,17 @@
         "file": "dillo-directory-directory-of-useful-sites-that-work-reasonably-well-on-dillo.md"
     },
     {
+        "title": "Your Tests Are Green. Your Software Can Still Be Wrong.",
+        "slug": "your-tests-are-green-your-software-can-still-be-wrong",
+        "author": "Eduard",
+        "source": "devto_webdev",
+        "published": "Mon, 21 Dec 2026 04:52:30 +0000",
+        "description": "The green checks are real. So is the problem they didn't check for. Your Tests Are Green. Your Software Can Still Be Wrong. Imagine this: Your pull request i...",
+        "keywords": "test, not, tests, can, your, code, green, what",
+        "generated": "2026-12-21T04:54:33.425432",
+        "file": "your-tests-are-green-your-software-can-still-be-wrong.md"
+    },
+    {
         "title": "Samsung Securities: Hackers Got Into a Website Feedback Form and Took 8,241 Customers' ID Files. Where Do the Files Your Customers Upload End Up?",
         "slug": "samsung-securities-hackers-got-into-a-website-feedback-form-and-took-8241-customers-id-files-where-do-the-files-your-customers-upload-end-up",
         "author": "HackerMe",
@@ -134498,6 +134707,17 @@
         "keywords": "why, american, ambulance, rides, url, https, comments, expensive",
         "generated": "2026-07-10T09:45:24.780073",
         "file": "why-american-ambulance-rides-are-so-expensive.md"
+    },
+    {
+        "title": "Best smart ring without a subscription in 2027: can you distinguish two nights with the same score?",
+        "slug": "best-smart-ring-without-a-subscription-in-2027-can-you-distinguish-two-nights-with-the-same-score",
+        "author": "Kevin Chen",
+        "source": "devto_python",
+        "published": "Mon, 21 Dec 2026 04:51:35 +0000",
+        "description": "Updated: 2026-12-21 TL;DR — Shortlist RingConn Gen 2 Air for a dedicated ring. Keep an existing Oura if the daily scores already answer your question. For a ...",
+        "keywords": "can, same, start, only, two, time, one, midnight",
+        "generated": "2026-12-21T04:54:33.422651",
+        "file": "best-smart-ring-without-a-subscription-in-2027-can-you-distinguish-two-nights-with-the-same-score.md"
     },
     {
         "title": "Five things to know before you build on the USAJOBS Search API",
