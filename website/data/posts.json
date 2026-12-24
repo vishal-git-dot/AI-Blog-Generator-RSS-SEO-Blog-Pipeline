@@ -2792,6 +2792,17 @@
         "file": "seedance-prompt-failures-whats-actually-causing-the-jitter-deformation-and-wrong-references.md"
     },
     {
+        "title": "5 Free PDF Tools Every Benta Maker Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-benta-maker-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Thu, 24 Dec 2026 05:32:11 +0000",
+        "description": "A benta maker's day runs on paperwork as much as on bending bamboo and fitting resonators — the benta is a traditional Jamaican stick zither of African origi...",
+        "keywords": "pdf, one, pages, benta, free, string, gourd, stick",
+        "generated": "2026-12-24T05:37:25.847136",
+        "file": "5-free-pdf-tools-every-benta-maker-needs-no-signup-no-uploads.md"
+    },
+    {
         "title": "Pytalon Assistant Success, A New Era for Non-AI Assistants",
         "slug": "pytalon-assistant-success-a-new-era-for-non-ai-assistants",
         "author": "M. Qasim. Farooqi ⛏️",
@@ -10795,6 +10806,17 @@
         "file": "bluesky-protocol-services.md"
     },
     {
+        "title": "Ways an AI coding agent can delete your files on Windows (and how to stop it)",
+        "slug": "ways-an-ai-coding-agent-can-delete-your-files-on-windows-and-how-to-stop-it",
+        "author": "JPwork",
+        "source": "devto_ai",
+        "published": "Thu, 24 Dec 2026 05:36:19 +0000",
+        "description": "AI coding agents run shell commands for you. On Windows, a shell command that looks harmless can reach far outside your project. This post collects the ways ...",
+        "keywords": "claude, your, files, folder, can, you, project, hook",
+        "generated": "2026-12-24T05:37:25.848266",
+        "file": "ways-an-ai-coding-agent-can-delete-your-files-on-windows-and-how-to-stop-it.md"
+    },
+    {
         "title": "Carmakers Have a New Idea to Boost EV Range: Add a Gas Engine",
         "slug": "carmakers-have-a-new-idea-to-boost-ev-range-add-a-gas-engine",
         "author": "bookofjoe",
@@ -13983,6 +14005,17 @@
         "keywords": "token, redis, api, cookie, refresh, you, client, httponly",
         "generated": "2026-07-08T08:37:13.651424",
         "file": "stop-storing-jwts-in-localstorage-a-production-grade-auth-architecture-with-express-redis.md"
+    },
+    {
+        "title": "Xoay Proxy dân cư VN bằng Python/Node | BachHoaProxy",
+        "slug": "xoay-proxy-dn-c-vn-bng-pythonnode-bachhoaproxy",
+        "author": "Tấn Đạt",
+        "source": "devto_python",
+        "published": "Thu, 24 Dec 2026 05:27:06 +0000",
+        "description": "Khi viết crawler, tool giám sát giá hoặc chạy automation trên Playwright/Puppeteer, 3 lỗi gặp nhiều nhất khi đi qua proxy là: Dính HTTP 403 / 429 / Cloudflar...",
+        "keywords": "proxy, api, khi, data, isp, ttc, lease, const",
+        "generated": "2026-12-24T05:37:25.844035",
+        "file": "xoay-proxy-dn-c-vn-bng-pythonnode-bachhoaproxy.md"
     },
     {
         "title": "Inheritance... (OOP)D-3 [inheritance, Types of inheritance, Method overriding]",
@@ -21794,6 +21827,17 @@
         "keywords": "url, https, comments, fatal, flaw, article, www, themarshallproject",
         "generated": "2026-10-16T20:47:14.403421",
         "file": "the-fatal-flaw-of-911.md"
+    },
+    {
+        "title": "XRechnung in the browser, part 9: date formats, impossible dates, and the periods that pass XSD and still bounce",
+        "slug": "xrechnung-in-the-browser-part-9-date-formats-impossible-dates-and-the-periods-that-pass-xsd-and-still-bounce",
+        "author": "Ongyeol Lab",
+        "source": "devto_webdev",
+        "published": "Thu, 24 Dec 2026 05:32:34 +0000",
+        "description": "A German e-invoice can have every amount right and still be bounced by a date. Not by a wrong amount or a missing field: by the way a date is written , or by...",
+        "keywords": "date, ubl, pass, not, period, cii, var, actual",
+        "generated": "2026-12-24T05:37:25.846787",
+        "file": "xrechnung-in-the-browser-part-9-date-formats-impossible-dates-and-the-periods-that-pass-xsd-and-still-bounce.md"
     },
     {
         "title": "Your Hashed User IDs Are Still Personal Data Under GDPR",
@@ -32906,6 +32950,17 @@
         "file": "beginner-python-project-dice-rolling-game.md"
     },
     {
+        "title": "React onClick Not Working: Does Nothing or Fires Before You Click",
+        "slug": "react-onclick-not-working-does-nothing-or-fires-before-you-click",
+        "author": "Aditya",
+        "source": "devto_webdev",
+        "published": "Thu, 24 Dec 2026 05:31:48 +0000",
+        "description": "You load a feedback form and it already says Thanks for your rating: 0. Nobody clicked Submit, and there is no Submit button on the page to click. Or the b...",
+        "keywords": "onclick, button, click, function, handlesubmit, react, does, false",
+        "generated": "2026-12-24T05:37:25.847501",
+        "file": "react-onclick-not-working-does-nothing-or-fires-before-you-click.md"
+    },
+    {
         "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
         "slug": "holy-shit-holy-shit-holy-shit-holy-shit-the-magnitude-of-whats-now-happening",
         "author": "Kotlopou",
@@ -33014,6 +33069,17 @@
         "keywords": "url, https, comments, science, open, software, article, jepedersen",
         "generated": "2026-09-19T04:04:08.800257",
         "file": "science-is-open-software.md"
+    },
+    {
+        "title": "Python CRM: Run Horilla CRM Locally and Automate It with Its REST API",
+        "slug": "python-crm-run-horilla-crm-locally-and-automate-it-with-its-rest-api",
+        "author": "Nihana Sherin",
+        "source": "devto_python",
+        "published": "Thu, 24 Dec 2026 05:26:22 +0000",
+        "description": "A Python CRM is attractive for one practical reason: you can run it on your laptop, read its code and script against it with the same language you already us...",
+        "keywords": "leads, api, crm, you, python, horilla, lead, token",
+        "generated": "2026-12-24T05:37:25.844476",
+        "file": "python-crm-run-horilla-crm-locally-and-automate-it-with-its-rest-api.md"
     },
     {
         "title": "How I built a debugging tool, and the agent, using it, immediately found bugs in it",
@@ -37084,6 +37150,17 @@
         "keywords": "code, security, agentverify, tests, run, not, check, file",
         "generated": "2026-09-02T03:54:59.712234",
         "file": "an-ai-agent-almost-made-me-run-rm-rf-so-i-built-a-verifier-for-ai-code-published-false.md"
+    },
+    {
+        "title": "No chat opens until both people say yes. That one rule shaped our whole app.",
+        "slug": "no-chat-opens-until-both-people-say-yes-that-one-rule-shaped-our-whole-app",
+        "author": "W'supMate",
+        "source": "devto_webdev",
+        "published": "Thu, 24 Dec 2026 05:31:29 +0000",
+        "description": "Most social apps start with a profile. You look at photos, read a bio, and decide if a person looks interesting. Then a chat opens and both people have to in...",
+        "keywords": "people, both, intent, chat, yes, app, person, have",
+        "generated": "2026-12-24T05:37:25.847721",
+        "file": "no-chat-opens-until-both-people-say-yes-that-one-rule-shaped-our-whole-app.md"
     },
     {
         "title": "HeyGen ElevenLabs AI Avatar Automation Workflow: Full n8n Build + Monetisation Guide",
@@ -50833,6 +50910,17 @@
         "keywords": "exam, pcad, you, false, str, amount, con, text",
         "generated": "2026-10-15T04:04:26.697764",
         "file": "pcad-31-02-in-code-validation-checks-and-safe-sqlite3-queries-behind-30-of-the-48-items.md"
+    },
+    {
+        "title": "How to Handle Retries, Timeouts, and Rate Limits for LLM API Calls in Python",
+        "slug": "how-to-handle-retries-timeouts-and-rate-limits-for-llm-api-calls-in-python",
+        "author": "Aemythh",
+        "source": "devto_python",
+        "published": "Thu, 24 Dec 2026 05:30:28 +0000",
+        "description": "In my previous tutorial on building an AI support-ticket triage script , we enforced strict JSON outputs with Pydantic. That solves one half of making LLM ca...",
+        "keywords": "openai, retry, logging, import, exc, attempt, retries, api",
+        "generated": "2026-12-24T05:37:25.842962",
+        "file": "how-to-handle-retries-timeouts-and-rate-limits-for-llm-api-calls-in-python.md"
     },
     {
         "title": "Architecting High-Throughput LLM Pipelines: Resolving Memory Drift, GIL Contention, and Async Bottlenecks in Production",
@@ -72085,6 +72173,17 @@
         "file": "open-source-privacy-tools-complete-list-2026.md"
     },
     {
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "slug": "opus-56-passes-opus-55-as-most-condescending-model",
+        "author": "seizethecheese",
+        "source": "hackernews",
+        "published": "Wed, 23 Dec 2026 23:53:32 +0000",
+        "description": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 346 # Comments: 188",
+        "keywords": "opus, most, condescending, url, https, com, comments, passes",
+        "generated": "2026-12-24T05:37:25.842593",
+        "file": "opus-56-passes-opus-55-as-most-condescending-model.md"
+    },
+    {
         "title": "Post-Millennium Problems",
         "slug": "post-millennium-problems",
         "author": "u1hcw9nx",
@@ -79928,6 +80027,17 @@
         "file": "otp-pricing-explained-what-whatsapp-telegram-and-email-verification-really-cost.md"
     },
     {
+        "title": "Reddit API shutdown 2027: key dates and what to do now",
+        "slug": "reddit-api-shutdown-2027-key-dates-and-what-to-do-now",
+        "author": "Shantanu Jain",
+        "source": "devto_python",
+        "published": "Thu, 24 Dec 2026 05:30:05 +0000",
+        "description": "Reddit is closing public access to its Data API. The next cutoff is January 12, 2027, and the remaining public access is due to end in March 2027. If you hav...",
+        "keywords": "reddit, you, comments, api, scraper, what, access, can",
+        "generated": "2026-12-24T05:37:25.843237",
+        "file": "reddit-api-shutdown-2027-key-dates-and-what-to-do-now.md"
+    },
+    {
         "title": "10 Best Platforms to Buy TikTok Account Old & New in the ...",
         "slug": "10-best-platforms-to-buy-tiktok-account-old-new-in-the",
         "author": "cherylpembert",
@@ -80333,6 +80443,17 @@
         "keywords": "biznode, https, biz, bizchannel, decentralized, marketplace, dzit, pro",
         "generated": "2026-09-28T13:27:07.933261",
         "file": "biznode-pro-bizchannel-decentralized-ad-marketplace-advertise-across-a-network-of-bot-operators.md"
+    },
+    {
+        "title": "Three time bugs every booking app ships (and how to avoid them)",
+        "slug": "three-time-bugs-every-booking-app-ships-and-how-to-avoid-them",
+        "author": "Fexxo",
+        "source": "devto_webdev",
+        "published": "Thu, 24 Dec 2026 05:32:55 +0000",
+        "description": "We build Fexxo, a booking system for barbershops, salons and pet shops in Brazil. In this kind of software, three small decisions about time matter more than...",
+        "keywords": "booking, you, time, slot, start, end, day, one",
+        "generated": "2026-12-24T05:37:25.844701",
+        "file": "three-time-bugs-every-booking-app-ships-and-how-to-avoid-them.md"
     },
     {
         "title": "Privacy-Signals + Third-Party Embed-Inventory APIs for AI Agents (x402, $0.0005 USDC/call)",
@@ -84500,6 +84621,17 @@
         "keywords": "crm, you, one, software, deals, pipeline, customer, every",
         "generated": "2026-09-04T20:35:59.565529",
         "file": "what-is-crm-software-a-guide-for-growing-businesses.md"
+    },
+    {
+        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "slug": "neon-vs-opus-we-measured-what-benchmarks-cant-tell-you",
+        "author": "gmays",
+        "source": "hackernews",
+        "published": "Wed, 23 Dec 2026 23:51:07 +0000",
+        "description": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 211 # Comments: 67",
+        "keywords": "neon, opus, url, https, comments, measured, what, benchmarks",
+        "generated": "2026-12-24T05:37:25.842657",
+        "file": "neon-vs-opus-we-measured-what-benchmarks-cant-tell-you.md"
     },
     {
         "title": "25 000 фейков и 28,8 млн запросов - так Alibaba выкачивала Claude",
@@ -94852,6 +94984,17 @@
         "file": "your-fetch-failed-your-code-wrote-an-empty-array-and-now-your-tests-assert-a-lie.md"
     },
     {
+        "title": "Intercom Pricing Breakdown: Calculate Your Real Cost With Python",
+        "slug": "intercom-pricing-breakdown-calculate-your-real-cost-with-python",
+        "author": "Rahul Netkar",
+        "source": "devto_python",
+        "published": "Thu, 24 Dec 2026 05:27:23 +0000",
+        "description": "Intercom pricing has two parts: you pay for seats, and you pay $0.99 each time their AI agent (Fin) closes a conversation. The first part you can do in your ...",
+        "keywords": "fin, seats, per, you, intercom, your, month, outcomes",
+        "generated": "2026-12-24T05:37:25.843682",
+        "file": "intercom-pricing-breakdown-calculate-your-real-cost-with-python.md"
+    },
+    {
         "title": "LinkedIn, Monster take down over 1000 fake job postings after CBC investigation",
         "slug": "linkedin-monster-take-down-over-1000-fake-job-postings-after-cbc-investigation",
         "author": "gnabgib",
@@ -103109,6 +103252,17 @@
         "keywords": "url, https, com, comments, incident, actions, pull, requests",
         "generated": "2026-10-12T14:59:14.186968",
         "file": "incident-with-actions-pull-requests-and-issues.md"
+    },
+    {
+        "title": "Connecting Your AI Coding Agent to a Live MCP 2025-03-26 & Zero-Markup BYOK Gateway (Deplun.AI)",
+        "slug": "connecting-your-ai-coding-agent-to-a-live-mcp-2025-03-26-zero-markup-byok-gateway-deplunai",
+        "author": "DeplunAI",
+        "source": "devto_ai",
+        "published": "Thu, 24 Dec 2026 05:35:35 +0000",
+        "description": "TL;DR : Deplun.AI ( https://deplun.com ) exposes a production Streamable HTTP MCP 2025-03-26 endpoint ( https://deplun.com/mcp ) with 9 executable tools and ...",
+        "keywords": "deplun, agent, mcp, com, https, api, json, tools",
+        "generated": "2026-12-24T05:37:25.848946",
+        "file": "connecting-your-ai-coding-agent-to-a-live-mcp-2025-03-26-zero-markup-byok-gateway-deplunai.md"
     },
     {
         "title": "RSS Feeds for Last.fm",
@@ -113088,6 +113242,17 @@
         "file": "we-killed-the-900ms-silence-timer-and-made-the-phone-stack-agent-first.md"
     },
     {
+        "title": "A sonnet for another machine",
+        "slug": "a-sonnet-for-another-machine",
+        "author": "frabjoused",
+        "source": "hackernews",
+        "published": "Thu, 24 Dec 2026 02:13:48 +0000",
+        "description": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 254 # Comments: 244",
+        "keywords": "url, https, com, comments, sonnet, another, machine, article",
+        "generated": "2026-12-24T05:37:25.842186",
+        "file": "a-sonnet-for-another-machine.md"
+    },
+    {
         "title": "I built a two-way AI voice interview simulator for developers",
         "slug": "i-built-a-two-way-ai-voice-interview-simulator-for-developers",
         "author": "D J",
@@ -121382,6 +121547,17 @@
         "file": "a-local-ai-agent-whose-citations-cannot-be-invented.md"
     },
     {
+        "title": "My AI agent found an 83% speedup. The lab said no.",
+        "slug": "my-ai-agent-found-an-83-speedup-the-lab-said-no",
+        "author": "Timothy Wayne Gregg",
+        "source": "devto_ai",
+        "published": "Thu, 24 Dec 2026 05:34:19 +0000",
+        "description": "This is a submission for the OpenClaw Challenge: Round 2 . Tonight my AI agent found a change that beat the original in 16 out of 16 head-to-head runs. The l...",
+        "keywords": "agent, openshell, openclaw, one, lab, allowed, real, policy",
+        "generated": "2026-12-24T05:37:25.849481",
+        "file": "my-ai-agent-found-an-83-speedup-the-lab-said-no.md"
+    },
+    {
         "title": "Herdr has released native app",
         "slug": "herdr-has-released-native-app",
         "author": "cherioo",
@@ -125593,6 +125769,17 @@
         "keywords": "batch, err, image, product, catalog, json, nil, discovery",
         "generated": "2026-08-16T01:41:13.472069",
         "file": "batch-product-images-from-titles-and-descriptions-async-catalog-jobs-in-2026.md"
+    },
+    {
+        "title": "Agentic AI in Fantasy Sports: Should an App Manage Your Lineup for You?",
+        "slug": "agentic-ai-in-fantasy-sports-should-an-app-manage-your-lineup-for-you",
+        "author": "We AppIt Right",
+        "source": "devto_ai",
+        "published": "Thu, 24 Dec 2026 05:36:01 +0000",
+        "description": "AI Overview Agentic AI can monitor player news, suggest swaps and, with permission, change lineups. Users should set limits, approve risky moves and be able ...",
+        "keywords": "app, fantasy, sports, before, should, can, your, lineup",
+        "generated": "2026-12-24T05:37:25.848683",
+        "file": "agentic-ai-in-fantasy-sports-should-an-app-manage-your-lineup-for-you.md"
     },
     {
         "title": "cURL to Code: Convert API Requests to Python, JavaScript, Go & PHP Without Leaking Secrets",
@@ -135158,6 +135345,17 @@
         "file": "same-use-case-live-or-half-price-put-the-llm-batch-api-behind-a-port.md"
     },
     {
+        "title": "OpenAI Voyager & GPT-Ada: Why You Can't Buy Access Yet",
+        "slug": "openai-voyager-gpt-ada-why-you-cant-buy-access-yet",
+        "author": "Dev Cheat Code",
+        "source": "devto_ai",
+        "published": "Thu, 24 Dec 2026 05:34:58 +0000",
+        "description": "OpenAI just announced GPT-Ada through its new Voyager program — and even paying for ChatGPT Plus, Pro, or API credits won't unlock it. Watch the 38-second br...",
+        "keywords": "openai, voyager, gpt, ada, watch, why, you, can",
+        "generated": "2026-12-24T05:37:25.849042",
+        "file": "openai-voyager-gpt-ada-why-you-cant-buy-access-yet.md"
+    },
+    {
         "title": "Anthropic Claude Riemann Hypothesis Claim Highlights the Need for Verifiable AI Math Research",
         "slug": "anthropic-claude-riemann-hypothesis-claim-highlights-the-need-for-verifiable-ai-math-research",
         "author": "Ali Farhat",
@@ -137631,6 +137829,17 @@
         "keywords": "iphone, air, url, https, com, comments, have, thoughts",
         "generated": "2026-07-30T08:36:12.112691",
         "file": "i-have-thoughts-on-the-iphone-air.md"
+    },
+    {
+        "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+        "slug": "warn-hn-vultr-server-down-for-3-days-support-unreachable",
+        "author": "nojs",
+        "source": "hackernews",
+        "published": "Thu, 24 Dec 2026 01:38:28 +0000",
+        "description": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets an...",
+        "keywords": "vultr, days, down, support, our, production, servers, tickets",
+        "generated": "2026-12-24T05:37:25.842428",
+        "file": "warn-hn-vultr-server-down-for-3-days-support-unreachable.md"
     },
     {
         "title": "Jev in 25 Lines of Python",
@@ -141488,6 +141697,17 @@
         "keywords": "private, equity, what, prediction, portfolio, cost, will, firms",
         "generated": "2026-07-06T10:49:20.346088",
         "file": "private-equity-ceo-predicts-ai-will-reshape-deals.md"
+    },
+    {
+        "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+        "slug": "welcome-to-nissestyrelsen-danish-governmental-agency-for-handling-gnomes",
+        "author": "bryanrasmussen",
+        "source": "hackernews",
+        "published": "Thu, 24 Dec 2026 00:50:46 +0000",
+        "description": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 18 # Comments: 6",
+        "keywords": "nissestyrelsen, url, https, comments, welcome, danish, governmental, agency",
+        "generated": "2026-12-24T05:37:25.842521",
+        "file": "welcome-to-nissestyrelsen-danish-governmental-agency-for-handling-gnomes.md"
     },
     {
         "title": "Show HN: Embed a real Linux terminal on your website",
