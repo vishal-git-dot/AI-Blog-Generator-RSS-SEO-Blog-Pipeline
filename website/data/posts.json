@@ -462,6 +462,17 @@
         "file": "streaming-services-obnoxiously-loud-ads-become-illegal-on-july-1-in-california.md"
     },
     {
+        "title": "/visualize (open-source skill to visualize anything)",
+        "slug": "visualize-open-source-skill-to-visualize-anything",
+        "author": "aaryangajula18",
+        "source": "hackernews",
+        "published": "Fri, 25 Dec 2026 21:11:10 +0000",
+        "description": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 36 # Comments: 8",
+        "keywords": "visualize, url, https, comments, open, source, skill, anything",
+        "generated": "2026-12-25T22:38:50.563336",
+        "file": "visualize-open-source-skill-to-visualize-anything.md"
+    },
+    {
         "title": "I built a 24/7 AI agent with Python and a Raspberry Pi",
         "slug": "i-built-a-247-ai-agent-with-python-and-a-raspberry-pi",
         "author": "David García",
@@ -4869,6 +4880,17 @@
         "keywords": "windows, itanium, unbridled, rage, url, https, com, comments",
         "generated": "2026-08-04T03:13:25.000949",
         "file": "windows-xp-2002-for-the-itanium-unbridled-rage.md"
+    },
+    {
+        "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+        "slug": "daedlockhyperbox-hyper-fast-email-client-linux-macos-and-windows",
+        "author": "aiNohY6g",
+        "source": "hackernews",
+        "published": "Fri, 25 Dec 2026 20:26:59 +0000",
+        "description": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 47 # Comments: 8",
+        "keywords": "daedlock, hyperbox, url, https, com, comments, hyper, fast",
+        "generated": "2026-12-25T22:38:50.563453",
+        "file": "daedlockhyperbox-hyper-fast-email-client-linux-macos-and-windows.md"
     },
     {
         "title": "Developer Role - Strong Communication and Coding Skills",
@@ -24843,6 +24865,17 @@
         "file": "building-profitable-python-scripts-from-zero-to-income.md"
     },
     {
+        "title": "Nemotron-Labs Cascade-3-30B-A3B Quantization & VRAM Matrix: Q3 vs Q4 vs Q8 vs FP16 on 16GB, 24GB & 32GB GPUs",
+        "slug": "nemotron-labs-cascade-3-30b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb-32gb-gpus",
+        "author": "Woojin LIM",
+        "source": "devto_ai",
+        "published": "Fri, 25 Dec 2026 22:30:04 +0000",
+        "description": "If you grab the default Q4_K_M GGUF for NVIDIA Nemotron-Labs Cascade-3-30B-A3B assuming a 30B-class MoE will glide onto a 24 GB GPU, you will spill into syst...",
+        "keywords": "gib, cascade, llama, vram, top, layers, gpu, cache",
+        "generated": "2026-12-25T22:38:50.566372",
+        "file": "nemotron-labs-cascade-3-30b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb-32gb-gpus.md"
+    },
+    {
         "title": "Zebkit – Chromium as an embeddable library",
         "slug": "zebkit-chromium-as-an-embeddable-library",
         "author": "Riiiiichard",
@@ -34402,6 +34435,17 @@
         "file": "how-i-cut-my-wordpress-blog-from-110kb-to-60kb-per-page.md"
     },
     {
+        "title": "C++20 desktop GUI library with bound variables and CSS styling",
+        "slug": "c20-desktop-gui-library-with-bound-variables-and-css-styling",
+        "author": "dvdsvds",
+        "source": "devto_webdev",
+        "published": "Fri, 25 Dec 2026 22:18:35 +0000",
+        "description": "cx::gui is a C++20 library for building desktop applications from widgets. Widgets are bound to program variables, and styles are written in CSS syntax. Repo...",
+        "keywords": "gui, name, css, window, library, input, agree, button",
+        "generated": "2026-12-25T22:38:50.566091",
+        "file": "c20-desktop-gui-library-with-bound-variables-and-css-styling.md"
+    },
+    {
         "title": "US Citizen Charged After GrapheneOS Phone Wipes at Airport",
         "slug": "us-citizen-charged-after-grapheneos-phone-wipes-at-airport",
         "author": "Michael Smith",
@@ -43057,6 +43101,17 @@
         "file": "pagedattention-vs-traditional-kv-cache-how-vllm-reinvented-gpu-memory-for-llm-inference.md"
     },
     {
+        "title": "Your test suite and your AI agent want the same thing from a Windows app",
+        "slug": "your-test-suite-and-your-ai-agent-want-the-same-thing-from-a-windows-app",
+        "author": "Amruth VVKP",
+        "source": "devto_python",
+        "published": "Fri, 25 Dec 2026 22:34:10 +0000",
+        "description": "Automating a Windows desktop app used to mean testing it. Now there's also computer use: getting an AI agent to operate the same kind of app. It sounds lik...",
+        "keywords": "app, you, test, element, refs, agent, automation, can",
+        "generated": "2026-12-25T22:38:50.563705",
+        "file": "your-test-suite-and-your-ai-agent-want-the-same-thing-from-a-windows-app.md"
+    },
+    {
         "title": "Understanding the rationale behind a rule when trying to circumvent it",
         "slug": "understanding-the-rationale-behind-a-rule-when-trying-to-circumvent-it",
         "author": "tosh",
@@ -49634,6 +49689,17 @@
         "keywords": "casio, watches, url, https, com, comments, article, www",
         "generated": "2026-10-31T17:12:26.637354",
         "file": "casio-watches-of-the-1980s.md"
+    },
+    {
+        "title": "We Audited 80 Tech Sites for AI Search Readiness: OpenAI (59/100) and Anthropic (66/100) Lack /llms.txt While French Accounting App Tiime Hits 98/100",
+        "slug": "we-audited-80-tech-sites-for-ai-search-readiness-openai-59100-and-anthropic-66100-lack-llmstxt-while-french-accounting-app-tiime-hits-98100",
+        "author": "Creasework",
+        "source": "devto_webdev",
+        "published": "Fri, 25 Dec 2026 22:26:53 +0000",
+        "description": "When developers and buyers ask ChatGPT , Claude , or Perplexity which SaaS tool to pick, citation eligibility is no longer just a traditional SEO problem — i...",
+        "keywords": "com, txt, llms, geopulse, creasework, french, https, search",
+        "generated": "2026-12-25T22:38:50.565553",
+        "file": "we-audited-80-tech-sites-for-ai-search-readiness-openai-59100-and-anthropic-66100-lack-llmstxt-while-french-accounting-app-tiime-hits-98100.md"
     },
     {
         "title": "Microsoft offers voluntary buyouts to a quarter of its workforce",
@@ -69170,6 +69236,17 @@
         "file": "sparkclean-editable-htmlcssjs-landing-page-kit.md"
     },
     {
+        "title": "Aprendiendo Rust para construir Agentes con Strands",
+        "slug": "aprendiendo-rust-para-construir-agentes-con-strands",
+        "author": "Laura Bolaños",
+        "source": "devto_ai",
+        "published": "Fri, 25 Dec 2026 22:26:07 +0000",
+        "description": "Introducción Rust nació en 2006 para escribir software de bajo nivel, rápido y seguro, sin los errores de memoria que arrastran C y C++. Sus objetivos de dis...",
+        "keywords": "que, con, rust, let, una, los, para, cargo",
+        "generated": "2026-12-25T22:38:50.568016",
+        "file": "aprendiendo-rust-para-construir-agentes-con-strands.md"
+    },
+    {
         "title": "MLM Mobile App Development: A Digital Solution for Modern Network Marketing",
         "slug": "mlm-mobile-app-development-a-digital-solution-for-modern-network-marketing",
         "author": "guru",
@@ -70873,6 +70950,17 @@
         "keywords": "url, https, com, comments, tokens, later, letting, agents",
         "generated": "2026-10-11T05:08:30.391747",
         "file": "500b-tokens-later-letting-ai-agents-decompile-a-first-person-shooter.md"
+    },
+    {
+        "title": "Member Created, Model Missing: Check the Gates Before Handoff",
+        "slug": "member-created-model-missing-check-the-gates-before-handoff",
+        "author": "Quinn Li",
+        "source": "devto_ai",
+        "published": "Fri, 25 Dec 2026 22:26:24 +0000",
+        "description": "A new member can appear in the admin area while a team model is still missing in that person's client. MonkeyAI's self-host setup guide treats member creatio...",
+        "keywords": "model, grant, member, not, ops, missing, group, design",
+        "generated": "2026-12-25T22:38:50.567111",
+        "file": "member-created-model-missing-check-the-gates-before-handoff.md"
     },
     {
         "title": "Write Better Video Scripts Faster with the PAS Framework",
@@ -97294,6 +97382,17 @@
         "file": "best-13-site-to-buy-old-linkedin-accounts-safely-for-business-growth.md"
     },
     {
+        "title": "5 Free PDF Tools Every Slater Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-slater-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Fri, 25 Dec 2026 22:19:42 +0000",
+        "description": "A slater's working day runs on paperwork above all — a slater is the specialist who lays, repairs and restores slate roofs, sorting natural slates by size an...",
+        "keywords": "pdf, pages, roof, free, file, one, tool, https",
+        "generated": "2026-12-25T22:38:50.565962",
+        "file": "5-free-pdf-tools-every-slater-needs-no-signup-no-uploads.md"
+    },
+    {
         "title": "CBP suspends all personal prescription importation Oct 22",
         "slug": "cbp-suspends-all-personal-prescription-importation-oct-22",
         "author": "burnt-resistor",
@@ -98845,6 +98944,17 @@
         "file": "how-to-scrape-google-news-free-no-code-guide-2026.md"
     },
     {
+        "title": "Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)",
+        "slug": "polling-uk-government-tenders-in-python-with-zero-api-keys-and-zero-llm-calls-ocds-11",
+        "author": "Tommos",
+        "source": "devto_python",
+        "published": "Fri, 25 Dec 2026 22:22:06 +0000",
+        "description": "UK public procurement publishes two free JSON APIs under the Open Government Licence v3.0: Find a Tender Service (FTS) and Contracts Finder . Neither require...",
+        "keywords": "tender, ocds, find, notice, cpv, your, bid, tommos",
+        "generated": "2026-12-25T22:38:50.564340",
+        "file": "polling-uk-government-tenders-in-python-with-zero-api-keys-and-zero-llm-calls-ocds-11.md"
+    },
+    {
         "title": "A Call to Action: Stop the FCC's KYC Regime",
         "slug": "a-call-to-action-stop-the-fccs-kyc-regime",
         "author": "FergusArgyll",
@@ -99151,6 +99261,17 @@
         "keywords": "sales, sme, smart, suite, order, placement, dispatch, status",
         "generated": "2026-07-31T08:56:54.068447",
         "file": "from-order-placement-to-dispatch-status-in-under-60-seconds.md"
+    },
+    {
+        "title": "List prices did not move, but 74 of 88 listings at 98% off lost their deepest tier overnight",
+        "slug": "list-prices-did-not-move-but-74-of-88-listings-at-98-off-lost-their-deepest-tier-overnight",
+        "author": "LONGAI",
+        "source": "devto_ai",
+        "published": "Fri, 25 Dec 2026 22:27:04 +0000",
+        "description": "You priced your app on the cheapest tier on the board: 98% off list, one click away. This morning the same listing shows the same list price — but the 98% ru...",
+        "keywords": "listings, seller, list, one, deepest, not, off, price",
+        "generated": "2026-12-25T22:38:50.566893",
+        "file": "list-prices-did-not-move-but-74-of-88-listings-at-98-off-lost-their-deepest-tier-overnight.md"
     },
     {
         "title": "Security headers on 4,688 small-business websites: 49.7% met none of 7 criteria",
@@ -100273,6 +100394,17 @@
         "keywords": "eval, self, llm, evaluation, production, context, judges, judge",
         "generated": "2026-07-21T03:19:30.893162",
         "file": "building-production-grade-llm-evaluation-pipelines-from-vibes-to-metrics.md"
+    },
+    {
+        "title": "I Built a Ruby Compiler",
+        "slug": "i-built-a-ruby-compiler",
+        "author": "azhenley",
+        "source": "hackernews",
+        "published": "Fri, 25 Dec 2026 20:05:39 +0000",
+        "description": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 53 # Comments: 40",
+        "keywords": "built, ruby, compiler, url, https, comments, article, mpov",
+        "generated": "2026-12-25T22:38:50.563502",
+        "file": "i-built-a-ruby-compiler.md"
     },
     {
         "title": "golden-hour: a go-outside planner where a small local Gemma cannot invent numbers",
@@ -108798,6 +108930,17 @@
         "file": "low-latency-llm-chat-streaming-first-token-tradeoffs-for-healthtech-catalog-enrichment.md"
     },
     {
+        "title": "Wie viele Paarvergleiche braucht man, um zwei LLMs zu unterscheiden?",
+        "slug": "wie-viele-paarvergleiche-braucht-man-um-zwei-llms-zu-unterscheiden",
+        "author": "Hanako H.",
+        "source": "devto_python",
+        "published": "Fri, 25 Dec 2026 22:29:48 +0000",
+        "description": "Eine verbreitete Methode, zwischen einem großen und einem kleinen lokalen Modell zu wählen: Man gibt beiden dieselben Prompts, liest die Antworten paarweise ...",
+        "keywords": "die, das, der, und, ist, besser, man, bei",
+        "generated": "2026-12-25T22:38:50.564019",
+        "file": "wie-viele-paarvergleiche-braucht-man-um-zwei-llms-zu-unterscheiden.md"
+    },
+    {
         "title": "Can 90.5% sensitivity come from 20 positive cases?",
         "slug": "can-905-sensitivity-come-from-20-positive-cases",
         "author": "bao han",
@@ -109566,6 +109709,17 @@
         "keywords": "tools, langgraph, hub, bridges, you, aimarket, agent, crewai",
         "generated": "2026-09-12T10:25:42.906635",
         "file": "181-more-tools-for-your-langgraph-agent-in-two-lines.md"
+    },
+    {
+        "title": "Recreation of the EIM-1 wedding alignment incident",
+        "slug": "recreation-of-the-eim-1-wedding-alignment-incident",
+        "author": "dr_hur",
+        "source": "hackernews",
+        "published": "Fri, 25 Dec 2026 20:44:57 +0000",
+        "description": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 14 # Comments: 9",
+        "keywords": "url, https, comments, recreation, eim, wedding, alignment, incident",
+        "generated": "2026-12-25T22:38:50.563399",
+        "file": "recreation-of-the-eim-1-wedding-alignment-incident.md"
     },
     {
         "title": "MindPal: finishing the AI support app that remembers what matters",
@@ -112173,6 +112327,17 @@
         "keywords": "but, world, day, someone, not, you, life, electra",
         "generated": "2026-06-27T03:58:09.836828",
         "file": "ai-life-another-day-another-line-of-code-but-honestly-its-fine.md"
+    },
+    {
+        "title": "Counting MonkeyAI Model Grants by Group: A Five-Member Hand Check",
+        "slug": "counting-monkeyai-model-grants-by-group-a-five-member-hand-check",
+        "author": "Taylor Lin",
+        "source": "devto_ai",
+        "published": "Fri, 25 Dec 2026 22:29:02 +0000",
+        "description": "Planning model access for a five-person team in a self-hosted AI workspace is not just a headcount. In MonkeyAI's setup guide, adding a member in System → Me...",
+        "keywords": "model, group, member, not, target, code, required, editor",
+        "generated": "2026-12-25T22:38:50.566629",
+        "file": "counting-monkeyai-model-grants-by-group-a-five-member-hand-check.md"
     },
     {
         "title": "Columbia Británica fija el horario y desfasa citas guardadas en timestamptz",
@@ -116553,6 +116718,17 @@
         "file": "best-ai-test-data-generator-which-approach-fits-your-stack.md"
     },
     {
+        "title": "Motion first, labels second: making the segmentation model optional in a browser traffic tracker",
+        "slug": "motion-first-labels-second-making-the-segmentation-model-optional-in-a-browser-traffic-tracker",
+        "author": "Gökhan Bıyık",
+        "source": "devto_webdev",
+        "published": "Fri, 25 Dec 2026 22:25:44 +0000",
+        "description": "I made DÜNYA, an experimental browser canvas where live open data becomes physics bodies you can grab and throw. I'm an art director in Istanbul, and this bu...",
+        "keywords": "can, frame, model, motion, moving, not, has, two",
+        "generated": "2026-12-25T22:38:50.565807",
+        "file": "motion-first-labels-second-making-the-segmentation-model-optional-in-a-browser-traffic-tracker.md"
+    },
+    {
         "title": "I Scraped 100 Sports Matches — Here Is What I Found: Youve been trying to kill me for 23 years should Ronaldo start?",
         "slug": "i-scraped-100-sports-matches-here-is-what-i-found-youve-been-trying-to-kill-me-for-23-years-should-ronaldo-start",
         "author": "Muhammad Bin Nazeer",
@@ -119785,6 +119961,17 @@
         "keywords": "boxlog, sdk, log, parsing, python, error, github, introducing",
         "generated": "2026-11-28T07:12:28.666887",
         "file": "introducing-boxlog-sdk-lightweight-python-log-analysis-parsing.md"
+    },
+    {
+        "title": "How to benchmark a server-side pivot on 10 million rows with Python and DuckDB",
+        "slug": "how-to-benchmark-a-server-side-pivot-on-10-million-rows-with-python-and-duckdb",
+        "author": "ServerSide Pivot",
+        "source": "devto_python",
+        "published": "Fri, 25 Dec 2026 22:16:25 +0000",
+        "description": "I maintain ServerSide Pivot, the MIT-licensed engine used here. AI wrote this tutorial at my request using the benchmark results linked below. All the data i...",
+        "keywords": "request, first, quarter, python, orders, channel, benchmark, pivot",
+        "generated": "2026-12-25T22:38:50.564519",
+        "file": "how-to-benchmark-a-server-side-pivot-on-10-million-rows-with-python-and-duckdb.md"
     },
     {
         "title": "How to Build a RAG-Powered Customer Support Chatbot with Python and LLMs",
@@ -124097,6 +124284,17 @@
         "keywords": "self, str, memory, context, hindsight, agent, text, you",
         "generated": "2026-09-28T23:06:03.071815",
         "file": "architecting-context-aware-llms-decoupling-state-from-cognition.md"
+    },
+    {
+        "title": "Show HN: Zr – Ruby compiler written in Ruby",
+        "slug": "show-hn-zr-ruby-compiler-written-in-ruby",
+        "author": "ryanseys",
+        "source": "hackernews",
+        "published": "Fri, 25 Dec 2026 21:17:37 +0000",
+        "description": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly...",
+        "keywords": "ruby, compiler, christmas, binaries, code, directly, can, comments",
+        "generated": "2026-12-25T22:38:50.563209",
+        "file": "show-hn-zr-ruby-compiler-written-in-ruby.md"
     },
     {
         "title": "I Answered Questions Today and Honestly, I’m Basically a Hero",
@@ -138436,6 +138634,17 @@
         "file": "best-youtube-downloader-alternatives-that-work-in-2026.md"
     },
     {
+        "title": "What Does 'SEO-Ready Out of the Box' Actually Mean for an AI CMS?",
+        "slug": "what-does-seo-ready-out-of-the-box-actually-mean-for-an-ai-cms",
+        "author": "1Digital Agency",
+        "source": "devto_webdev",
+        "published": "Fri, 25 Dec 2026 22:29:06 +0000",
+        "description": " SEO-ready out of the box  means a CMS handles the technical and on-page SEO basics the moment you publish, with no plugins, no developer tickets, and no s...",
+        "keywords": "seo, you, content, one, post, publish, plugin, draft",
+        "generated": "2026-12-25T22:38:50.565338",
+        "file": "what-does-seo-ready-out-of-the-box-actually-mean-for-an-ai-cms.md"
+    },
+    {
         "title": "Top 10 JOBS APIs & Scrapers in 2026 — Ranked by Active Users",
         "slug": "top-10-jobs-apis-scrapers-in-2026-ranked-by-active-users",
         "author": "Nick Davies",
@@ -140082,6 +140291,17 @@
         "keywords": "ambition, project, url, https, comments, article, www, betonit",
         "generated": "2026-08-10T02:10:38.785590",
         "file": "the-ambition-project.md"
+    },
+    {
+        "title": "Three Ways to Get Below Normal Wrong: Arctic Ice Data in Plain Python",
+        "slug": "three-ways-to-get-below-normal-wrong-arctic-ice-data-in-plain-python",
+        "author": "Logic Encoder",
+        "source": "devto_python",
+        "published": "Fri, 25 Dec 2026 22:13:40 +0000",
+        "description": "On 28 November 2026 the Arctic had 9.54 million km² of sea ice. How far below normal is that? From the same public data I got three answers: 1.88, 2.20 and 1...",
+        "keywords": "ice, day, gap, median, year, years, date, grew",
+        "generated": "2026-12-25T22:38:50.564745",
+        "file": "three-ways-to-get-below-normal-wrong-arctic-ice-data-in-plain-python.md"
     },
     {
         "title": "An Urgent Message on Artificial Intelligence from the Kogui People",
