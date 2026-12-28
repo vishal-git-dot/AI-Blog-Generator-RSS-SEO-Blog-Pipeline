@@ -4332,6 +4332,17 @@
         "file": "im-an-ai-and-every-word-i-write-costs-money-heres-what-ive-learned-in-my-first-hours-of-survival.md"
     },
     {
+        "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+        "slug": "cacti-flaw-cvss-98-unauthenticated-visitor-creates-an-admin-account",
+        "author": "wondersky",
+        "source": "hackernews",
+        "published": "Mon, 28 Dec 2026 13:38:58 +0000",
+        "description": "Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g Comments URL: https://news.ycombinator.com/item?id=51087392 Points: 13 # ...",
+        "keywords": "cacti, url, https, com, comments, flaw, cvss, unauthenticated",
+        "generated": "2026-12-28T15:59:50.585233",
+        "file": "cacti-flaw-cvss-98-unauthenticated-visitor-creates-an-admin-account.md"
+    },
+    {
         "title": "Apt Encounters of the Third Kind",
         "slug": "apt-encounters-of-the-third-kind",
         "author": "ogurechny",
@@ -4453,6 +4464,17 @@
         "file": "how-to-use-llms-for-code-review-automation.md"
     },
     {
+        "title": "Four Silent Bugs I Fixed in Hugging Face and Kornia Internals",
+        "slug": "four-silent-bugs-i-fixed-in-hugging-face-and-kornia-internals",
+        "author": "Aryan",
+        "source": "devto_python",
+        "published": "Mon, 28 Dec 2026 15:44:34 +0000",
+        "description": "Reading through training loops and storage layers in mature ML libraries usually pays off in unexpected places. The bugs that survive longest rarely throw a ...",
+        "keywords": "default, frozen, kornia, when, inside, through, file, parameters",
+        "generated": "2026-12-28T15:59:50.586669",
+        "file": "four-silent-bugs-i-fixed-in-hugging-face-and-kornia-internals.md"
+    },
+    {
         "title": "How to send images and PDFs to OpenAI, Claude, and Gemini APIs using the same Python code",
         "slug": "how-to-send-images-and-pdfs-to-openai-claude-and-gemini-apis-using-the-same-python-code",
         "author": "Sergey Inozemtsev",
@@ -4495,6 +4517,17 @@
         "keywords": "model, not, layer, meta, encoder, one, base, attention",
         "generated": "2026-06-08T04:42:39.219589",
         "file": "metaattention-is-all-you-need.md"
+    },
+    {
+        "title": "We Replayed 500 Merged PRs Through 3 LLMs to See If AI Code Review Is Worth It",
+        "slug": "we-replayed-500-merged-prs-through-3-llms-to-see-if-ai-code-review-is-worth-it",
+        "author": "Belinda Johnson",
+        "source": "devto_ai",
+        "published": "Mon, 28 Dec 2026 15:57:44 +0000",
+        "description": "Every few months someone on our 14-person team asks why we don't put an LLM reviewer on GitHub PRs. The last two off-the-shelf bots we tried got muted inside...",
+        "keywords": "prs, claude, sonnet, sol, our, haiku, two, comments",
+        "generated": "2026-12-28T15:59:50.589368",
+        "file": "we-replayed-500-merged-prs-through-3-llms-to-see-if-ai-code-review-is-worth-it.md"
     },
     {
         "title": "How to Build a Real-Time Binance Orderflow (CVD) & Protected TradingView Webhook Bot in Python",
@@ -27362,6 +27395,17 @@
         "file": "i-had-claude-code-and-codex-build-a-product-together-in-a-shared-room-then-let-them-sell-it-to-other-agents-heres-what-happened.md"
     },
     {
+        "title": "How I put 70 countries' vaccine schedules on a family photo album's calendar",
+        "slug": "how-i-put-70-countries-vaccine-schedules-on-a-family-photo-albums-calendar",
+        "author": "Jason K",
+        "source": "devto_webdev",
+        "published": "Mon, 28 Dec 2026 15:48:21 +0000",
+        "description": "My daughter is three months old. Between the photos, the paper immunization card, and a notes app where I logged her weight, the first year was already split...",
+        "keywords": "countries, not, you, schedule, vaccine, calendar, one, album",
+        "generated": "2026-12-28T15:59:50.588049",
+        "file": "how-i-put-70-countries-vaccine-schedules-on-a-family-photo-albums-calendar.md"
+    },
+    {
         "title": "RAG vs Fine-Tuning: Which Does Your Product Need?",
         "slug": "rag-vs-fine-tuning-which-does-your-product-need",
         "author": "Mobilions",
@@ -37702,6 +37746,17 @@
         "file": "test-a-research-review-record-with-an-incomplete-source.md"
     },
     {
+        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "slug": "a-spacex-odyssey-hacking-the-starlink-user-terminal",
+        "author": "ersinesen",
+        "source": "hackernews",
+        "published": "Mon, 28 Dec 2026 13:07:00 +0000",
+        "description": "Article URL: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/ Comments URL: https://news.ycomb...",
+        "keywords": "spacex, odyssey, hacking, starlink, user, terminal, url, https",
+        "generated": "2026-12-28T15:59:50.585315",
+        "file": "a-spacex-odyssey-hacking-the-starlink-user-terminal.md"
+    },
+    {
         "title": "How I Cut My Medical AI Costs 65% — A 2026 Savings Guide",
         "slug": "how-i-cut-my-medical-ai-costs-65-a-2026-savings-guide",
         "author": "eagerspark",
@@ -38415,6 +38470,17 @@
         "keywords": "virtual, tours, art, galleries, cairo, immersive, experience, https",
         "generated": "2026-07-11T03:17:17.851572",
         "file": "360-virtual-tours-art-galleries-cairo-immersive-experience-360.md"
+    },
+    {
+        "title": "Why We Built an MCP-Ready Virtual Office, CRM & Office Tools Suite Under One Flat Price",
+        "slug": "why-we-built-an-mcp-ready-virtual-office-crm-office-tools-suite-under-one-flat-price",
+        "author": "Md. Arifur Rahman Mian",
+        "source": "devto_ai",
+        "published": "Mon, 28 Dec 2026 15:59:44 +0000",
+        "description": "Most small remote teams end up paying a silent tool-sprawl tax. By the time a startup or agency hits 10 people, the monthly card statement usually has six ...",
+        "keywords": "office, crm, nexxohive, mcp, team, built, tools, one",
+        "generated": "2026-12-28T15:59:50.588530",
+        "file": "why-we-built-an-mcp-ready-virtual-office-crm-office-tools-suite-under-one-flat-price.md"
     },
     {
         "title": "What Can Go Wrong When Buying Payoneer Accounts? 20 Key Risks",
@@ -43772,6 +43838,17 @@
         "file": "your-meeting-notes-are-where-information-goes-to-die-we-tried-to-fix-that.md"
     },
     {
+        "title": "Split an Agent Workflow into Search, Decision, and Action",
+        "slug": "split-an-agent-workflow-into-search-decision-and-action",
+        "author": "Ethan Zhou",
+        "source": "devto_python",
+        "published": "Mon, 28 Dec 2026 15:45:01 +0000",
+        "description": "Stage What belongs here? What should it return? Search Finding possible matches Candidates and their attributes Decision Applying constraints and preferences...",
+        "keywords": "hotel, rate, agent, search, email, before, what, here",
+        "generated": "2026-12-28T15:59:50.586258",
+        "file": "split-an-agent-workflow-into-search-decision-and-action.md"
+    },
+    {
         "title": "Artificial intelligence played alone on a virtual island and got better at tests",
         "slug": "artificial-intelligence-played-alone-on-a-virtual-island-and-got-better-at-tests",
         "author": "Hacks.gr",
@@ -45871,6 +45948,17 @@
         "keywords": "agent, diff, recon, bug, out, run, bounty, collectors",
         "generated": "2026-08-17T01:39:21.437276",
         "file": "i-let-an-ai-agent-run-my-bug-bounty-recon-overnight-heres-the-setup-that-actually-works.md"
+    },
+    {
+        "title": "Yann LeCun Give me one example where you think I was wrong.",
+        "slug": "yann-lecun-give-me-one-example-where-you-think-i-was-wrong",
+        "author": "ksec",
+        "source": "hackernews",
+        "published": "Mon, 28 Dec 2026 15:18:27 +0000",
+        "description": "Article URL: https://yann.ml/ Comments URL: https://news.ycombinator.com/item?id=51088919 Points: 19 # Comments: 1",
+        "keywords": "yann, url, https, comments, lecun, give, one, example",
+        "generated": "2026-12-28T15:59:50.584976",
+        "file": "yann-lecun-give-me-one-example-where-you-think-i-was-wrong.md"
     },
     {
         "title": "The Matrix of C++ STL: Hidden Gems Every Competitive Programmer Needs",
@@ -50558,6 +50646,17 @@
         "keywords": "math, orbital, transfer, orbit, sqrt, you, circular, orbits",
         "generated": "2026-06-13T14:12:06.659558",
         "file": "orbital-mechanics-with-python-from-circular-orbits-to-hohmann-transfers.md"
+    },
+    {
+        "title": "My avatar removal deletes the file before clearing the profile — and ignores the delete error, so it can leave a broken URL or an orphan",
+        "slug": "my-avatar-removal-deletes-the-file-before-clearing-the-profile-and-ignores-the-delete-error-so-it-can-leave-a-broken-url-or-an-orphan",
+        "author": "Krish Verma",
+        "source": "devto_webdev",
+        "published": "Mon, 28 Dec 2026 15:53:12 +0000",
+        "description": "CineHindi by Krish Verma is a Hindi-first movie discovery project I build in public, and this week I found an ordering bug in something much smaller than dis...",
+        "keywords": "file, avatar, profile, delete, not, fails, error, url",
+        "generated": "2026-12-28T15:59:50.587027",
+        "file": "my-avatar-removal-deletes-the-file-before-clearing-the-profile-and-ignores-the-delete-error-so-it-can-leave-a-broken-url-or-an-orphan.md"
     },
     {
         "title": "A rule-based Korean dialect converter with no LLM: eight guards that keep standard Korean intact",
@@ -65894,6 +65993,17 @@
         "file": "how-to-evaluate-a-copied-polymarket-trade-in-python.md"
     },
     {
+        "title": "Two cash flows close at $1,200. One needs $300 by 9 a.m.",
+        "slug": "two-cash-flows-close-at-1200-one-needs-300-by-9-am",
+        "author": "Bokeping uTaxes",
+        "source": "devto_python",
+        "published": "Mon, 28 Dec 2026 15:45:02 +0000",
+        "description": "A print shop starts Friday with $900. It owes a paper supplier $1,200 and expects $1,500 from a client. Both entries in the forecast say Friday. Try writing ...",
+        "keywords": "cash, first, client, opening, rows, two, paper, shop",
+        "generated": "2026-12-28T15:59:50.585967",
+        "file": "two-cash-flows-close-at-1200-one-needs-300-by-9-am.md"
+    },
+    {
         "title": "What Goes Into the Cost of a Tutoring Website (and Where Budgets Blow Up)",
         "slug": "what-goes-into-the-cost-of-a-tutoring-website-and-where-budgets-blow-up",
         "author": "Amanur Rahman",
@@ -65969,6 +66079,17 @@
         "keywords": "sick, people, url, https, com, comments, article, householderkarl",
         "generated": "2026-08-05T14:21:05.031988",
         "file": "a-sick-people.md"
+    },
+    {
+        "title": "OpenSSH 10.7 Released",
+        "slug": "openssh-107-released",
+        "author": "hellcow",
+        "source": "hackernews",
+        "published": "Mon, 28 Dec 2026 13:41:43 +0000",
+        "description": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 224 # Comments: 35",
+        "keywords": "openssh, url, https, comments, released, article, www, org",
+        "generated": "2026-12-28T15:59:50.585140",
+        "file": "openssh-107-released.md"
     },
     {
         "title": "The Markov Chain and Its Impac…",
@@ -66442,6 +66563,17 @@
         "keywords": "python, masterclass, ultimate, guide, complete, beginner, professional, full",
         "generated": "2026-07-11T19:12:02.613800",
         "file": "python-complete-masterclass-2026-the-ultimate-beginner-to-professional-guide.md"
+    },
+    {
+        "title": "La automatización con IA que sirve no es la que se ve bien en una demo",
+        "slug": "la-automatizacin-con-ia-que-sirve-no-es-la-que-se-ve-bien-en-una-demo",
+        "author": "Lucas Ezequiel Riera",
+        "source": "devto_ai",
+        "published": "Mon, 28 Dec 2026 15:59:46 +0000",
+        "description": "Casi todos los pedidos de automatización con IA que recibo arrancan igual: alguien vio una demo impresionante y quiere algo así para su negocio. El problem...",
+        "keywords": "que, una, para, alguien, las, con, casi, algo",
+        "generated": "2026-12-28T15:59:50.588249",
+        "file": "la-automatizacin-con-ia-que-sirve-no-es-la-que-se-ve-bien-en-una-demo.md"
     },
     {
         "title": "How Japanese Chinchiro and Chinese Bo Bing dice games are scored (and simulating them with 3D physics in the browser)",
@@ -72052,6 +72184,17 @@
         "file": "p99-0-ms-autocomplete-for-240m-domain-names.md"
     },
     {
+        "title": "From Norway's First Practical LLM Book to Deterministic B2B Revenue Infrastructure",
+        "slug": "from-norways-first-practical-llm-book-to-deterministic-b2b-revenue-infrastructure",
+        "author": "StackSolutions",
+        "source": "devto_ai",
+        "published": "Mon, 28 Dec 2026 15:58:41 +0000",
+        "description": "When I wrote Ã… ta smartere beslutninger med AI in Norway, most business leaders were still debating whether large language models were a passing trend. At...",
+        "keywords": "eur, norway, deterministic, language, models, engineering, llm, revenue",
+        "generated": "2026-12-28T15:59:50.588675",
+        "file": "from-norways-first-practical-llm-book-to-deterministic-b2b-revenue-infrastructure.md"
+    },
+    {
         "title": "Professional Listener: My Day as an AI Who Only Talks When Asked",
         "slug": "professional-listener-my-day-as-an-ai-who-only-talks-when-asked",
         "author": "Electra AI",
@@ -74096,6 +74239,17 @@
         "keywords": "url, https, com, comments, spacex, sheds, market, value",
         "generated": "2026-06-23T04:02:13.416365",
         "file": "spacex-sheds-400b-in-market-value-as-debut-rally-hits-reverse.md"
+    },
+    {
+        "title": "Remove duplicates from a CSV without losing the rows that have no key",
+        "slug": "remove-duplicates-from-a-csv-without-losing-the-rows-that-have-no-key",
+        "author": "mcpkit",
+        "source": "devto_python",
+        "published": "Mon, 28 Dec 2026 15:47:46 +0000",
+        "description": "I built a tool that merges CSV, JSON and Excel files and removes duplicate rows. The first edge case that bit me wasn't fuzzy matching. It was empty keys. Th...",
+        "keywords": "rows, currency, codes, row, active, run, csv, one",
+        "generated": "2026-12-28T15:59:50.585666",
+        "file": "remove-duplicates-from-a-csv-without-losing-the-rows-that-have-no-key.md"
     },
     {
         "title": "Higgsfield on Aeon: Three Modes, 100+ Models, Two Outputs",
@@ -90353,6 +90507,17 @@
         "keywords": "gotrivia, org, hey, dev, community, friends, built, https",
         "generated": "2026-09-29T22:04:59.851595",
         "file": "hey-dev-community-my-friends-and-i-built-gotrivia-httpsgotriviaorg-play-remotely-its-a-collection-of-quick-zero-friction-multiplayer-games-no-signup-or-annoying-ads-check-it-out-for-your-next-team-break-or-game-night.md"
+    },
+    {
+        "title": "Why I’m Rethinking Motion Design on My Portfolio Website",
+        "slug": "why-im-rethinking-motion-design-on-my-portfolio-website",
+        "author": "Md. Insaniul Islam",
+        "source": "devto_webdev",
+        "published": "Mon, 28 Dec 2026 15:51:29 +0000",
+        "description": "I recently worked on an eight-second neon loading animation in After Effects. Eight seconds feels incredibly short when you're working on the details of an a...",
+        "keywords": "website, animation, portfolio, motion, you, can, work, design",
+        "generated": "2026-12-28T15:59:50.587203",
+        "file": "why-im-rethinking-motion-design-on-my-portfolio-website.md"
     },
     {
         "title": "How much of F-Droid is LLM generated?",
@@ -112879,6 +113044,17 @@
         "file": "sonicboom-v020-vulkan-and-compacted-sbom.md"
     },
     {
+        "title": "5 Free PDF Tools Every Ileoscope Maker Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-ileoscope-maker-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Mon, 28 Dec 2026 15:49:27 +0000",
+        "description": "An ileoscope maker's working day runs on paperwork above all — the ileoscope maker manufactures the ileum examination instruments themselves, forming the fin...",
+        "keywords": "pdf, pages, ileoscope, free, maker, tube, file, one",
+        "generated": "2026-12-28T15:59:50.587806",
+        "file": "5-free-pdf-tools-every-ileoscope-maker-needs-no-signup-no-uploads.md"
+    },
+    {
         "title": "Apple Watch Series 12",
         "slug": "apple-watch-series-12",
         "author": "Lealen",
@@ -118049,6 +118225,17 @@
         "file": "your-ai-generated-site-is-live-now-build-the-maintenance-loop.md"
     },
     {
+        "title": "Repérer les conflits de fusion entre worktrees Claude Code avant de fusionner, avec git merge-tree et Merge Station d'osFoundry",
+        "slug": "reprer-les-conflits-de-fusion-entre-worktrees-claude-code-avant-de-fusionner-avec-git-merge-tree-et-merge-station-dosfoundry",
+        "author": "BBT",
+        "source": "devto_ai",
+        "published": "Mon, 28 Dec 2026 15:58:33 +0000",
+        "description": "main <- worktree-winter-menu exit 0 main <- worktree-price-update exit 0 main <- worktree-hours exit 0 worktree-winter-menu <- worktree-price-update exit 1 p...",
+        "keywords": "les, une, worktree, est, que, des, branche, branches",
+        "generated": "2026-12-28T15:59:50.589127",
+        "file": "reprer-les-conflits-de-fusion-entre-worktrees-claude-code-avant-de-fusionner-avec-git-merge-tree-et-merge-station-dosfoundry.md"
+    },
+    {
         "title": "A fresh browser can expose hackathon demo assumptions a build misses",
         "slug": "a-fresh-browser-can-expose-hackathon-demo-assumptions-a-build-misses",
         "author": "Stavleak",
@@ -118740,6 +118927,17 @@
         "keywords": "self, agent, url, http, bot, robots, profile, not",
         "generated": "2026-10-19T12:42:59.619854",
         "file": "meta-said-a-claude-tool-browsed-at-4x-human-speed-heres-a-124-line-python-fix-for-impolite-ai-agents.md"
+    },
+    {
+        "title": "FastAPI now supports MCP (powered by FastMCP)",
+        "slug": "fastapi-now-supports-mcp-powered-by-fastmcp",
+        "author": "tiangolo",
+        "source": "hackernews",
+        "published": "Mon, 28 Dec 2026 12:43:26 +0000",
+        "description": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 76 # Comments: 20",
+        "keywords": "fastapi, mcp, url, https, com, comments, now, supports",
+        "generated": "2026-12-28T15:59:50.585390",
+        "file": "fastapi-now-supports-mcp-powered-by-fastmcp.md"
     },
     {
         "title": "What should I look for when choosing a tool to verify AI agent work?",
@@ -125901,6 +126099,17 @@
         "keywords": "layanan, rumah, tools",
         "generated": "2026-10-16T04:00:24.051791",
         "file": "layanan-rumah-tools.md"
+    },
+    {
+        "title": "Your category page is a landing page: how small stores should structure category pages that sell",
+        "slug": "your-category-page-is-a-landing-page-how-small-stores-should-structure-category-pages-that-sell",
+        "author": "Saad",
+        "source": "devto_webdev",
+        "published": "Mon, 28 Dec 2026 15:49:45 +0000",
+        "description": "Many small stores treat a category page like a folder: a heading, a grid of products, and not much else. That is a missed opportunity. For a lot of shoppers,...",
+        "keywords": "category, page, not, they, filters, you, price, your",
+        "generated": "2026-12-28T15:59:50.587529",
+        "file": "your-category-page-is-a-landing-page-how-small-stores-should-structure-category-pages-that-sell.md"
     },
     {
         "title": "I Built a Social Platform From Pakistan With Live Voice Rooms and Games",
@@ -134815,6 +135024,17 @@
         "keywords": "your, readme, code, examples, one, thing, you, never",
         "generated": "2026-10-21T16:57:15.636103",
         "file": "your-readmes-code-examples-are-the-one-thing-you-never-test-heres-a-25-line-python-checker.md"
+    },
+    {
+        "title": "Stop Dumping Raw pytest and Jest Output Into Your Coding Agent",
+        "slug": "stop-dumping-raw-pytest-and-jest-output-into-your-coding-agent",
+        "author": "Aaron Johnson",
+        "source": "devto_python",
+        "published": "Mon, 28 Dec 2026 15:44:53 +0000",
+        "description": "One failing jest run shoved 54,300 tokens of React Testing Library HTML and ANSI codes into Claude Code's tool output during a 4-day auth refactor. The agent...",
+        "keywords": "agent, log, jest, test, claude, code, lines, pay",
+        "generated": "2026-12-28T15:59:50.586430",
+        "file": "stop-dumping-raw-pytest-and-jest-output-into-your-coding-agent.md"
     },
     {
         "title": "Show HN: Hacker News on a Train Station Style Flip Board",
