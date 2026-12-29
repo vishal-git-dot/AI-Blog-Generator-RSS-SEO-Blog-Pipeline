@@ -9476,6 +9476,17 @@
         "file": "dumpster-rental-longview-tx-managing-waste-during-local-projects.md"
     },
     {
+        "title": "Zero-Macro Robotics Sizing & ASME Y14.5 1D Tolerance Stack-Ups in One Browser Tab",
+        "slug": "zero-macro-robotics-sizing-asme-y145-1d-tolerance-stack-ups-in-one-browser-tab",
+        "author": "Micro-Tools Studio",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 01:30:47 +0000",
+        "description": "Early-stage robotics design constantly bounces between spreadsheets, drill charts, and motor calculators. Putting the four most frequent sanity checks into o...",
+        "keywords": "tol, zero, robotics, rss, meangap, macro, tolerance, tool",
+        "generated": "2026-12-29T01:38:24.706644",
+        "file": "zero-macro-robotics-sizing-asme-y145-1d-tolerance-stack-ups-in-one-browser-tab.md"
+    },
+    {
         "title": "Australia passes law to levy tech giants that fail to pay for local news",
         "slug": "australia-passes-law-to-levy-tech-giants-that-fail-to-pay-for-local-news",
         "author": "thm",
@@ -11541,6 +11552,17 @@
         "keywords": "agent, you, shell, curl, decision, what, policy, would",
         "generated": "2026-06-11T20:28:40.307758",
         "file": "agent-sentry-a-400-line-local-sidecar-that-watches-what-your-ai-coding-agent-is-about-to-do.md"
+    },
+    {
+        "title": "Tải tệp lớn, HTTP Range (206) và nối tiếp tải dở (resume) qua proxy dân cư trong Python và curl",
+        "slug": "ti-tp-ln-http-range-206-v-ni-tip-ti-d-resume-qua-proxy-dn-c-trong-python-v-curl",
+        "author": "李强强",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 01:27:12 +0000",
+        "description": "Khi làm việc với proxy dân cư để thu thập danh mục sản phẩm dạng JSONL/CSV, tải ảnh kiểm thử giao diện theo vùng địa lý, hoặc kéo các tệp dữ liệu công khai c...",
+        "keywords": "range, khi, proxy, theo, resp, byte, content, part",
+        "generated": "2026-12-29T01:38:24.705999",
+        "file": "ti-tp-ln-http-range-206-v-ni-tip-ti-d-resume-qua-proxy-dn-c-trong-python-v-curl.md"
     },
     {
         "title": "OpenAI Launches Businesses in ChatGPT in Beta — Business Hub and AI Agents for Every Storefront",
@@ -20344,6 +20366,17 @@
         "file": "i-cut-my-llm-bill-40x-and-rewrote-nothing-a-ctos-migration-story.md"
     },
     {
+        "title": "Why Browser 3D Camera Blocking Beats Pure Prompt-to-Video in 2027",
+        "slug": "why-browser-3d-camera-blocking-beats-pure-prompt-to-video-in-2027",
+        "author": "Willstudio AI",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 01:32:04 +0000",
+        "description": "Why Text Prompts Alone Cannot Hold Camera Continuity Most AI video aggregators in 2027 give you a prompt box and a dropdown of models (Kling, Seedance, Veo, ...",
+        "keywords": "will, browser, camera, blocking, color, prompt, video, continuity",
+        "generated": "2026-12-29T01:38:24.706472",
+        "file": "why-browser-3d-camera-blocking-beats-pure-prompt-to-video-in-2027.md"
+    },
+    {
         "title": "How to Measure Custom Boxes Correctly for Your Products: The Structural, CAD, and Freight Blueprint",
         "slug": "how-to-measure-custom-boxes-correctly-for-your-products-the-structural-cad-and-freight-blueprint",
         "author": "Henry",
@@ -26359,6 +26392,17 @@
         "keywords": "data, converter, encoding, development, encoded, developers, cloudaipdf, use",
         "generated": "2026-06-13T19:44:24.812825",
         "file": "base64-converter-online-encode-and-decode-base64-data-instantly.md"
+    },
+    {
+        "title": "Reverse-Engineering Google Wifi's Private gRPC API to Build a CLI, Desktop App, HACS Integration & MCP Server",
+        "slug": "reverse-engineering-google-wifis-private-grpc-api-to-build-a-cli-desktop-app-hacs-integration-mcp-server",
+        "author": "Edmond Abraham",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 01:24:11 +0000",
+        "description": "Disclaimer: gwifi is an independent, unofficial open-source project and is not affiliated with, endorsed by, or sponsored by Google LLC. If you own Google Wi...",
+        "keywords": "gwifi, google, api, wifi, local, home, desktop, app",
+        "generated": "2026-12-29T01:38:24.706301",
+        "file": "reverse-engineering-google-wifis-private-grpc-api-to-build-a-cli-desktop-app-hacs-integration-mcp-server.md"
     },
     {
         "title": "Python + AI: 6 automations any freelancer can ship this week",
@@ -32409,6 +32453,17 @@
         "keywords": "schema, draft, type, json, schemas, number, validation, false",
         "generated": "2026-08-27T22:04:47.422926",
         "file": "why-auto-generated-json-schemas-fail-in-production-5-draft-07-vs-2020-12-traps.md"
+    },
+    {
+        "title": "Springer Nature websites offline for days after cyberattack",
+        "slug": "springer-nature-websites-offline-for-days-after-cyberattack",
+        "author": "1659447091",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 01:05:50 +0000",
+        "description": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?...",
+        "keywords": "springer, nature, websites, offline, days, after, cyberattack, article",
+        "generated": "2026-12-29T01:38:24.703985",
+        "file": "springer-nature-websites-offline-for-days-after-cyberattack.md"
     },
     {
         "title": "Toastry: Sonner-Style Toast Notifications in JavaScript",
@@ -39471,6 +39526,17 @@
         "keywords": "openshell, agent, policy, sandbox, denied, msp, model, one",
         "generated": "2026-12-23T22:43:58.274348",
         "file": "my-helpdesk-agent-read-a-poisoned-ticket-openshell-made-sure-it-didnt-matter.md"
+    },
+    {
+        "title": "Progress in the slow removal of high memory",
+        "slug": "progress-in-the-slow-removal-of-high-memory",
+        "author": "Jimmc414",
+        "source": "hackernews",
+        "published": "Mon, 28 Dec 2026 23:09:32 +0000",
+        "description": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 14 # Comments: 0",
+        "keywords": "url, https, comments, progress, slow, removal, high, memory",
+        "generated": "2026-12-29T01:38:24.704227",
+        "file": "progress-in-the-slow-removal-of-high-memory.md"
     },
     {
         "title": "Introduction to LLMs in Humanities and Social Sciences",
@@ -48259,6 +48325,17 @@
         "keywords": "microsoft, desktop, apps, outage, locks, users, out, says",
         "generated": "2026-12-12T21:52:58.224952",
         "file": "microsoft-365-outage-locks-users-out-of-desktop-apps.md"
+    },
+    {
+        "title": "The domain is free. Is the package name taken?",
+        "slug": "the-domain-is-free-is-the-package-name-taken",
+        "author": "Findadomain.name",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 01:29:39 +0000",
+        "description": "You can register a domain and still give users the wrong install command. When we checked workzen.dev on 29 December 2026, the domain was available at standa...",
+        "keywords": "name, package, you, domain, workzen, dev, python, pypi",
+        "generated": "2026-12-29T01:38:24.705030",
+        "file": "the-domain-is-free-is-the-package-name-taken.md"
     },
     {
         "title": "GUI Building made EASY!!",
@@ -65311,6 +65388,17 @@
         "file": "implement-welcome-email-suppression-7-api-checks-for-recipient-safety.md"
     },
     {
+        "title": "Make LLM Output Boring: A Bounded Parse-and-Validate Pipeline",
+        "slug": "make-llm-output-boring-a-bounded-parse-and-validate-pipeline",
+        "author": "pawan deore",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 01:30:21 +0000",
+        "description": "A model response that looks like JSON is not yet application data. It may be malformed, omit a required field, use the wrong type, or satisfy the syntax whil...",
+        "keywords": "not, json, task, outputerror, owner, summary, model, raise",
+        "generated": "2026-12-29T01:38:24.704841",
+        "file": "make-llm-output-boring-a-bounded-parse-and-validate-pipeline.md"
+    },
+    {
         "title": "NVIDIA's NemoClaw Addresses CVE-2026-25253 Vulnerability Affecting 63% of OpenClaw Instances",
         "slug": "nvidias-nemoclaw-addresses-cve-2026-25253-vulnerability-affecting-63-of-openclaw-instances",
         "author": "kchour96-dev",
@@ -72591,6 +72679,17 @@
         "file": "how-to-verify-uber-without-using-your-personal-phone-number.md"
     },
     {
+        "title": "Inference Cooperative",
+        "slug": "inference-cooperative",
+        "author": "jruohonen",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 00:18:46 +0000",
+        "description": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 15 # Comments: 2",
+        "keywords": "inference, url, https, comments, cooperative, article, coop, news",
+        "generated": "2026-12-29T01:38:24.704119",
+        "file": "inference-cooperative.md"
+    },
+    {
         "title": "Show HN: DOM-docx – HTML to native, editable Word docs (MIT)",
         "slug": "show-hn-dom-docx-html-to-native-editable-word-docs-mit",
         "author": "fishbone",
@@ -77728,6 +77827,17 @@
         "file": "ai-agents-and-the-refactoring-that-never-happens.md"
     },
     {
+        "title": "Routing agent prompts to Ollama with pre-token cloud fallback",
+        "slug": "routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback",
+        "author": "PerryLink",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 01:30:00 +0000",
+        "description": "Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context...",
+        "keywords": "local, dsh, routing, openai, fallback, compaction, deepseek, harness",
+        "generated": "2026-12-29T01:38:24.707946",
+        "file": "routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback.md"
+    },
+    {
         "title": "🛠️ Bookmark this: EDI Lifecycle Reconciliation 🧰 (Free · No Signup)",
         "slug": "bookmark-this-edi-lifecycle-reconciliation-free-no-signup",
         "author": "Codepackr",
@@ -81202,6 +81312,17 @@
         "keywords": "they, agent, customer, readiness, new, ready, good, luck",
         "generated": "2026-06-27T08:43:42.526205",
         "file": "from-good-luck-to-certified-why-readiness-scores-are-the-new-standard-for-customer-facing-teams.md"
+    },
+    {
+        "title": "Google's Keyword Topic Algorithm Is Not a Ranking Algorithm — It's a Taxonomy Lesson for SEO Agents",
+        "slug": "googles-keyword-topic-algorithm-is-not-a-ranking-algorithm-its-a-taxonomy-lesson-for-seo-agents",
+        "author": "Duẩn Digi",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 01:26:20 +0000",
+        "description": "AI Agents for SEO & Marketing — Part 13 A headline can quietly upgrade a reporting system into a ranking system. That is the risk in the current conversation...",
+        "keywords": "not, google, topic, ranking, what, merchant, confirmed, algorithm",
+        "generated": "2026-12-29T01:38:24.708905",
+        "file": "googles-keyword-topic-algorithm-is-not-a-ranking-algorithm-its-a-taxonomy-lesson-for-seo-agents.md"
     },
     {
         "title": "Exploring Exness Trading Accounts for Modern Forex Traders",
@@ -95215,6 +95336,17 @@
         "file": "the-pimpl-idiom-and-the-c26-stdindirect-type.md"
     },
     {
+        "title": "A per-episode time sheet for faceless Shorts: where the hour actually goes",
+        "slug": "a-per-episode-time-sheet-for-faceless-shorts-where-the-hour-actually-goes",
+        "author": "JamieFirst",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 01:24:40 +0000",
+        "description": "A per-episode time sheet for faceless Shorts: where the hour actually goes Most faceless Shorts advice is about ideas. The bigger problem is arithmetic. One ...",
+        "keywords": "step, you, episode, minutes, time, sheet, script, render",
+        "generated": "2026-12-29T01:38:24.709206",
+        "file": "a-per-episode-time-sheet-for-faceless-shorts-where-the-hour-actually-goes.md"
+    },
+    {
         "title": "Preventing AI Data Loss: Lessons for Teams Building AI Experiences",
         "slug": "preventing-ai-data-loss-lessons-for-teams-building-ai-experiences",
         "author": "Eon8 Digital Infinity",
@@ -102979,6 +103111,17 @@
         "file": "have-you-ever-gotten-tired-of-googling-where-favicons-go-in-every-framework-i-certainly-did.md"
     },
     {
+        "title": "5 Free PDF Tools Every Oscillograph Maker Needs — No Signup, No Uploads",
+        "slug": "5-free-pdf-tools-every-oscillograph-maker-needs-no-signup-no-uploads",
+        "author": "Shahzaib",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 01:30:01 +0000",
+        "description": "An oscillograph maker's working day runs on paperwork above all — the oscillograph maker manufactures the oscillographs themselves, assembling the instrument...",
+        "keywords": "pdf, pages, free, maker, every, oscillograph, file, one",
+        "generated": "2026-12-29T01:38:24.706895",
+        "file": "5-free-pdf-tools-every-oscillograph-maker-needs-no-signup-no-uploads.md"
+    },
+    {
         "title": "AI Coding Agents Leaked 13,000 Internal Images to Public GitHub Repositories",
         "slug": "ai-coding-agents-leaked-13000-internal-images-to-public-github-repositories",
         "author": "TheAutomate.io",
@@ -106389,6 +106532,17 @@
         "file": "ai-generated-images-discourage-me-from-reading-your-blog.md"
     },
     {
+        "title": "AI Dev: você realmente precisa de todos aqueles arquivos?",
+        "slug": "ai-dev-voc-realmente-precisa-de-todos-aqueles-arquivos",
+        "author": "Emanoel Carvalho",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 01:29:28 +0000",
+        "description": "E aí, pessoal! Tudo bem? Bom, qual o motivo de voltarmos a falar sobre a importância de entender cada cenário, ferramenta e arquivo dentro de um projeto? No ...",
+        "keywords": "que, uma, projeto, para, agente, run, por, architecture",
+        "generated": "2026-12-29T01:38:24.707469",
+        "file": "ai-dev-voc-realmente-precisa-de-todos-aqueles-arquivos.md"
+    },
+    {
         "title": "Twenty Years of RISC OS Open",
         "slug": "twenty-years-of-risc-os-open",
         "author": "AlexeyBrin",
@@ -108345,6 +108499,17 @@
         "keywords": "not, one, nothing, what, does, producer, because, empty",
         "generated": "2026-09-26T20:53:25.486789",
         "file": "our-pipeline-had-two-kinds-of-nothing-and-only-one-word-for-both.md"
+    },
+    {
+        "title": "How We Published 5 Remote MCP Servers to the Official MCP Registry Without GitHub (Ed25519 HTTP Auth + BYOK)",
+        "slug": "how-we-published-5-remote-mcp-servers-to-the-official-mcp-registry-without-github-ed25519-http-auth-byok",
+        "author": "Webin Studio | 웹인스튜디오",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 01:29:41 +0000",
+        "description": "Most tutorials for the Official Model Context Protocol (MCP) Registry ( registry.modelcontextprotocol.io ) assume you are publishing under io.github.<usernam...",
+        "keywords": "mcp, registry, https, http, webinstudio, api, github, key",
+        "generated": "2026-12-29T01:38:24.708247",
+        "file": "how-we-published-5-remote-mcp-servers-to-the-official-mcp-registry-without-github-ed25519-http-auth-byok.md"
     },
     {
         "title": "I shipped a birthday keepsake that sings their name — not another Happy Birthday name-swapper",
@@ -111900,6 +112065,17 @@
         "file": "iso-355-large-bore-tapered-roller-bearings-320-series-axial-setting-interference-fit-thermal-margin-on-340-mm-shafts.md"
     },
     {
+        "title": "Validating an Email Field Without a Giant Regex",
+        "slug": "validating-an-email-field-without-a-giant-regex",
+        "author": "hiba E",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 01:29:57 +0000",
+        "description": "Long regular expressions for email addresses still reject some real addresses and accept some fake ones. For a shop's order form, a few plain checks catch th...",
+        "keywords": "com, domain, return, const, value, false, gmail, lookslikeemail",
+        "generated": "2026-12-29T01:38:24.707050",
+        "file": "validating-an-email-field-without-a-giant-regex.md"
+    },
+    {
         "title": "Zmanin-WP: Common Codes, part 1",
         "slug": "zmanin-wp-common-codes-part-1",
         "author": "Leon Adato",
@@ -113317,6 +113493,17 @@
         "keywords": "langfuse, you, your, agent, llm, dashboard, can, observability",
         "generated": "2026-06-16T11:22:59.970037",
         "file": "observability-of-agent-app-with-langfuse.md"
+    },
+    {
+        "title": "Fixing Youdao Dictionary Wordbook Encoding (GB18030/UTF-8), Broken XML Entities, and Anki TSV Migration with Zero-Dependency Python",
+        "slug": "fixing-youdao-dictionary-wordbook-encoding-gb18030utf-8-broken-xml-entities-and-anki-tsv-migration-with-zero-dependency-python",
+        "author": "Wordbook Workflow Lab",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 01:28:38 +0000",
+        "description": "If you study English, Japanese, or technical literature with Youdao Dictionary ( dict.youdao.com ), you have probably exported a personal wordbook to move it...",
+        "keywords": "utf, xml, anki, wordbook, word, youdao, tags, windows",
+        "generated": "2026-12-29T01:38:24.705444",
+        "file": "fixing-youdao-dictionary-wordbook-encoding-gb18030utf-8-broken-xml-entities-and-anki-tsv-migration-with-zero-dependency-python.md"
     },
     {
         "title": "5 mistakes job seekers make with AI tools in 2025",
@@ -123186,6 +123373,17 @@
         "file": "the-ai-consulting-firm-that-also-builds-the-software.md"
     },
     {
+        "title": "A maintainer asked what evidence I had that my change was better. I had none",
+        "slug": "a-maintainer-asked-what-evidence-i-had-that-my-change-was-better-i-had-none",
+        "author": "Roshan Singh",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 01:30:00 +0000",
+        "description": "In August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I wanted it ...",
+        "keywords": "agent, one, tool, change, what, had, evidence, two",
+        "generated": "2026-12-29T01:38:24.707681",
+        "file": "a-maintainer-asked-what-evidence-i-had-that-my-change-was-better-i-had-none.md"
+    },
+    {
         "title": "SpaceX's Historic IPO: How the Stock Market Reacted",
         "slug": "spacexs-historic-ipo-how-the-stock-market-reacted",
         "author": "Insights YRS",
@@ -125307,6 +125505,17 @@
         "keywords": "you, not, cache, one, your, max, age, css",
         "generated": "2026-08-20T06:54:01.615298",
         "file": "http-caching-explained-max-age-etag-and-why-your-users-still-see-last-weeks-css.md"
+    },
+    {
+        "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+        "slug": "new-polymarket-accounts-tripled-to-325-of-yes-buyers-before-the-cuba-strike",
+        "author": "p-s-v",
+        "source": "hackernews",
+        "published": "Mon, 28 Dec 2026 22:35:04 +0000",
+        "description": "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 142 # Comments: 57",
+        "keywords": "cuba, strike, url, https, com, comments, new, polymarket",
+        "generated": "2026-12-29T01:38:24.704315",
+        "file": "new-polymarket-accounts-tripled-to-325-of-yes-buyers-before-the-cuba-strike.md"
     },
     {
         "title": "dbt Macros & Jinja Deep Dive: Custom Materializations, Hooks & Adapter Dispatch",
@@ -133759,6 +133968,17 @@
         "keywords": "self, frost, sop, agent, def, str, dict, step",
         "generated": "2026-07-02T04:02:13.756370",
         "file": "frost-sop-3.md"
+    },
+    {
+        "title": "The CIA's Covert Playbook in Cuba: An Amtrunk Precedent",
+        "slug": "the-cias-covert-playbook-in-cuba-an-amtrunk-precedent",
+        "author": "Jimmc414",
+        "source": "hackernews",
+        "published": "Mon, 28 Dec 2026 22:25:55 +0000",
+        "description": "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/i...",
+        "keywords": "cuba, covert, playbook, amtrunk, precedent, url, https, comments",
+        "generated": "2026-12-29T01:38:24.704395",
+        "file": "the-cias-covert-playbook-in-cuba-an-amtrunk-precedent.md"
     },
     {
         "title": "n8n Move Binary Data Node: Rename, Copy, and Reorganize Binary Files in Your Workflows [Free Workflow JSON]",
