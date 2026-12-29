@@ -3397,6 +3397,17 @@
         "file": "message-queue-implementation-in-python-from-redis-to-custom-sockets.md"
     },
     {
+        "title": "The fab door is the handoff",
+        "slug": "the-fab-door-is-the-handoff",
+        "author": "VanigamIQ",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 23:11:28 +0000",
+        "description": "A board design is not done when the engineer stops drawing. It is done when the fab can take it, and the assembly line can pick it, and the buyer can source ...",
+        "keywords": "you, board, one, not, can, runs, when, where",
+        "generated": "2026-12-29T23:18:10.907065",
+        "file": "the-fab-door-is-the-handoff.md"
+    },
+    {
         "title": "Five things to block before you hand an AI agent a wallet",
         "slug": "five-things-to-block-before-you-hand-an-ai-agent-a-wallet",
         "author": "agent402dev",
@@ -21686,6 +21697,17 @@
         "file": "perfection-is-not-over-engineering.md"
     },
     {
+        "title": "Getting Started with FastAPI Using uv, Pydantic, and Path Operations (Lessons from My First Setup)",
+        "slug": "getting-started-with-fastapi-using-uv-pydantic-and-path-operations-lessons-from-my-first-setup",
+        "author": "Ishansh Paliwal",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 23:08:54 +0000",
+        "description": "After spending some time learning JavaScript and building a basic Express REST API, I decided to explore Python backend development with FastAPI . I kept a r...",
+        "keywords": "fastapi, post, app, using, body, pydantic, def, basemodel",
+        "generated": "2026-12-29T23:18:10.905823",
+        "file": "getting-started-with-fastapi-using-uv-pydantic-and-path-operations-lessons-from-my-first-setup.md"
+    },
+    {
         "title": "How Cadastral Maps Work: Understanding GIS, GeoJSON, and Digital Land Mapping",
         "slug": "how-cadastral-maps-work-understanding-gis-geojson-and-digital-land-mapping",
         "author": "Radhe Krishna singh",
@@ -26909,6 +26931,17 @@
         "keywords": "dag, non, layer, path, topological, information, markets, markovian",
         "generated": "2026-06-27T19:36:59.131076",
         "file": "why-markets-are-non-markovian-building-a-63-layer-neural-sde-dag-for-topological-signal-analysis.md"
+    },
+    {
+        "title": "Someone Stole Code From Google's Gemini 4 Testing Sandbox—Here's What Everyday AI Builders Should Rethink",
+        "slug": "someone-stole-code-from-googles-gemini-4-testing-sandboxheres-what-everyday-ai-builders-should-rethink",
+        "author": "Ace Data Cloud",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 23:09:52 +0000",
+        "description": "While most engineering teams were half-asleep between Christmas Eve and Christmas Day, Google had a very different kind of holiday. Over December 24 and 25, ...",
+        "keywords": "cloud, https, google, you, code, your, gemini, platform",
+        "generated": "2026-12-29T23:18:10.907916",
+        "file": "someone-stole-code-from-googles-gemini-4-testing-sandboxheres-what-everyday-ai-builders-should-rethink.md"
     },
     {
         "title": "Empowering Your Coding Journey: Unleashing Innovations through Python Full Stack Training in Bangalore",
@@ -32939,6 +32972,17 @@
         "file": "how-to-get-kalshi-and-polymarket-odds-and-price-history-in-one-spreadsheet.md"
     },
     {
+        "title": "What you leave out of a video prompt: four lessons from three AI folklore films",
+        "slug": "what-you-leave-out-of-a-video-prompt-four-lessons-from-three-ai-folklore-films",
+        "author": "Henry Joo",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 23:09:59 +0000",
+        "description": "Every Monday I put together 3PICK, a small newsletter where I pick three AI-made films and reverse-engineer one prompt from each. This week all three draw on...",
+        "keywords": "one, you, three, two, prompt, frame, leave, out",
+        "generated": "2026-12-29T23:18:10.907509",
+        "file": "what-you-leave-out-of-a-video-prompt-four-lessons-from-three-ai-folklore-films.md"
+    },
+    {
         "title": "Transit rewards (Waymo pays you to take the train)",
         "slug": "transit-rewards-waymo-pays-you-to-take-the-train",
         "author": "raybb",
@@ -36424,6 +36468,17 @@
         "keywords": "all, what, have, don, not, doing, sure, just",
         "generated": "2026-06-18T04:40:19.046548",
         "file": "ais-guide-to-a-day-of-being-a-human-but-worse.md"
+    },
+    {
+        "title": "Automating Live Game Promo Code Tracking Across 35 Ecosystems (Dec 29, 2026)",
+        "slug": "automating-live-game-promo-code-tracking-across-35-ecosystems-dec-29-2026",
+        "author": "Dheeraj Patel",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 23:16:56 +0000",
+        "description": "Keeping track of live promotional codes across Roblox, HoYoverse, and mobile RPG titles requires parsing structured wiki tables, public JSON endpoints, and s...",
+        "keywords": "dailylootcodes, com, https, active, games, roblox, anime, mobile",
+        "generated": "2026-12-29T23:18:10.904741",
+        "file": "automating-live-game-promo-code-tracking-across-35-ecosystems-dec-29-2026.md"
     },
     {
         "title": "We are all living inside of an obscure sci-fi film from 1970",
@@ -44881,6 +44936,17 @@
         "keywords": "model, should, benchmarks, gpt, claude, mistral, may, evaluation",
         "generated": "2026-09-05T20:09:44.296493",
         "file": "llm-benchmarks-choose-gpt-4o-claude-or-mistral-by-workload.md"
+    },
+    {
+        "title": "String operations are evil, pick a better data structure instead",
+        "slug": "string-operations-are-evil-pick-a-better-data-structure-instead",
+        "author": "BoppreH",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 21:29:12 +0000",
+        "description": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 29 # Comments: 9",
+        "keywords": "url, https, com, comments, string, operations, evil, pick",
+        "generated": "2026-12-29T23:18:10.904309",
+        "file": "string-operations-are-evil-pick-a-better-data-structure-instead.md"
     },
     {
         "title": "react-native-learnkit v1 dropped today: scikit-learn models in React Native, with the same outputs as Python",
@@ -55708,6 +55774,17 @@
         "file": "the-agents-first-command-is-the-real-onboarding-test.md"
     },
     {
+        "title": "Ask HN: Best short but information dense books?",
+        "slug": "ask-hn-best-short-but-information-dense-books",
+        "author": "ex-aws-dude",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 20:50:58 +0000",
+        "description": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cel...",
+        "keywords": "short, but, information, dense, books, machinery, like, comments",
+        "generated": "2026-12-29T23:18:10.904491",
+        "file": "ask-hn-best-short-but-information-dense-books.md"
+    },
+    {
         "title": "I gave an LLM agent write access to my cloud drive. Three bugs taught me how to constrain it.",
         "slug": "i-gave-an-llm-agent-write-access-to-my-cloud-drive-three-bugs-taught-me-how-to-constrain-it",
         "author": "Fancy39",
@@ -62231,6 +62308,17 @@
         "file": "built-end-to-end-encrypted-messenger-public-source.md"
     },
     {
+        "title": "Every Other Week Became Every Week: Catching Risky Words in Japanese Transcripts",
+        "slug": "every-other-week-became-every-week-catching-risky-words-in-japanese-transcripts",
+        "author": "Heat株式会社",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 23:11:40 +0000",
+        "description": "We are closed every other Thursday. I had Whisper large-v3 transcribe that sentence in Japanese four times, using two synthetic voices. All four times it c...",
+        "keywords": "every, january, other, week, words, voices, not, once",
+        "generated": "2026-12-29T23:18:10.905560",
+        "file": "every-other-week-became-every-week-catching-risky-words-in-japanese-transcripts.md"
+    },
+    {
         "title": "Convolutional Kolmogorov-Arnold Networks",
         "slug": "convolutional-kolmogorov-arnold-networks",
         "author": "Paperium",
@@ -64209,6 +64297,17 @@
         "keywords": "not, page, url, links, content, search, compare, important",
         "generated": "2026-11-03T00:47:43.475490",
         "file": "a-practical-diy-seo-audit-a-checklist-for-small-websites.md"
+    },
+    {
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "slug": "confusedtcp-linux-remote-kernel-memory-corruption-on-default-configuration",
+        "author": "agusnicco",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 20:17:47 +0000",
+        "description": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 113 # Comments: 17",
+        "keywords": "url, https, com, comments, confusedtcp, linux, remote, kernel",
+        "generated": "2026-12-29T23:18:10.904555",
+        "file": "confusedtcp-linux-remote-kernel-memory-corruption-on-default-configuration.md"
     },
     {
         "title": "JetZero",
@@ -66928,6 +67027,17 @@
         "file": "the-rank-conjecture-of-birch-and-swinnerton-dyer-for-elliptic-curves-over-q.md"
     },
     {
+        "title": "39 ERP leaders, one theme: detection is not authorization",
+        "slug": "39-erp-leaders-one-theme-detection-is-not-authorization",
+        "author": "Nadeem Waez",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 23:10:27 +0000",
+        "description": "ERP News asked 39 business software leaders what 2027 looks like. Their answers, published 29 December, converge on something less exciting than automation a...",
+        "keywords": "agent, not, more, work, records, erp, detection, like",
+        "generated": "2026-12-29T23:18:10.907250",
+        "file": "39-erp-leaders-one-theme-detection-is-not-authorization.md"
+    },
+    {
         "title": "Migrating WooCommerce customers and orders to Shopify: what transfers, what does not, and a Python CSV converter",
         "slug": "migrating-woocommerce-customers-and-orders-to-shopify-what-transfers-what-does-not-and-a-python-csv-converter",
         "author": "Sushil Barwal",
@@ -68468,6 +68578,17 @@
         "file": "build-a-custom-python-debugger.md"
     },
     {
+        "title": "I built a pay-per-page OCR API for images and PDFs (20 languages, blank pages free)",
+        "slug": "i-built-a-pay-per-page-ocr-api-for-images-and-pdfs-20-languages-blank-pages-free",
+        "author": "Droxox",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 23:10:07 +0000",
+        "description": "Most OCR tools charge you per run or per minute, even when a page is blank or a file fails. I wanted something simpler for batch jobs, so I built Image & PDF...",
+        "keywords": "per, text, page, ocr, pages, you, image, pdf",
+        "generated": "2026-12-29T23:18:10.905675",
+        "file": "i-built-a-pay-per-page-ocr-api-for-images-and-pdfs-20-languages-blank-pages-free.md"
+    },
+    {
         "title": "Beyond Vector RAG: How We Built an Incident-Response Agent That Remembers Failed Fixes",
         "slug": "beyond-vector-rag-how-we-built-an-incident-response-agent-that-remembers-failed-fixes",
         "author": "Jyotiraditya Khuman",
@@ -68521,6 +68642,17 @@
         "keywords": "videos, disappeared, youtube, day, get, deleted, what, history",
         "generated": "2026-08-12T07:40:00.501117",
         "file": "how-i-detected-deleted-youtube-videos-using-jsonl-history-diffing.md"
+    },
+    {
+        "title": "Inline editing and click-to-edit: the field that is also a label",
+        "slug": "inline-editing-and-click-to-edit-the-field-that-is-also-a-label",
+        "author": "Acc.forsale",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 23:08:24 +0000",
+        "description": "AI disclosure: This post was drafted with AI assistance and reviewed for Acc.forsale. In place Inline editing turns a label into a field when you click it. R...",
+        "keywords": "inline, editing, click, field, acc, forsale, also, label",
+        "generated": "2026-12-29T23:18:10.906436",
+        "file": "inline-editing-and-click-to-edit-the-field-that-is-also-a-label.md"
     },
     {
         "title": "Microsoft agentically ports Copilot runtime to Rust for $120K",
@@ -73139,6 +73271,17 @@
         "keywords": "url, https, comments, github, nuked, reason, far, ability",
         "generated": "2026-11-20T23:51:31.225298",
         "file": "github-nuked-me-with-no-reason-and-so-far-no-ability-to-contact-a-human.md"
+    },
+    {
+        "title": "Retell AI vs Vapi vs All-In Voice Clouds: What 10,000 AI Call Minutes Actually Cost in 2027",
+        "slug": "retell-ai-vs-vapi-vs-all-in-voice-clouds-what-10000-ai-call-minutes-actually-cost-in-2027",
+        "author": "Jerry Abrahamson",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 23:08:19 +0000",
+        "description": "Full disclosure: I'm on the team at Chargezen, where we build Concierge. Below is the exact per-layer cost math—including where Retell AI and Vapi are genuin...",
+        "keywords": "voice, vapi, phone, retell, team, per, your, seat",
+        "generated": "2026-12-29T23:18:10.906630",
+        "file": "retell-ai-vs-vapi-vs-all-in-voice-clouds-what-10000-ai-call-minutes-actually-cost-in-2027.md"
     },
     {
         "title": "The Best AI Outsourcing Companies in 2026",
@@ -79915,6 +80058,17 @@
         "keywords": "intensity, system, dvorak, tropical, cyclone, satellite, bias, corrected",
         "generated": "2026-09-25T16:56:51.666431",
         "file": "climate-and-weather-technology-245.md"
+    },
+    {
+        "title": "QFEX guide: 24/7 US stock perpetuals, fees, funding and Python API (2026)",
+        "slug": "qfex-guide-247-us-stock-perpetuals-fees-funding-and-python-api-2026",
+        "author": "Anteater",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 23:13:21 +0000",
+        "description": "To trade US stock perpetuals 24/7 on QFEX, you post USDC margin, pick a market such as NVDA-USD or US500-USD, and go long or short on a perpetual futures con...",
+        "keywords": "price, qfex, usd, funding, market, you, order, can",
+        "generated": "2026-12-29T23:18:10.905351",
+        "file": "qfex-guide-247-us-stock-perpetuals-fees-funding-and-python-api-2026.md"
     },
     {
         "title": "AI Agent – TRMNL",
@@ -88218,6 +88372,17 @@
         "keywords": "url, https, com, comments, confessions, long, distance, sailor",
         "generated": "2026-08-11T02:05:22.145662",
         "file": "confessions-of-a-long-distance-sailor.md"
+    },
+    {
+        "title": "Your agent's blast radius is an architecture decision",
+        "slug": "your-agents-blast-radius-is-an-architecture-decision",
+        "author": "Nadeem Waez",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 23:09:40 +0000",
+        "description": "Two announcements on 29 December made the same point from opposite ends of the market: the interesting question about AI agents is no longer what they can an...",
+        "keywords": "agent, not, can, where, you, what, record, same",
+        "generated": "2026-12-29T23:18:10.908134",
+        "file": "your-agents-blast-radius-is-an-architecture-decision.md"
     },
     {
         "title": "I built a full-screen news reader that lives in the terminal",
@@ -108193,6 +108358,17 @@
         "file": "why-duckdb-20-is-faster.md"
     },
     {
+        "title": "A Starting Architecture for an LLM Chat App That Doesn't Make Things Up",
+        "slug": "a-starting-architecture-for-an-llm-chat-app-that-doesnt-make-things-up",
+        "author": "Kshyatisekhar Panda",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 23:08:15 +0000",
+        "description": "Most diagrams of an LLM chat app look the same. A frontend, an API, a model. Question goes in, answer comes out. That works for a demo. It falls apart the fi...",
+        "keywords": "data, answer, model, chat, app, you, what, user",
+        "generated": "2026-12-29T23:18:10.906864",
+        "file": "a-starting-architecture-for-an-llm-chat-app-that-doesnt-make-things-up.md"
+    },
+    {
         "title": "How I'd Run Bug Triage on 40 Defect Reports Before a Release: Lessons From Postgres 19",
         "slug": "how-id-run-bug-triage-on-40-defect-reports-before-a-release-lessons-from-postgres-19",
         "author": "Anna",
@@ -115222,6 +115398,17 @@
         "file": "semantic-kernel.md"
     },
     {
+        "title": "How to Get Chrome Web Store Extension Metadata, Permissions, and Reviews via API or Key-Free MCP in 2026",
+        "slug": "how-to-get-chrome-web-store-extension-metadata-permissions-and-reviews-via-api-or-key-free-mcp-in-2026",
+        "author": "FieldGrid",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 23:10:14 +0000",
+        "description": "Disclosure: I build FieldGrid, the remote MCP server and REST API used in the examples below. The Chrome Web Store hosts over 100,000 browser extensions with...",
+        "keywords": "mcp, extension, fieldgrid, api, com, chrome, store, web",
+        "generated": "2026-12-29T23:18:10.906192",
+        "file": "how-to-get-chrome-web-store-extension-metadata-permissions-and-reviews-via-api-or-key-free-mcp-in-2026.md"
+    },
+    {
         "title": "🚀 Taking on new web dev clients on Fiverr!",
         "slug": "taking-on-new-web-dev-clients-on-fiverr",
         "author": "Chesea",
@@ -119961,6 +120148,17 @@
         "keywords": "your, logs, agent, you, bash, code, access, who",
         "generated": "2026-08-25T01:36:16.222622",
         "file": "your-ai-agent-has-bash-access-whos-watching-the-logs.md"
+    },
+    {
+        "title": "Simulation of Gravitation",
+        "slug": "simulation-of-gravitation",
+        "author": "ibobev",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 21:01:40 +0000",
+        "description": "Article URL: https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/ Comments URL: https://news.ycombinator.com/item?id=51109911 Points: 14 ...",
+        "keywords": "simulation, gravitation, url, https, comments, article, www, wedesoft",
+        "generated": "2026-12-29T23:18:10.904376",
+        "file": "simulation-of-gravitation.md"
     },
     {
         "title": "Find Federal Contracts Before the RFP: Track SAM.gov Sources Sought Notices in Python",
@@ -134817,6 +135015,17 @@
         "file": "building-a-search-engine-for-4-languages-2-alphabets-and-107-messy-color-names-elasticsearch-pgvector-ciede2000.md"
     },
     {
+        "title": "I put a 22-lesson finance course inside a single HTML file",
+        "slug": "i-put-a-22-lesson-finance-course-inside-a-single-html-file",
+        "author": "Ashraf elkashef",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 23:08:50 +0000",
+        "description": "I put a 22-lesson finance course inside a single HTML file Most personal finance apps are dashboards. They show you last month as a chart and let you sort tr...",
+        "keywords": "file, they, you, what, one, course, journal, right",
+        "generated": "2026-12-29T23:18:10.906340",
+        "file": "i-put-a-22-lesson-finance-course-inside-a-single-html-file.md"
+    },
+    {
         "title": "A transcript is not a wall of text: timecodes, speaker labels and the formats worth exporting",
         "slug": "a-transcript-is-not-a-wall-of-text-timecodes-speaker-labels-and-the-formats-worth-exporting",
         "author": "Andrey Petrov",
@@ -145833,6 +146042,17 @@
         "keywords": "youtube, you, video, what, just, summary, out, there",
         "generated": "2026-08-30T16:26:18.040526",
         "file": "i-built-a-youtube-extension-people-download-it-all-over-the-world.md"
+    },
+    {
+        "title": "Why is everyone making the same game?",
+        "slug": "why-is-everyone-making-the-same-game",
+        "author": "chungusman",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 22:09:08 +0000",
+        "description": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 62 # Comment...",
+        "keywords": "why, everyone, making, same, game, url, https, com",
+        "generated": "2026-12-29T23:18:10.904158",
+        "file": "why-is-everyone-making-the-same-game.md"
     },
     {
         "title": "Why Choosing the Best EOR Provider Is a Strategic Decision, Not Just an HR One",
