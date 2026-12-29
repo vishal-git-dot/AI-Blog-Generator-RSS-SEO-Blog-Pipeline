@@ -14348,6 +14348,17 @@
         "file": "stop-storing-jwts-in-localstorage-a-production-grade-auth-architecture-with-express-redis.md"
     },
     {
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "slug": "anthropic-removes-claude-feature-that-silently-scanned-your-devices",
+        "author": "frabjoused",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 11:12:53 +0000",
+        "description": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombi...",
+        "keywords": "anthropic, claude, url, https, com, comments, removes, feature",
+        "generated": "2026-12-29T14:47:34.738271",
+        "file": "anthropic-removes-claude-feature-that-silently-scanned-your-devices.md"
+    },
+    {
         "title": "Xoay Proxy dân cư VN bằng Python/Node | BachHoaProxy",
         "slug": "xoay-proxy-dn-c-vn-bng-pythonnode-bachhoaproxy",
         "author": "Tấn Đạt",
@@ -24368,6 +24379,17 @@
         "keywords": "early, progress, drug, development, url, https, com, comments",
         "generated": "2026-10-27T22:00:01.238725",
         "file": "early-progress-on-accelerating-drug-development-with-claude.md"
+    },
+    {
+        "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+        "slug": "langlands-reciprocity-for-gl-over-number-fields-and-grand-riemann-hypothesis",
+        "author": "eab-",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 11:58:22 +0000",
+        "description": "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 69 # Comments: 22",
+        "keywords": "url, https, com, comments, langlands, reciprocity, over, number",
+        "generated": "2026-12-29T14:47:34.738152",
+        "file": "langlands-reciprocity-for-gl-over-number-fields-and-grand-riemann-hypothesis.md"
     },
     {
         "title": "BTC Verified CashApp Accounts-100% Verified & BTC Enable",
@@ -40582,6 +40604,17 @@
         "file": "memory-management-in-production-garbage-collection-leaks-and-optimization-across-languages.md"
     },
     {
+        "title": "Request ID Tracing and Consistent JSON Errors in FastAPI",
+        "slug": "request-id-tracing-and-consistent-json-errors-in-fastapi",
+        "author": "Vishal S P",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 14:25:22 +0000",
+        "description": "When an API user hits a 500 error in production, finding the exact server log line for that failure is painful if your logs and HTTP responses don't share a ...",
+        "keywords": "request, app, fastapi, logger, logging, get, headers, import",
+        "generated": "2026-12-29T14:47:34.739799",
+        "file": "request-id-tracing-and-consistent-json-errors-in-fastapi.md"
+    },
+    {
         "title": "More Than a Starting Point: How iTechGRC's iPS Connects Into the Full IBM GRC Ecosystem",
         "slug": "more-than-a-starting-point-how-itechgrcs-ips-connects-into-the-full-ibm-grc-ecosystem",
         "author": "itechgrc",
@@ -50329,6 +50362,17 @@
         "file": "building-a-crypto-signal-bot-with-ai-apis-2026-guide-2026-10-09-3.md"
     },
     {
+        "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+        "slug": "claimed-lean-proofs-of-langlands-reciprocity-grand-riemann-etc",
+        "author": "hedgehog0",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 13:22:29 +0000",
+        "description": "Article URL: https://github.com/constantterm/gln/tree/main Comments URL: https://news.ycombinator.com/item?id=51103319 Points: 52 # Comments: 6",
+        "keywords": "url, https, com, comments, claimed, lean, proofs, langlands",
+        "generated": "2026-12-29T14:47:34.738081",
+        "file": "claimed-lean-proofs-of-langlands-reciprocity-grand-riemann-etc.md"
+    },
+    {
         "title": "Turn OpenAI Dots Into Your Always-On Chief of Staff: A Developer's Guide",
         "slug": "turn-openai-dots-into-your-always-on-chief-of-staff-a-developers-guide",
         "author": "Lightning Developer",
@@ -53253,6 +53297,17 @@
         "keywords": "invoices, user, filter, can, count, tenant, query, counts",
         "generated": "2026-10-06T05:48:43.497032",
         "file": "counts-and-totals-need-the-same-authorization-filter-as-the-list.md"
+    },
+    {
+        "title": "How to Calculate Business Days Between Two Dates (Excel vs. Online)",
+        "slug": "how-to-calculate-business-days-between-two-dates-excel-vs-online",
+        "author": "datebetween",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 14:44:23 +0000",
+        "description": "How many business days are between these two dates? sounds trivial until two tools give you answers that differ by one — or by a whole holiday week. Here a...",
+        "keywords": "one, networkdays, days, dates, you, holiday, date, holidays",
+        "generated": "2026-12-29T14:47:34.743591",
+        "file": "how-to-calculate-business-days-between-two-dates-excel-vs-online.md"
     },
     {
         "title": "Vietnam AI & LLM Daily Briefing (Nov 14, 2026)",
@@ -68688,6 +68743,17 @@
         "file": "microsoft-killed-foxpro-in-2007-anyway-heres-foxpro-revived.md"
     },
     {
+        "title": "Automatisation IA en B2B : comment combiner Claude, MCP et n8n sans casser son CRM",
+        "slug": "automatisation-ia-en-b2b-comment-combiner-claude-mcp-et-n8n-sans-casser-son-crm",
+        "author": "Fathi Sehla",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 14:39:25 +0000",
+        "description": "Un chantier d'automatisation IA échoue souvent pour la même raison : l'équipe empile des prompts dans des scénarios fragiles, sans séparer la règle métier dé...",
+        "keywords": "claude, des, les, sur, marketing, par, mcp, code",
+        "generated": "2026-12-29T14:47:34.745184",
+        "file": "automatisation-ia-en-b2b-comment-combiner-claude-mcp-et-n8n-sans-casser-son-crm.md"
+    },
+    {
         "title": "The Mistake That Costs Most Affiliates $500/mo in Lost Commissions",
         "slug": "the-mistake-that-costs-most-affiliates-500mo-in-lost-commissions",
         "author": "justin nick",
@@ -71887,6 +71953,17 @@
         "file": "26-reviewer-agents-out-of-27-approved-a-test-that-can-never-fail-again.md"
     },
     {
+        "title": "DeepEval metrics: the full list, G-Eval, DAG and how to choose",
+        "slug": "deepeval-metrics-the-full-list-g-eval-dag-and-how-to-choose",
+        "author": "Shubham Palriwala",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 14:39:33 +0000",
+        "description": "DeepEval ships more than 50 ready-made metrics, and every one of them returns a score from 0 to 1 with a written reason, passing when the score reaches its t...",
+        "keywords": "metrics, deepeval, you, metric, score, your, eval, judge",
+        "generated": "2026-12-29T14:47:34.744986",
+        "file": "deepeval-metrics-the-full-list-g-eval-dag-and-how-to-choose.md"
+    },
+    {
         "title": "Your Pipeline Is 18.4h Behind: Catching Artificial Intelligence Sentiment Leads with Pulsebit",
         "slug": "your-pipeline-is-184h-behind-catching-artificial-intelligence-sentiment-leads-with-pulsebit",
         "author": "Pulsebit News Sentiment API",
@@ -73282,6 +73359,17 @@
         "keywords": "pdf, doc, flatten, metadata, page, bytes, const, file",
         "generated": "2026-11-29T20:13:43.841241",
         "file": "how-to-flatten-a-pdf-and-remove-hidden-metadata-without-uploading-confidential-files.md"
+    },
+    {
+        "title": "Pausing on India VIX spikes lowered my backtest's yearly return",
+        "slug": "pausing-on-india-vix-spikes-lowered-my-backtests-yearly-return",
+        "author": "Shashank Tickjury",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 14:34:58 +0000",
+        "description": "A filter can help a backtest in tougher checks, such as removing its best stocks, and still reduce the yearly return. That happened with a breakout system I ...",
+        "keywords": "vix, pause, india, filter, days, high, return, you",
+        "generated": "2026-12-29T14:47:34.738848",
+        "file": "pausing-on-india-vix-spikes-lowered-my-backtests-yearly-return.md"
     },
     {
         "title": "Advanced SAP MM Training with Live Projects & Guaranteed Placement Support",
@@ -80390,6 +80478,17 @@
         "file": "playwright-with-python-course-build-modern-automation-testing-skills.md"
     },
     {
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "slug": "sony-updates-playstation-privacy-policy-with-ai-rules-users-cant-opt-out-of",
+        "author": "g0xA52A2A",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 11:37:46 +0000",
+        "description": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: ht...",
+        "keywords": "sony, playstation, privacy, policy, opt, out, url, https",
+        "generated": "2026-12-29T14:47:34.738217",
+        "file": "sony-updates-playstation-privacy-policy-with-ai-rules-users-cant-opt-out-of.md"
+    },
+    {
         "title": "Shipped: Devil's Advocate Prompt Template for LLM Critiques",
         "slug": "shipped-devils-advocate-prompt-template-for-llm-critiques",
         "author": "ItsEvilDuck",
@@ -85798,6 +85897,17 @@
         "keywords": "session, time, route, proxy, exit, requests, test, same",
         "generated": "2026-08-21T01:40:10.055931",
         "file": "measure-residential-proxy-session-stickiness-without-assuming-a-stable-ip.md"
+    },
+    {
+        "title": "App Templates in 2026: We Priced All 56 on One Market (Free to $600, Middle $300)",
+        "slug": "app-templates-in-2026-we-priced-all-56-on-one-market-free-to-600-middle-300",
+        "author": "AladdinX",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 14:45:00 +0000",
+        "description": "App templates on the AladdinX Market range from free to $600. We counted all 56 on 22 December 2026: 8 are free, and the middle price is $300. The price foll...",
+        "keywords": "app, template, you, templates, market, free, your, what",
+        "generated": "2026-12-29T14:47:34.743449",
+        "file": "app-templates-in-2026-we-priced-all-56-on-one-market-free-to-600-middle-300.md"
     },
     {
         "title": "Why Image Compressors Strip Metadata — and How to Prevent It",
@@ -93862,6 +93972,17 @@
         "file": "my-og-image-generator-served-a-blank-png-to-40-of-slack-previews-the-cache-key-was-the-url-not-the-title.md"
     },
     {
+        "title": "I failed three times to find the dog in my sprite sheet. The dog wasn't in the picture.",
+        "slug": "i-failed-three-times-to-find-the-dog-in-my-sprite-sheet-the-dog-wasnt-in-the-picture",
+        "author": "phi_blankslate",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 14:26:07 +0000",
+        "description": "In August I spent three attempts trying to make a script cut a dog, a monkey and a bird out of one image. All three failed. I wrote down why, gave up, and mo...",
+        "keywords": "dog, frame, bird, three, monkey, one, none, sheet",
+        "generated": "2026-12-29T14:47:34.739611",
+        "file": "i-failed-three-times-to-find-the-dog-in-my-sprite-sheet-the-dog-wasnt-in-the-picture.md"
+    },
+    {
         "title": "Publish an AI-generated site by validating the code, build, hosting model, and deployment",
         "slug": "publish-an-ai-generated-site-by-validating-the-code-build-hosting-model-and-deployment",
         "author": "daibi",
@@ -95763,6 +95884,17 @@
         "keywords": "code, version, you, modules, more, data, short, grid",
         "generated": "2026-11-08T21:52:37.461309",
         "file": "how-much-data-can-a-qr-code-actually-hold.md"
+    },
+    {
+        "title": "I built a free paper-trading dashboard so beginners can practice in three steps",
+        "slug": "i-built-a-free-paper-trading-dashboard-so-beginners-can-practice-in-three-steps",
+        "author": "im J",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 14:42:43 +0000",
+        "description": "Following the US market can mean jumping between a charting site, a news feed, and an IPO calendar. Add an English-only interface and a complicated order for...",
+        "keywords": "can, stock, dashboard, three, you, first, simulated, steps",
+        "generated": "2026-12-29T14:47:34.743744",
+        "file": "i-built-a-free-paper-trading-dashboard-so-beginners-can-practice-in-three-steps.md"
     },
     {
         "title": "I Lost a Weekend to CORS Errors — Here's the Data-Backed Fix",
@@ -100913,6 +101045,17 @@
         "file": "in-browser-stm32-bare-metal-arduino-like-ide.md"
     },
     {
+        "title": "A Practical Way to Choose AI Tools for Education",
+        "slug": "a-practical-way-to-choose-ai-tools-for-education",
+        "author": "Aftab Ahmed",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 14:39:09 +0000",
+        "description": "There are many AI tools available, but trying every new tool can take time. A better approach is to start with a real task. For teachers, that task might be ...",
+        "keywords": "students, tools, teachers, tool, task, does, practical, education",
+        "generated": "2026-12-29T14:47:34.745280",
+        "file": "a-practical-way-to-choose-ai-tools-for-education.md"
+    },
+    {
         "title": "Qdrant Recall Inconsistency: It Took 300 Test Runs to Discover the Index Wasn't Refreshed",
         "slug": "qdrant-recall-inconsistency-it-took-300-test-runs-to-discover-the-index-wasnt-refreshed",
         "author": "BAOFUFAN",
@@ -101472,6 +101615,17 @@
         "keywords": "gemini, text, speech, url, https, models, comments, says",
         "generated": "2026-09-23T16:33:33.331560",
         "file": "gemini-38-text-to-speech-says-hello.md"
+    },
+    {
+        "title": "I Turned 16 Static 3D Clay PNGs Into 64 Transparent Animated GIFs With Python — Every File Under Slack's 128 KB Limit",
+        "slug": "i-turned-16-static-3d-clay-pngs-into-64-transparent-animated-gifs-with-python-every-file-under-slacks-128-kb-limit",
+        "author": "gjsdly1-star",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 14:31:45 +0000",
+        "description": "Sixteen 3D clay mochi reaction emojis used to sit still in my Slack and Discord as 512px transparent PNGs. I wanted them to loop — without a subscription ani...",
+        "keywords": "frame, every, transparent, emoji, clay, one, frames, alpha",
+        "generated": "2026-12-29T14:47:34.739100",
+        "file": "i-turned-16-static-3d-clay-pngs-into-64-transparent-animated-gifs-with-python-every-file-under-slacks-128-kb-limit.md"
     },
     {
         "title": "Benjamin Franklin's Alter Egos Gave Him the Most Freedom",
@@ -108325,6 +108479,17 @@
         "file": "simple-payment-tracker-for-one-on-one-tutoring-sessions.md"
     },
     {
+        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "slug": "google-says-attacker-copied-gemini-4-hydrogen-and-carbon-code",
+        "author": "acossta",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 14:16:35 +0000",
+        "description": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycomb...",
+        "keywords": "google, url, https, comments, says, attacker, copied, gemini",
+        "generated": "2026-12-29T14:47:34.737950",
+        "file": "google-says-attacker-copied-gemini-4-hydrogen-and-carbon-code.md"
+    },
+    {
         "title": "$2.5T has been wiped from US stocks",
         "slug": "25t-has-been-wiped-from-us-stocks",
         "author": "madihaa",
@@ -110710,6 +110875,17 @@
         "keywords": "webhook, signature, fastapi, you, your, background, payload, return",
         "generated": "2026-07-29T08:48:13.033151",
         "file": "build-a-webhook-receiver-with-fastapi.md"
+    },
+    {
+        "title": "OpenAI Agents SDK evals: how to evaluate an Agents SDK agent after the hosted Evals shutdown",
+        "slug": "openai-agents-sdk-evals-how-to-evaluate-an-agents-sdk-agent-after-the-hosted-evals-shutdown",
+        "author": "Shubham Palriwala",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 14:38:57 +0000",
+        "description": "To evaluate an OpenAI Agents SDK agent, write test cases in code: run each input through Runner.run , assert on result.final_output , check the tool calls an...",
+        "keywords": "agent, agents, sdk, openai, result, you, run, tool",
+        "generated": "2026-12-29T14:47:34.745753",
+        "file": "openai-agents-sdk-evals-how-to-evaluate-an-agents-sdk-agent-after-the-hosted-evals-shutdown.md"
     },
     {
         "title": "Best Open Source Finance Tools in 2026: Track Money, Keep It Private",
@@ -121052,6 +121228,17 @@
         "file": "tavily-vs-exa-vs-brave-search-i-ran-100-agentic-rag-queries-through-all-three.md"
     },
     {
+        "title": "Romania's RO e-Factura: CIUS-RO UBL 2.1, CUI mod 11, CNP, VAT 21/11 and 30 offline checks — roefactura.js (part 67)",
+        "slug": "romanias-ro-e-factura-cius-ro-ubl-21-cui-mod-11-cnp-vat-2111-and-30-offline-checks-roefacturajs-part-67",
+        "author": "Ongyeol Lab",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 14:45:51 +0000",
+        "description": "Romania was one of the first EU member states to make B2B e-invoicing mandatory — not merely reporting, but the invoice itself. Since 1 January 2024 Romanian...",
+        "keywords": "pass, var, inv, fail, invoice, length, buyer, vat",
+        "generated": "2026-12-29T14:47:34.742929",
+        "file": "romanias-ro-e-factura-cius-ro-ubl-21-cui-mod-11-cnp-vat-2111-and-30-offline-checks-roefacturajs-part-67.md"
+    },
+    {
         "title": "The Developer's Guide to AI Translation Without Going Broke",
         "slug": "the-developers-guide-to-ai-translation-without-going-broke",
         "author": "gentlenode",
@@ -122381,6 +122568,17 @@
         "keywords": "error, input, capture, step, when, can, const, response",
         "generated": "2026-11-03T00:47:43.477233",
         "file": "nodejs-api-errors-capture-resolve-and-rebuild-property-agent-cost.md"
+    },
+    {
+        "title": "LangGraph evaluation: final answers, trajectories, nodes and production evals",
+        "slug": "langgraph-evaluation-final-answers-trajectories-nodes-and-production-evals",
+        "author": "Shubham Palriwala",
+        "source": "devto_ai",
+        "published": "Tue, 29 Dec 2026 14:39:34 +0000",
+        "description": "To evaluate a LangGraph agent, test it at three levels: the final answer, the path it took, and the individual nodes that make decisions. Run the compiled gr...",
+        "keywords": "agent, you, langgraph, graph, run, tool, trajectory, node",
+        "generated": "2026-12-29T14:47:34.744291",
+        "file": "langgraph-evaluation-final-answers-trajectories-nodes-and-production-evals.md"
     },
     {
         "title": "What the Cash Flow Statement Reveals That Earnings Don't Using the Finance Toolkit",
@@ -127023,6 +127221,17 @@
         "keywords": "one, you, not, what, supplier, price, agent, first",
         "generated": "2026-08-31T22:41:18.927761",
         "file": "i-spent-three-weeks-sourcing-500-perfume-bottles-by-hand-then-i-built-an-agent-to-do-the-job.md"
+    },
+    {
+        "title": "Voice AI API Pricing in 2026: Vapi vs. Deepgram vs. Cartesia vs. ElevenLabs (Per-Minute Cost & TTFB Math)",
+        "slug": "voice-ai-api-pricing-in-2026-vapi-vs-deepgram-vs-cartesia-vs-elevenlabs-per-minute-cost-ttfb-math",
+        "author": "Orel Damari",
+        "source": "devto_webdev",
+        "published": "Tue, 29 Dec 2026 14:45:03 +0000",
+        "description": "Real-time AI phone agents break down the moment round-trip voice latency crosses 900 ms —and bundled per-minute markups can quietly double your monthly voice...",
+        "keywords": "deepgram, vapi, cartesia, min, voice, elevenlabs, minute, cost",
+        "generated": "2026-12-29T14:47:34.743134",
+        "file": "voice-ai-api-pricing-in-2026-vapi-vs-deepgram-vs-cartesia-vs-elevenlabs-per-minute-cost-ttfb-math.md"
     },
     {
         "title": "My useReducer Learning Journey: From 'What is this?' to Building Real Projects",
@@ -139127,6 +139336,17 @@
         "keywords": "not, where, reasoning, answer, leak, then, measured, exactly",
         "generated": "2026-07-06T10:49:20.342506",
         "file": "i-built-a-leak-scanner-then-measured-exactly-where-it-fails-heres-both.md"
+    },
+    {
+        "title": "Chatbot Development Frameworks Comparison: 7 Options",
+        "slug": "chatbot-development-frameworks-comparison-7-options",
+        "author": "Ai Journal Now",
+        "source": "devto_python",
+        "published": "Tue, 29 Dec 2026 14:37:56 +0000",
+        "description": "Last updated: December 29, 2026 In this chatbot development frameworks comparison, the short answer is: LangGraph for complex custom agents, LlamaIndex for a...",
+        "keywords": "you, free, your, bot, agents, can, microsoft, framework",
+        "generated": "2026-12-29T14:47:34.738575",
+        "file": "chatbot-development-frameworks-comparison-7-options.md"
     },
     {
         "title": "Part 12: The reviewer role check, and why a header is not authentication",
