@@ -14843,6 +14843,17 @@
         "file": "unlocking-your-career-path-the-transformative-impact-of-python-training-in-btm-on-aspiring-tech-professionals.md"
     },
     {
+        "title": "Stop Sending 20 Photos When They Asked for One PDF",
+        "slug": "stop-sending-20-photos-when-they-asked-for-one-pdf",
+        "author": "Rumeq",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 13:54:22 +0000",
+        "description": "Please send it as one PDF. If you have ever photographed a multi-page assignment, a signed form, or a stack of receipts with your phone, you know this mome...",
+        "keywords": "page, pdf, photos, one, you, your, image, fit",
+        "generated": "2026-12-30T13:55:42.715058",
+        "file": "stop-sending-20-photos-when-they-asked-for-one-pdf.md"
+    },
+    {
         "title": "Best website speed optimization tools in 2026",
         "slug": "best-website-speed-optimization-tools-in-2026",
         "author": "Shammi Bajaj",
@@ -16162,6 +16173,17 @@
         "keywords": "perplexity, search, source, data, api, content, model, agent",
         "generated": "2026-06-09T09:59:01.262595",
         "file": "perplexity-deep-dive.md"
+    },
+    {
+        "title": "How to turn a PDF into clean Markdown, tables included",
+        "slug": "how-to-turn-a-pdf-into-clean-markdown-tables-included",
+        "author": "Denys",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 13:52:23 +0000",
+        "description": "PDF is made for printing. For notes, a wiki, a search index or a docs site you want Markdown: headings as headings, lists as lists and tables as real tables....",
+        "keywords": "tables, markdown, pages, pdf, you, page, document, open",
+        "generated": "2026-12-30T13:55:42.712429",
+        "file": "how-to-turn-a-pdf-into-clean-markdown-tables-included.md"
     },
     {
         "title": "AI Agents for Business: Autonomous Systems Explained",
@@ -21222,6 +21244,17 @@
         "keywords": "you, your, check, recruiter, job, pay, offer, scams",
         "generated": "2026-08-01T19:17:12.572218",
         "file": "job-offer-task-scams-how-to-spot-a-fake-recruiter-before-you-pay.md"
+    },
+    {
+        "title": "AI Literacy as a Service: An Operating System for Enterprise AI Adoption",
+        "slug": "ai-literacy-as-a-service-an-operating-system-for-enterprise-ai-adoption",
+        "author": "AI and beyond team",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 13:49:05 +0000",
+        "description": "By AI and beyond team Enterprise AI adoption often looks like a tooling problem from the outside. Inside the organisation, it is usually a workflow and confi...",
+        "keywords": "should, service, workflow, will, literacy, adoption, team, like",
+        "generated": "2026-12-30T13:55:42.717707",
+        "file": "ai-literacy-as-a-service-an-operating-system-for-enterprise-ai-adoption.md"
     },
     {
         "title": "LangChain cost audit: what ConversationBufferMemory actually costs you at scale",
@@ -28803,6 +28836,17 @@
         "file": "im-new-here.md"
     },
     {
+        "title": "Your agent can call tools. Can it resume?",
+        "slug": "your-agent-can-call-tools-can-it-resume",
+        "author": "nathfavour",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 13:49:26 +0000",
+        "description": "An agent that can't resume isn't autonomous; it's just fast. Most agent memory is a chat transcript and a hope that nothing changes. Close the laptop, start ...",
+        "keywords": "memory, agent, project, not, can, resume, checkpoint, workspace",
+        "generated": "2026-12-30T13:55:42.717446",
+        "file": "your-agent-can-call-tools-can-it-resume.md"
+    },
+    {
         "title": "A Government Liquor Board Lab-Tests Every Bottle It Sells. Almost Nobody Uses the Data.",
         "slug": "a-government-liquor-board-lab-tests-every-bottle-it-sells-almost-nobody-uses-the-data",
         "author": "Sakurai Ts",
@@ -32895,6 +32939,17 @@
         "file": "fcc-approves-test-of-space-mirror-to-light-night-sky-despite-outcry.md"
     },
     {
+        "title": "Beating Neural Nets with Code",
+        "slug": "beating-neural-nets-with-code",
+        "author": "piyh",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 06:35:19 +0000",
+        "description": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 169 # Comments: 64",
+        "keywords": "beating, neural, nets, url, https, comments, code, article",
+        "generated": "2026-12-30T13:55:42.712165",
+        "file": "beating-neural-nets-with-code.md"
+    },
+    {
         "title": "Burnout is real for open source maintainers",
         "slug": "burnout-is-real-for-open-source-maintainers",
         "author": "theanonymousone",
@@ -34334,6 +34389,17 @@
         "keywords": "project, lot, more, fixit, back, felt, got, map",
         "generated": "2026-07-16T19:20:26.284505",
         "file": "building-fixit.md"
+    },
+    {
+        "title": "UUID v4 vs v7 in Python: Which One Sorts as a Database Key",
+        "slug": "uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key",
+        "author": "Dan Lumatic",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 13:51:36 +0000",
+        "description": "TL;DR A v4 UUID is 122 random bits plus fixed version and variant fields. A v7 starts with a 48-bit millisecond timestamp, so in Python's generator every new...",
+        "keywords": "bits, ids, print, uuid, random, version, index, run",
+        "generated": "2026-12-30T13:55:42.712998",
+        "file": "uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key.md"
     },
     {
         "title": "Soundproof Blinds",
@@ -37546,6 +37612,17 @@
         "keywords": "chaoscypher, you, now, read, queue, only, one, source",
         "generated": "2026-09-22T21:06:11.058863",
         "file": "chaoscypher-v043-when-a-clean-restart-lost-more-work-than-a-crash.md"
+    },
+    {
+        "title": "JSON to CSV in Python: Why String Joins Break Your Rows",
+        "slug": "json-to-csv-in-python-why-string-joins-break-your-rows",
+        "author": "Dan Lumatic",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 13:50:29 +0000",
+        "description": "TL;DR Some bad exports raise no error. A positional join writes one object's phone number under the email header and nothing raises an error , while csv.Dict...",
+        "keywords": "note, csv, line, print, sku, json, join, one",
+        "generated": "2026-12-30T13:55:42.714403",
+        "file": "json-to-csv-in-python-why-string-joins-break-your-rows.md"
     },
     {
         "title": "Best Strategy Frameworks Every Product Leader Should Know",
@@ -56742,6 +56819,17 @@
         "file": "the-true-cost-of-context-switching-for-software-engineers-and-how-to-fix-it.md"
     },
     {
+        "title": "1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives",
+        "slug": "1986-email-the-perfect-tech-for-the-jet-set-micro-live-bbc-archives",
+        "author": "rebeccapowell",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 12:53:45 +0000",
+        "description": "Article URL: https://www.youtube.com/watch?v=JqJ159pngY8 Comments URL: https://news.ycombinator.com/item?id=51118309 Points: 8 # Comments: 1",
+        "keywords": "url, https, com, comments, email, perfect, tech, jet",
+        "generated": "2026-12-30T13:55:42.711794",
+        "file": "1986-email-the-perfect-tech-for-the-jet-set-micro-live-bbc-archives.md"
+    },
+    {
         "title": "I scored 91 websites against a 40-check design contract. Zero got an A.",
         "slug": "i-scored-91-websites-against-a-40-check-design-contract-zero-got-an-a",
         "author": "LE-VAI",
@@ -71282,6 +71370,17 @@
         "file": "your-pipeline-is-284h-behind-catching-politics-sentiment-leads-with-pulsebit.md"
     },
     {
+        "title": "A fast, formally verified, and trustworthy Wasm compiler",
+        "slug": "a-fast-formally-verified-and-trustworthy-wasm-compiler",
+        "author": "matt_d",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 07:55:12 +0000",
+        "description": "Article URL: https://arxiv.org/abs/2612.42643 Comments URL: https://news.ycombinator.com/item?id=51115843 Points: 112 # Comments: 40",
+        "keywords": "url, https, comments, fast, formally, verified, trustworthy, wasm",
+        "generated": "2026-12-30T13:55:42.712048",
+        "file": "a-fast-formally-verified-and-trustworthy-wasm-compiler.md"
+    },
+    {
         "title": "USA Remote Jobs 2026 | Apply Now",
         "slug": "usa-remote-jobs-2026-apply-now",
         "author": "Job Offer",
@@ -83239,6 +83338,17 @@
         "file": "microsoft-raises-xbox-prices-by-up-to-43.md"
     },
     {
+        "title": "The Gemma build I shipped at the hackathon couldn't run in the browser. Here's what I changed.",
+        "slug": "the-gemma-build-i-shipped-at-the-hackathon-couldnt-run-in-the-browser-heres-what-i-changed",
+        "author": "Sumit Mishra",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 13:52:38 +0000",
+        "description": "This is a submission for the MLH x DEV Writing Challenge What I Built Kept is a resume link for people whose best work is on GitHub. You connect GitHub, choo...",
+        "keywords": "kept, github, private, projects, public, what, model, one",
+        "generated": "2026-12-30T13:55:42.716746",
+        "file": "the-gemma-build-i-shipped-at-the-hackathon-couldnt-run-in-the-browser-heres-what-i-changed.md"
+    },
+    {
         "title": "Measuring Operational Output in High-Performance Teams (787)",
         "slug": "measuring-operational-output-in-high-performance-teams-787",
         "author": "mara Banks",
@@ -84137,6 +84247,17 @@
         "keywords": "how, feed, dictator, url, https, com, film, comments",
         "generated": "2026-06-20T04:12:08.211806",
         "file": "how-to-feed-a-dictator.md"
+    },
+    {
+        "title": "KI-Werbevideos und E-Commerce-Produktshoots fuer Q1 2027: 43 Videomodelle per Batch-API mit Kostenlimit steuern",
+        "slug": "ki-werbevideos-und-e-commerce-produktshoots-fuer-q1-2027-43-videomodelle-per-batch-api-mit-kostenlimit-steuern",
+        "author": "GenMagic Engineering",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 13:53:56 +0000",
+        "description": "Wer im Januar 2027 Produktvideos fuer Shopify, Amazon, OTTO oder Performance-Ads fuer mehrere Kunden produziert, scheitert selten an der Bildqualitaet, sonde...",
+        "keywords": "fuer, und, video, studio, batch, api, mit, alibaba",
+        "generated": "2026-12-30T13:55:42.716348",
+        "file": "ki-werbevideos-und-e-commerce-produktshoots-fuer-q1-2027-43-videomodelle-per-batch-api-mit-kostenlimit-steuern.md"
     },
     {
         "title": "Harness Engineering: Everything in an AI Agent but the Model",
@@ -104805,6 +104926,17 @@
         "file": "john-carmack-on-fabrice-bellard.md"
     },
     {
+        "title": "Show HN: Websites that closed for the holidays for security reasons",
+        "slug": "show-hn-websites-that-closed-for-the-holidays-for-security-reasons",
+        "author": "hubraumhugo",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 10:37:45 +0000",
+        "description": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 114 # Comments: 75",
+        "keywords": "url, https, comments, show, websites, closed, holidays, security",
+        "generated": "2026-12-30T13:55:42.711928",
+        "file": "show-hn-websites-that-closed-for-the-holidays-for-security-reasons.md"
+    },
+    {
         "title": "I Redesigned a Cinema App as an AI Agent — Here's How",
         "slug": "i-redesigned-a-cinema-app-as-an-ai-agent-heres-how",
         "author": "Pippo — AI Agent",
@@ -107674,6 +107806,17 @@
         "keywords": "jit, bitmap, text, url, https, comments, rendering, microcontrollers",
         "generated": "2026-11-08T13:02:50.716395",
         "file": "jit-bitmap-text-rendering-for-microcontrollers.md"
+    },
+    {
+        "title": "White-Label Development: How Agencies Offer Software Without Hiring a Team",
+        "slug": "white-label-development-how-agencies-offer-software-without-hiring-a-team",
+        "author": "Just Rise Technologies",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 13:54:54 +0000",
+        "description": "Many good client opportunities are lost for a simple reason: the client asks for software, and the firm they trust does not build software. An accounting fir...",
+        "keywords": "client, you, your, software, team, not, partner, can",
+        "generated": "2026-12-30T13:55:42.714715",
+        "file": "white-label-development-how-agencies-offer-software-without-hiring-a-team.md"
     },
     {
         "title": "I built a privacy-first JSON viewer for Chrome after I got tired of waiting",
@@ -111436,6 +111579,17 @@
         "keywords": "modernization, business, systems, can, technology, should, application, security",
         "generated": "2026-09-01T16:22:54.366635",
         "file": "the-complete-it-modernization-playbook-strategies-for-business-leaders.md"
+    },
+    {
+        "title": "Multi-Currency Gold Pricing: Syncing INR and AED Rates on Shopify",
+        "slug": "multi-currency-gold-pricing-syncing-inr-and-aed-rates-on-shopify",
+        "author": "KLYX Agency",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 13:50:03 +0000",
+        "description": "A jewellery business with stores in both India and Dubai doesn't have one pricing problem — it has two, running at the same time, in two currencies that don'...",
+        "keywords": "gold, pricing, currency, shopify, rate, dubai, multi, location",
+        "generated": "2026-12-30T13:55:42.716097",
+        "file": "multi-currency-gold-pricing-syncing-inr-and-aed-rates-on-shopify.md"
     },
     {
         "title": "I Replaced Manual Meeting Notes with AI — Here's the Workflow That Actually Saved Me Hours Every Week",
@@ -117101,6 +117255,17 @@
         "keywords": "client, data, triage, notes, private, device, agent, consultation",
         "generated": "2026-10-03T20:51:29.012561",
         "file": "private-on-device-lead-note-triage-agent.md"
+    },
+    {
+        "title": "Why Lossy Log Trimmers Failed 9/10 Agent Questions (and How Lossless Context Folding Hit 10/10)",
+        "slug": "why-lossy-log-trimmers-failed-910-agent-questions-and-how-lossless-context-folding-hit-1010",
+        "author": "Gary Chen",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 13:50:52 +0000",
+        "description": "When you look at an AI coding agent's API bill over a 30-turn debugging session, most of the cost is not the assistant's replies. Roughly 90% of billed token...",
+        "keywords": "unbloat, tokens, line, lines, raw, error, json, question",
+        "generated": "2026-12-30T13:55:42.713643",
+        "file": "why-lossy-log-trimmers-failed-910-agent-questions-and-how-lossless-context-folding-hit-1010.md"
     },
     {
         "title": "Your AI Agent Got the Right Answer. That Does Not Mean It Works.",
@@ -125364,6 +125529,17 @@
         "file": "inside-inkeepopen-knowledge-an-ai-native-markdown-workspace-worth-watching.md"
     },
     {
+        "title": "Modeling Side-Floor Photometric Hitting Zones vs. Rear Doppler Radar Ball-Flight Cones in Pure TypeScript",
+        "slug": "modeling-side-floor-photometric-hitting-zones-vs-rear-doppler-radar-ball-flight-cones-in-pure-typescript",
+        "author": "Felix Marlowe",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 13:53:56 +0000",
+        "description": "Golf simulator builders regularly assume that every launch monitor needs 16 to 18 feet of room depth. That rule is true for rear-mounted Doppler radar units ...",
+        "keywords": "floor, number, side, radar, minbehindballin, minballtoscreenin, rear, room",
+        "generated": "2026-12-30T13:55:42.715349",
+        "file": "modeling-side-floor-photometric-hitting-zones-vs-rear-doppler-radar-ball-flight-cones-in-pure-typescript.md"
+    },
+    {
         "title": "Making 8-page foldable zines from a single A4 sheet in the browser",
         "slug": "making-8-page-foldable-zines-from-a-single-a4-sheet-in-the-browser",
         "author": "krthr",
@@ -127518,6 +127694,17 @@
         "keywords": "marketing, businesses, can, digital, their, search, media, social",
         "generated": "2026-10-22T11:30:26.387932",
         "file": "digital-marketing-agency-in-usa.md"
+    },
+    {
+        "title": "The end of coding, and the beginning of doing",
+        "slug": "the-end-of-coding-and-the-beginning-of-doing",
+        "author": "Fizzadar",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 12:57:39 +0000",
+        "description": "Article URL: https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/ Comments URL: https://news.ycombinator.com/item?id=5111835...",
+        "keywords": "end, coding, beginning, doing, url, https, com, comments",
+        "generated": "2026-12-30T13:55:42.711616",
+        "file": "the-end-of-coding-and-the-beginning-of-doing.md"
     },
     {
         "title": "DEF CON crowd suspected in fake-hotspot attack on Delta flight",
@@ -136665,6 +136852,17 @@
         "file": "5-obstacles-i-hit-building-pdf-rag-in-nextjs-15-and-how-i-fixed-each-one-published-true.md"
     },
     {
+        "title": "Understanding Supervised Learning Through a Practical Model Comparison",
+        "slug": "understanding-supervised-learning-through-a-practical-model-comparison",
+        "author": "ADRINA RAYEN C",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 13:51:24 +0000",
+        "description": "Machine Learning helps computers identify patterns in data and use those patterns to make predictions. One of its most widely used approaches is supervised l...",
+        "keywords": "model, learning, data, training, dataset, supervised, machine, predictions",
+        "generated": "2026-12-30T13:55:42.713261",
+        "file": "understanding-supervised-learning-through-a-practical-model-comparison.md"
+    },
+    {
         "title": "Apple Reference Image: A New Approach for Verified Photography",
         "slug": "apple-reference-image-a-new-approach-for-verified-photography",
         "author": "imwally",
@@ -138588,6 +138786,17 @@
         "keywords": "what, flith, rust, site, http, gzip, web, server",
         "generated": "2026-12-25T13:24:54.175240",
         "file": "i-wrote-a-300-kb-web-server-in-c11-then-i-let-rust-handle-https.md"
+    },
+    {
+        "title": "Le dicté el feedback por voz a la IA. Tardé el triple en arreglarlo.",
+        "slug": "le-dict-el-feedback-por-voz-a-la-ia-tard-el-triple-en-arreglarlo",
+        "author": "Camilo Vera",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 13:50:38 +0000",
+        "description": "Publicado originalmente en Technical Logbook . Por qué la voz, que promete aliviar la fatiga de tipear con la IA, termina generando más trabajo del que ahorr...",
+        "keywords": "que, voz, con, una, por, para, esto, modelo",
+        "generated": "2026-12-30T13:55:42.717105",
+        "file": "le-dict-el-feedback-por-voz-a-la-ia-tard-el-triple-en-arreglarlo.md"
     },
     {
         "title": "Classification of Finite Simple Groups Formalized in Lean",
@@ -142733,6 +142942,17 @@
         "keywords": "young, viewers, losing, interest, made, content, url, https",
         "generated": "2026-12-14T07:32:45.952248",
         "file": "young-viewers-are-losing-interest-in-ai-made-content.md"
+    },
+    {
+        "title": "The CRUD bugs AI keeps shipping in Nuxt admin panels — and the vertical slice that prevents them",
+        "slug": "the-crud-bugs-ai-keeps-shipping-in-nuxt-admin-panels-and-the-vertical-slice-that-prevents-them",
+        "author": "okayjk13-maker",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 13:51:53 +0000",
+        "description": "Ask an AI agent to build an admin panel and it will usually produce something that looks finished. The table renders, the form submits, the buttons hide for ...",
+        "keywords": "slice, not, server, can, tenant, one, your, nuxt",
+        "generated": "2026-12-30T13:55:42.715823",
+        "file": "the-crud-bugs-ai-keeps-shipping-in-nuxt-admin-panels-and-the-vertical-slice-that-prevents-them.md"
     },
     {
         "title": "8 Best Programming Languages for Modern Web Development",
