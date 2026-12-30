@@ -10168,6 +10168,17 @@
         "file": "it-worked-locally-but-did-it-match-staging-meet-difflens.md"
     },
     {
+        "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+        "slug": "usg-follow-up-joint-statement-on-post-quantum-cryptography",
+        "author": "ledoge",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 22:10:02 +0000",
+        "description": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-crypto...",
+        "keywords": "press, usg, follow, joint, statement, post, quantum, cryptography",
+        "generated": "2026-12-30T23:26:39.416826",
+        "file": "usg-follow-up-joint-statement-on-post-quantum-cryptography.md"
+    },
+    {
         "title": "Write code like a human will maintain it",
         "slug": "write-code-like-a-human-will-maintain-it",
         "author": "ScottWRobinson",
@@ -24524,6 +24535,17 @@
         "file": "octo-browser-the-professional-choice-for-multi-accounting-and-fingerprint-protection.md"
     },
     {
+        "title": "Your Invitation Is Probably Costing You More Than It Should",
+        "slug": "your-invitation-is-probably-costing-you-more-than-it-should",
+        "author": "Jis Johnson",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 23:17:31 +0000",
+        "description": "Digital vs printed invitations, compared honestly — on cost, time, waste, RSVPs, and the things paper still does better. Few party-planning questions start m...",
+        "keywords": "digital, you, paper, invitation, can, your, guests, guest",
+        "generated": "2026-12-30T23:26:39.421680",
+        "file": "your-invitation-is-probably-costing-you-more-than-it-should.md"
+    },
+    {
         "title": "World Train Map – 1247 train routes around the world",
         "slug": "world-train-map-1247-train-routes-around-the-world",
         "author": "Flightmussy",
@@ -30321,6 +30343,17 @@
         "file": "blogger-triumphs-over-photographer-in-copyright-clash.md"
     },
     {
+        "title": "Python lstrip can turn two names into the same key",
+        "slug": "python-lstrip-can-turn-two-names-into-the-same-key",
+        "author": "Egor Sivchik",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 23:12:08 +0000",
+        "description": "An import needs to turn prod-order into order. Passing prod- to Python’s lstrip looks plausible, but it returns er. It returns er for prod-er too. If both ...",
+        "keywords": "prod, order, name, python, prefix, lstrip, one, characters",
+        "generated": "2026-12-30T23:26:39.420506",
+        "file": "python-lstrip-can-turn-two-names-into-the-same-key.md"
+    },
+    {
         "title": "Anthropic's Scion is heavily inspired by Mononoke",
         "slug": "anthropics-scion-is-heavily-inspired-by-mononoke",
         "author": "sunshowers",
@@ -31894,6 +31927,17 @@
         "file": "handbookmd-shows-that-long-policy-documents-do-not-reliably-govern-agents.md"
     },
     {
+        "title": "Building LocalPro: a marketplace to find and book trusted local pros",
+        "slug": "building-localpro-a-marketplace-to-find-and-book-trusted-local-pros",
+        "author": "ghost30mi-afk",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 23:15:59 +0000",
+        "description": "We just launched LocalPro — Local Services Marketplace , a new English-only website for finding and booking local professionals: 👉 Try LocalPro The problem F...",
+        "keywords": "local, marketplace, localpro, pros, booking, what, services, can",
+        "generated": "2026-12-30T23:26:39.421830",
+        "file": "building-localpro-a-marketplace-to-find-and-book-trusted-local-pros.md"
+    },
+    {
         "title": "React 19.3 ViewTransition: Animate State Without Losing It",
         "slug": "react-193-viewtransition-animate-state-without-losing-it",
         "author": "Parsa Jiravand",
@@ -33377,6 +33421,17 @@
         "keywords": "ftc, boss, khan, break, out, handcuffs, ceos, citing",
         "generated": "2026-09-15T04:21:15.139508",
         "file": "ex-ftc-boss-khan-break-out-the-handcuffs-for-ai-ceos-citing-1934-precedent.md"
+    },
+    {
+        "title": "The path to AI FDE #84: What a Forward Deployed Engineer does (as I understand it so far)",
+        "slug": "the-path-to-ai-fde-84-what-a-forward-deployed-engineer-does-as-i-understand-it-so-far",
+        "author": "Dhanush Kumar Sivaji",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 23:21:38 +0000",
+        "description": "Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. #83 mapped an engagement in five phases. Who’s the pers...",
+        "keywords": "postings, both, fde, production, anthropic, what, read, two",
+        "generated": "2026-12-30T23:26:39.423338",
+        "file": "the-path-to-ai-fde-84-what-a-forward-deployed-engineer-does-as-i-understand-it-so-far.md"
     },
     {
         "title": "Recover a globe image's projection centre from its own pixels, to prove it points where it claims",
@@ -36941,6 +36996,17 @@
         "keywords": "mini, caveling, url, https, news, comments, post, trained",
         "generated": "2026-12-02T01:49:19.503377",
         "file": "caveling-2-mini-post-trainedfine-tuned-inkling-2-mini.md"
+    },
+    {
+        "title": "Shipping Typed A2UI 1.0 Permit Surfaces in Zero-Dependency Python (+ LiteRT-LM Edge & Cloud Run ew1)",
+        "slug": "shipping-typed-a2ui-10-permit-surfaces-in-zero-dependency-python-litert-lm-edge-cloud-run-ew1",
+        "author": "Jerome Paquay",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 23:14:13 +0000",
+        "description": "Builder Companion for Split-Flap Boards, Not Spray Paint: Typed Agent UIs with A2UI 1.0 on web3.netdev.be ( 2026-12-30 ). Read the main tutorial for the desi...",
+        "keywords": "str, findings, dossier, html, path, append, list, get",
+        "generated": "2026-12-30T23:26:39.418784",
+        "file": "shipping-typed-a2ui-10-permit-surfaces-in-zero-dependency-python-litert-lm-edge-cloud-run-ew1.md"
     },
     {
         "title": "RAG in production: the failure modes nobody warns you about",
@@ -43649,6 +43715,17 @@
         "keywords": "una, que, para, cada, con, bot, python, tarea",
         "generated": "2026-08-19T18:41:33.265779",
         "file": "automatiza-tareas-repetitivas-con-un-bot-en-python.md"
+    },
+    {
+        "title": "AI Agent Liability and Runtime Controls: What Four Governments Require",
+        "slug": "ai-agent-liability-and-runtime-controls-what-four-governments-require",
+        "author": "Vinny Barreca",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 23:20:29 +0000",
+        "description": "South Korea's Personal Information Protection Commission published agentic AI guidance on December 28, 2026, and the line that matters is one sentence: the c...",
+        "keywords": "agent, not, what, approval, class, liability, december, user",
+        "generated": "2026-12-30T23:26:39.424129",
+        "file": "ai-agent-liability-and-runtime-controls-what-four-governments-require.md"
     },
     {
         "title": "Vega",
@@ -57697,6 +57774,17 @@
         "keywords": "butterflies, use, optical, illusions, dodge, predators, url, https",
         "generated": "2026-10-02T05:02:05.612424",
         "file": "butterflies-use-optical-illusions-to-dodge-predators.md"
+    },
+    {
+        "title": "Building My Second Brain (Part 4): Making a 1.5B Model Answer From Your Notes",
+        "slug": "building-my-second-brain-part-4-making-a-15b-model-answer-from-your-notes",
+        "author": "Alberto Talone",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 23:13:52 +0000",
+        "description": "TL;DR Phase 4 adds /ask : a question goes in, an answer with cited notes comes out, generated by a 1.5B model on a Hailo-10H , on the Pi. The code is in brai...",
+        "keywords": "model, not, one, note, answer, question, answers, vault",
+        "generated": "2026-12-30T23:26:39.422444",
+        "file": "building-my-second-brain-part-4-making-a-15b-model-answer-from-your-notes.md"
     },
     {
         "title": "AI Is Making Us More Capable. Is It Making Us Less Capable Too?",
@@ -73757,6 +73845,17 @@
         "file": "jai-audit-mon-propre-site-sur-les-106-critres-du-rgaa-ce-que-loutil-trouve-seul-et-ce-quil-rate.md"
     },
     {
+        "title": "Two Stored Grant Records, One Identical Editor Screen",
+        "slug": "two-stored-grant-records-one-identical-editor-screen",
+        "author": "Finley Sun",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 23:21:14 +0000",
+        "description": "An access review often arrives as a screenshot: a team model is enabled, both grant lists look empty, and someone asks who removed access. That screen suppor...",
+        "keywords": "true, editor, enabled, empty, server, record, authorization, stored",
+        "generated": "2026-12-30T23:26:39.421001",
+        "file": "two-stored-grant-records-one-identical-editor-screen.md"
+    },
+    {
         "title": "How I Built a Real-Time Sports Stats Tracker: One month, two record transfers why English midfielders are in demand",
         "slug": "how-i-built-a-real-time-sports-stats-tracker-one-month-two-record-transfers-why-english-midfielders-are-in-demand",
         "author": "Muhammad Bin Nazeer",
@@ -75416,6 +75515,17 @@
         "keywords": "letter, job, description, cover, posting, you, real, your",
         "generated": "2026-07-05T03:58:51.639340",
         "file": "i-built-a-cover-letter-generator-that-mirrors-the-actual-job-posting.md"
+    },
+    {
+        "title": "The path to AI FDE #83: The agent delivery lifecycle in five phases, and the FDE's job in each",
+        "slug": "the-path-to-ai-fde-83-the-agent-delivery-lifecycle-in-five-phases-and-the-fdes-job-in-each",
+        "author": "Dhanush Kumar Sivaji",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 23:19:57 +0000",
+        "description": "Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. Sections 14 to 16 were about building an agent. Section...",
+        "keywords": "self, you, phase, fde, phases, evaluate, prototype, five",
+        "generated": "2026-12-30T23:26:39.424489",
+        "file": "the-path-to-ai-fde-83-the-agent-delivery-lifecycle-in-five-phases-and-the-fdes-job-in-each.md"
     },
     {
         "title": "Qwen 4 Chinese Characters: A Fix Tested in 15 Languages",
@@ -79662,6 +79772,17 @@
         "keywords": "grid, columns, css, rows, property, template, two, dimensional",
         "generated": "2026-07-27T14:47:54.559839",
         "file": "css-grid.md"
+    },
+    {
+        "title": "How to Install Anubis on SteamOS",
+        "slug": "how-to-install-anubis-on-steamos",
+        "author": "xena",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 23:00:52 +0000",
+        "description": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 7 # Comments: 0",
+        "keywords": "anubis, url, https, comments, how, install, steamos, article",
+        "generated": "2026-12-30T23:26:39.416438",
+        "file": "how-to-install-anubis-on-steamos.md"
     },
     {
         "title": "Parental device use and the adolescent-caregiver attachment bond",
@@ -90013,6 +90134,17 @@
         "file": "rstar2-agent-agentic-reasoning-technical-report.md"
     },
     {
+        "title": "A New Year resolution for data files: open one in a text editor first",
+        "slug": "a-new-year-resolution-for-data-files-open-one-in-a-text-editor-first",
+        "author": "sai arun kumar katherashala",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 23:05:29 +0000",
+        "description": "Most binary data files ask for blind trust. You cannot see the schema, the row count, or even whether the file is what its name claims until a library opens ...",
+        "keywords": "kore, data, file, you, row, header, not, text",
+        "generated": "2026-12-30T23:26:39.420691",
+        "file": "a-new-year-resolution-for-data-files-open-one-in-a-text-editor-first.md"
+    },
+    {
         "title": "Where to Buy Verified Zelle Accounts Online: A Complete Safety Guide",
         "slug": "where-to-buy-verified-zelle-accounts-online-a-complete-safety-guide",
         "author": "Amber Pierce",
@@ -91673,6 +91805,17 @@
         "keywords": "you, file, one, first, than, save, browser, editor",
         "generated": "2026-10-31T17:12:26.639277",
         "file": "whats-inside-an-enshrouded-ksd-save-file-and-how-i-parse-it-in-the-browser.md"
+    },
+    {
+        "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+        "slug": "slopbench-model-judges-prefer-revised-essays-69-100-human-raters-only-8",
+        "author": "stinger",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 22:34:47 +0000",
+        "description": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 13 # Comments: 1",
+        "keywords": "url, https, comments, slopbench, model, judges, prefer, revised",
+        "generated": "2026-12-30T23:26:39.416762",
+        "file": "slopbench-model-judges-prefer-revised-essays-69-100-human-raters-only-8.md"
     },
     {
         "title": "InsForge Teaches AI Agents to Run Your Backend. It Hasn't Learned to Keep Postgres Alive Yet.",
@@ -104156,6 +104299,17 @@
         "file": "i-fixed-the-ai-commit-messages-problem-in-20-lines-of-python.md"
     },
     {
+        "title": "A reviewer said my $39 React AI UI kit was hard to justify — so I rebuilt it around the Vercel AI SDK",
+        "slug": "a-reviewer-said-my-39-react-ai-ui-kit-was-hard-to-justify-so-i-rebuilt-it-around-the-vercel-ai-sdk",
+        "author": "Boseok Park",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 23:23:02 +0000",
+        "description": "On December 26 I released Crisp AI UI Kit — 24 React + TypeScript + Tailwind/shadcn components for AI chat and agent screens. Prompt composer, chat bubble, m...",
+        "keywords": "sdk, kit, components, chat, approval, page, crisp, tool",
+        "generated": "2026-12-30T23:26:39.422955",
+        "file": "a-reviewer-said-my-39-react-ai-ui-kit-was-hard-to-justify-so-i-rebuilt-it-around-the-vercel-ai-sdk.md"
+    },
+    {
         "title": "Why AI Projects Fail Before They Even Begin",
         "slug": "why-ai-projects-fail-before-they-even-begin",
         "author": "Spohia Smith",
@@ -107212,6 +107366,17 @@
         "keywords": "page, html, every, first, one, font, tags, same",
         "generated": "2026-11-21T18:56:47.822553",
         "file": "my-first-website-was-ugly-and-it-worked.md"
+    },
+    {
+        "title": "Running Windows NT on a PlayStation 2",
+        "slug": "running-windows-nt-on-a-playstation-2",
+        "author": "zdw",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 22:37:27 +0000",
+        "description": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 5 # Comments: 0",
+        "keywords": "url, https, com, comments, running, windows, playstation, article",
+        "generated": "2026-12-30T23:26:39.416696",
+        "file": "running-windows-nt-on-a-playstation-2.md"
     },
     {
         "title": "How to Trim Audio for a Maple Lagoon Video — Free, in Your Browser",
@@ -120744,6 +120909,17 @@
         "file": "data-engineering-manager-interview-prep-people-roadmaps-platform-vs-product-trade-offs.md"
     },
     {
+        "title": "Before Deleting a Group, Inventory Model Editor References",
+        "slug": "before-deleting-a-group-inventory-model-editor-references",
+        "author": "Sam Yang",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 23:21:00 +0000",
+        "description": "A group cleanup can look safe when no one has opened the affected model pages: the directory changes, but model editor references to that group ID may still ...",
+        "keywords": "editor, model, not, group, groupids, directory, references, one",
+        "generated": "2026-12-30T23:26:39.423622",
+        "file": "before-deleting-a-group-inventory-model-editor-references.md"
+    },
+    {
         "title": "DiffusionBench: Towards Holistic Evaluation of Generative Diffusion Transformers",
         "slug": "diffusionbench-towards-holistic-evaluation-of-generative-diffusion-transformers",
         "author": "ilreb",
@@ -124911,6 +125087,17 @@
         "keywords": "you, not, path, your, eval, root, laptop, model",
         "generated": "2026-09-13T20:34:31.562512",
         "file": "if-your-eval-shares-your-laptop-discard-the-score.md"
+    },
+    {
+        "title": "NIST – Cryptographic Algorithm Transitions",
+        "slug": "nist-cryptographic-algorithm-transitions",
+        "author": "jacobedawson",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 22:47:32 +0000",
+        "description": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 58 # Comments: 4",
+        "keywords": "nist, transitions, url, https, comments, cryptographic, algorithm, article",
+        "generated": "2026-12-30T23:26:39.416608",
+        "file": "nist-cryptographic-algorithm-transitions.md"
     },
     {
         "title": "Permission Audit CLI: Find World-Writable Files in Python",
@@ -129797,6 +129984,17 @@
         "file": "i-built-a-three-agent-ai-training-simulator-on-telegram-heres-how-it-works.md"
     },
     {
+        "title": "The path to AI FDE #81: Evaluating agents: answers and trajectories",
+        "slug": "the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories",
+        "author": "Dhanush Kumar Sivaji",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 23:16:31 +0000",
+        "description": "Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. #52 asked “how do you know your LLM app works?” Agents ...",
+        "keywords": "path, answer, steps, trajectory, pass, right, four, tools",
+        "generated": "2026-12-30T23:26:39.417298",
+        "file": "the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories.md"
+    },
+    {
         "title": "Wiring Local Memory Into Your Stack via MCP: A Practical Walkthrough",
         "slug": "wiring-local-memory-into-your-stack-via-mcp-a-practical-walkthrough",
         "author": "qianqiuwanzi",
@@ -134562,6 +134760,17 @@
         "keywords": "amazon, data, center, url, https, com, comments, new",
         "generated": "2026-08-08T12:58:39.633238",
         "file": "new-amazon-data-center-is-set-to-have-the-most-polluting-power-plant-in-the-us.md"
+    },
+    {
+        "title": "We put three AI models in the browser, with no server. Here is what broke",
+        "slug": "we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke",
+        "author": "Muthasif Khan",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 23:19:15 +0000",
+        "description": "Most free AI tools stop being free after a few uses, because every use costs the owner server time. We wanted small tools on our site without accounts and ...",
+        "keywords": "voice, model, voices, background, seconds, text, webgpu, not",
+        "generated": "2026-12-30T23:26:39.421190",
+        "file": "we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke.md"
     },
     {
         "title": "AI Technology Behind Google Veo 3: Close the Coordination Gap",
@@ -142295,6 +142504,17 @@
         "keywords": "your, apify, mcp, server, railway, you, url, token",
         "generated": "2026-07-28T02:55:11.509863",
         "file": "self-host-the-apify-mcp-server-on-railway-for-ai-web-scraping.md"
+    },
+    {
+        "title": "Building endstate_eval_harness.py: Catching Post-Restart Agent Regressions with Zero Dependencies",
+        "slug": "building-endstateevalharnesspy-catching-post-restart-agent-regressions-with-zero-dependencies",
+        "author": "Jerome Paquay",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 23:13:09 +0000",
+        "description": "Builder Companion for The Agent Said Fixed; The Database Disagreed on web3.netdev.be ( 2026-12-28 ). Read the essay for the benchmark critique and trade-offs...",
+        "keywords": "str, true, args, none, passed, scenario, return, http",
+        "generated": "2026-12-30T23:26:39.420291",
+        "file": "building-endstateevalharnesspy-catching-post-restart-agent-regressions-with-zero-dependencies.md"
     },
     {
         "title": "A Telegram bot for restocks and price drops: JSON-LD first, CSS selectors as a fallback",
