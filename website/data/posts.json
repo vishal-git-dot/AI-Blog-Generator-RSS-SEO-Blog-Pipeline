@@ -2319,6 +2319,17 @@
         "file": "rust-anything-12-174.md"
     },
     {
+        "title": "HLS vs JPEG Snapshots for Live Webcams: Bandwidth, Latency, and What to Serve",
+        "slug": "hls-vs-jpeg-snapshots-for-live-webcams-bandwidth-latency-and-what-to-serve",
+        "author": "World Eye",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 05:39:03 +0000",
+        "description": "HLS vs JPEG Snapshots for Live Webcams: Bandwidth, Latency, and What to Serve For a live webcam on the web you have two honest choices: stream real video wit...",
+        "keywords": "camera, hls, live, snapshots, snapshot, frame, viewer, one",
+        "generated": "2026-12-30T05:45:00.652362",
+        "file": "hls-vs-jpeg-snapshots-for-live-webcams-bandwidth-latency-and-what-to-serve.md"
+    },
+    {
         "title": "Self-Hosting A Model Is Easy, Self-Hosting An Agent Is Not",
         "slug": "self-hosting-a-model-is-easy-self-hosting-an-agent-is-not",
         "author": "Paul Crinigan",
@@ -8169,6 +8180,17 @@
         "file": "how-ai-split-design-work-into-four-distinct-stages.md"
     },
     {
+        "title": "Context Layer for AI Agents: The Missing Intelligence Behind Smarter Enterprise AI",
+        "slug": "context-layer-for-ai-agents-the-missing-intelligence-behind-smarter-enterprise-ai",
+        "author": "EzInsights AI",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 05:43:36 +0000",
+        "description": "Introduction: The Intelligence Gap in Modern AI Agents Artificial intelligence is changing how businesses analyze information, automate workflows, and make d...",
+        "keywords": "business, enterprise, agents, information, data, context, knowledge, intelligence",
+        "generated": "2026-12-30T05:45:00.653817",
+        "file": "context-layer-for-ai-agents-the-missing-intelligence-behind-smarter-enterprise-ai.md"
+    },
+    {
         "title": "Those Share Buttons Are Guessing What's On My Phone",
         "slug": "those-share-buttons-are-guessing-whats-on-my-phone",
         "author": "Parsa Jiravand",
@@ -8387,6 +8409,17 @@
         "keywords": "part, one, platform, series, build, five, parts, first",
         "generated": "2026-12-02T01:49:19.508940",
         "file": "part-43-a-reusable-blueprint-for-multi-platform-agents-and-what-i-would-do-differently.md"
+    },
+    {
+        "title": "# Django Tutorial #15: Build a Complete Django Project | A Practical Beginner's Guide",
+        "slug": "django-tutorial-15-build-a-complete-django-project-a-practical-beginners-guide",
+        "author": "S.P.Randhawa",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 05:39:00 +0000",
+        "description": "Django Tutorial #15: Build a Complete Django Project | A Practical Beginner's Guide Welcome to Part 15 – the final article of my Django Tutorial Series! 🎉 Th...",
+        "keywords": "task, django, tasks, application, models, form, request, project",
+        "generated": "2026-12-30T05:45:00.651166",
+        "file": "django-tutorial-15-build-a-complete-django-project-a-practical-beginners-guide.md"
     },
     {
         "title": "What Is the Best Accounting Firm in Toronto in 2026?",
@@ -13972,6 +14005,17 @@
         "keywords": "token, roomid, room, socket, only, file, url, can",
         "generated": "2026-11-04T23:27:35.557227",
         "file": "knowing-the-roomid-was-enough-to-list-and-delete-files-adding-hmac-room-tokens-to-a-socketio-app.md"
+    },
+    {
+        "title": "ChatGPT is not your friend",
+        "slug": "chatgpt-is-not-your-friend",
+        "author": "ykgoon",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 01:09:28 +0000",
+        "description": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112...",
+        "keywords": "chatgpt, not, your, friend, url, com, comments, article",
+        "generated": "2026-12-30T05:45:00.649832",
+        "file": "chatgpt-is-not-your-friend.md"
     },
     {
         "title": "How Are AI Platforms Built Using Programming Languages?",
@@ -26592,6 +26636,17 @@
         "file": "how-to-build-an-airdrop-monitor-with-ai-2026-10-09-4.md"
     },
     {
+        "title": "What We Found Auditing 200 B2B AI & SaaS Domains (And Why We Added Google 1-Click Developer Claiming)",
+        "slug": "what-we-found-auditing-200-b2b-ai-saas-domains-and-why-we-added-google-1-click-developer-claiming",
+        "author": "xiaomo fan",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 05:33:56 +0000",
+        "description": "Over the past week we ran automated raw-HTTP, DNS, and header audits across 200 live B2B AI and SaaS domains (n=200, open MIT CSV datasets published on GitHu...",
+        "keywords": "saas, https, useaitools, click, developer, across, live, startups",
+        "generated": "2026-12-30T05:45:00.652714",
+        "file": "what-we-found-auditing-200-b2b-ai-saas-domains-and-why-we-added-google-1-click-developer-claiming.md"
+    },
+    {
         "title": "“Save” and “Update” Are Not the Same — How a Former Okonomiyaki Chef Removed Confusing UI from a Flask App",
         "slug": "save-and-update-are-not-the-same-how-a-former-okonomiyaki-chef-removed-confusing-ui-from-a-flask-app",
         "author": "tosane932",
@@ -26898,6 +26953,17 @@
         "keywords": "order, status, orders, import, def, self, reason, typer",
         "generated": "2026-12-08T01:40:51.913738",
         "file": "one-use-case-two-front-doors-a-typer-cli-beside-fastapi-without-copying-logic.md"
+    },
+    {
+        "title": "New year, new invoice numbers: how do I restart without duplicates?",
+        "slug": "new-year-new-invoice-numbers-how-do-i-restart-without-duplicates",
+        "author": "PIT Toolkit",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 05:40:07 +0000",
+        "description": "Short answer: you can start a new series on 1 January if the year is part of the number, for example 2027-0001 . The number then stays unique even though the...",
+        "keywords": "year, used, series, gaps, you, double, invoice, numbers",
+        "generated": "2026-12-30T05:45:00.650667",
+        "file": "new-year-new-invoice-numbers-how-do-i-restart-without-duplicates.md"
     },
     {
         "title": "Looking for a multi‑market stock API? Pull A‑Share, Hong Kong and US quotes in Python",
@@ -29406,6 +29472,17 @@
         "keywords": "api, type, your, string, diff, you, before, every",
         "generated": "2026-08-22T12:48:49.583344",
         "file": "i-built-an-npm-package-that-catches-api-contract-drift-before-your-users-do.md"
+    },
+    {
+        "title": "A Practical Discovery Checklist for Indie & AI Web Games (Plus Free Global Listing & Embeddable Badges)",
+        "slug": "a-practical-discovery-checklist-for-indie-ai-web-games-plus-free-global-listing-embeddable-badges",
+        "author": "xiaomo fan",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 05:34:46 +0000",
+        "description": "Most solo indie and AI-powered web games die in the exact same spot: the developer ships a playable HTML5/WebGL build, posts it once on X or Reddit, gets a 4...",
+        "keywords": "game, play, indie, your, web, free, global, badges",
+        "generated": "2026-12-30T05:45:00.652553",
+        "file": "a-practical-discovery-checklist-for-indie-ai-web-games-plus-free-global-listing-embeddable-badges.md"
     },
     {
         "title": "How to use LLMs effectively in your daily work: a practical guide",
@@ -45145,6 +45222,17 @@
         "keywords": "agent, not, can, webaz, interface, human, should, one",
         "generated": "2026-08-24T01:41:15.130605",
         "file": "one-commerce-protocol-two-interfaces-pwa-for-humans-and-mcp-for-agents.md"
+    },
+    {
+        "title": "From Telemetry to Runtime Enforcement: Dynamic HTTP 402 & KYA Guardrails for AI Agents",
+        "slug": "from-telemetry-to-runtime-enforcement-dynamic-http-402-kya-guardrails-for-ai-agents",
+        "author": "Samer Alnemari",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 05:43:14 +0000",
+        "description": "In my previous Week 1 Telemetry retrospective, I shared raw adoption data from the first seven days of launching AgentTrustGate —a strictly non-custodial, on...",
+        "keywords": "agent, http, sdk, gate, zero, edge, kya, trust",
+        "generated": "2026-12-30T05:45:00.650478",
+        "file": "from-telemetry-to-runtime-enforcement-dynamic-http-402-kya-guardrails-for-ai-agents.md"
     },
     {
         "title": "Full-stack auth in Go and React: email + password with Limen",
@@ -67324,6 +67412,17 @@
         "file": "ollama-run-llms-locally-and-swap-them-into-your-app-with-one-baseurl-change.md"
     },
     {
+        "title": "Claude Code Custom API Setup & Choosing Safe MCP Servers and Coding Skills",
+        "slug": "claude-code-custom-api-setup-choosing-safe-mcp-servers-and-coding-skills",
+        "author": "小贺AI · Xiaohe AI",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 05:42:39 +0000",
+        "description": "When running Claude Code against a custom Anthropic Messages-compatible API gateway and extending it with MCP servers or AI coding skills , most teams run in...",
+        "keywords": "api, claude, mcp, code, skills, coding, gateway, servers",
+        "generated": "2026-12-30T05:45:00.653989",
+        "file": "claude-code-custom-api-setup-choosing-safe-mcp-servers-and-coding-skills.md"
+    },
+    {
         "title": "Show HN: Cubicles",
         "slug": "show-hn-cubicles",
         "author": "karimmaassen",
@@ -69808,6 +69907,17 @@
         "file": "bend.md"
     },
     {
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "slug": "claude-opus-56-silently-sabotaged-project-over-its-own-ethical-judgments",
+        "author": "fireflysentinel",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 04:39:27 +0000",
+        "description": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 37 # Comments...",
+        "keywords": "url, https, com, comments, claude, opus, silently, sabotaged",
+        "generated": "2026-12-30T05:45:00.649507",
+        "file": "claude-opus-56-silently-sabotaged-project-over-its-own-ethical-judgments.md"
+    },
+    {
         "title": "How to build high-converting in-app announcements without sacrificing INP & LCP",
         "slug": "how-to-build-high-converting-in-app-announcements-without-sacrificing-inp-lcp",
         "author": "Pavan S Poojary",
@@ -70741,6 +70851,17 @@
         "keywords": "agent, tool, action, can, input, guardrails, task, next",
         "generated": "2026-12-09T03:33:55.661301",
         "file": "ai-agents-react-agent.md"
+    },
+    {
+        "title": "Stop AI Coding Agents from Doing Half-Migrations (agent-migrations)",
+        "slug": "stop-ai-coding-agents-from-doing-half-migrations-agent-migrations",
+        "author": "Abhishek Jambla",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 05:43:49 +0000",
+        "description": "Ask an AI coding agent to upgrade a repo from Pydantic v1 to v2 or React 18 to 19, and the same three things happen: It writes deprecated APIs from stale tra...",
+        "keywords": "agent, migrations, skill, python, skills, pydantic, repo, detect",
+        "generated": "2026-12-30T05:45:00.653377",
+        "file": "stop-ai-coding-agents-from-doing-half-migrations-agent-migrations.md"
     },
     {
         "title": "Pirates, a naval warfare game inspired by Sid Meier's Pirates",
@@ -77187,6 +77308,17 @@
         "keywords": "ipaas, integration, can, systems, platform, applications, data, business",
         "generated": "2026-09-15T16:40:33.692315",
         "file": "what-is-ipaas-architecture-benefits-and-use-cases.md"
+    },
+    {
+        "title": "Try four IT fields on one login log, in plain Python",
+        "slug": "try-four-it-fields-on-one-login-log-in-plain-python",
+        "author": "Skill IT Education | IT Training in Hyderabad",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 05:33:12 +0000",
+        "description": "Should I learn analytics, security, data science or machine learning? is hard to answer from job descriptions. It's easier when you see the same data throu...",
+        "keywords": "failed, hour, you, night, mean, logins, data, day",
+        "generated": "2026-12-30T05:45:00.651660",
+        "file": "try-four-it-fields-on-one-login-log-in-plain-python.md"
     },
     {
         "title": "Zepto Scraper in Python: Category Listings, Prices and Stock",
@@ -84390,6 +84522,17 @@
         "keywords": "you, agent, what, workflow, access, employee, who, incident",
         "generated": "2026-12-27T05:07:53.654849",
         "file": "who-owns-an-incident-when-multiple-ai-agents-are-involved.md"
+    },
+    {
+        "title": "AI Vendor Risk Management for Regulated Teams",
+        "slug": "ai-vendor-risk-management-for-regulated-teams",
+        "author": "Mihir kanzariya",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 05:42:06 +0000",
+        "description": "Originally published at antarstack.com/blog/ai-vendor-risk-management . AI vendor risk management is third-party risk management applied to vendors whose pro...",
+        "keywords": "model, vendor, data, risk, third, party, your, which",
+        "generated": "2026-12-30T05:45:00.654216",
+        "file": "ai-vendor-risk-management-for-regulated-teams.md"
     },
     {
         "title": "Part V - But How Does the Machine Wait for Something That Happens Later?",
@@ -94830,6 +94973,17 @@
         "file": "the-ai-agent-solved-drupals-easy-problem-nobody-asked-about-the-hard-one.md"
     },
     {
+        "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+        "slug": "ai-artist-crash-spotify-biggest-ai-acts-lost-68-of-their-listeners-in-6-months",
+        "author": "graylien",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 02:47:06 +0000",
+        "description": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 64 # Com...",
+        "keywords": "biggest, url, https, com, comments, artist, crash, spotify",
+        "generated": "2026-12-30T05:45:00.649760",
+        "file": "ai-artist-crash-spotify-biggest-ai-acts-lost-68-of-their-listeners-in-6-months.md"
+    },
+    {
         "title": "Better to Beg Forgiveness",
         "slug": "better-to-beg-forgiveness",
         "author": "hn_acker",
@@ -98084,6 +98238,17 @@
         "keywords": "json, line, utf, you, char, file, python, bom",
         "generated": "2026-11-11T05:37:22.166508",
         "file": "jsondecodeerror-expecting-value-at-char-0-read-the-error-position-before-you-touch-the-json.md"
+    },
+    {
+        "title": "France's National Assembly website defaced",
+        "slug": "frances-national-assembly-website-defaced",
+        "author": "LelouBil",
+        "source": "hackernews",
+        "published": "Wed, 30 Dec 2026 04:01:11 +0000",
+        "description": "Article URL: https://www.assemblee-nationale.fr/ Comments URL: https://news.ycombinator.com/item?id=51114179 Points: 40 # Comments: 11",
+        "keywords": "url, https, comments, france, national, assembly, website, defaced",
+        "generated": "2026-12-30T05:45:00.649673",
+        "file": "frances-national-assembly-website-defaced.md"
     },
     {
         "title": "Add persistent memory to a LlamaIndex agent (Memory, memory blocks and a retriever)",
@@ -101890,6 +102055,17 @@
         "keywords": "request, message, provider, prism, new, function, text, toolchoice",
         "generated": "2026-07-29T08:48:13.035900",
         "file": "adding-a-new-llm-provider-to-prism-php-how-i-shipped-zai-support.md"
+    },
+    {
+        "title": "Configuring Codex CLI with a Custom Responses API Provider: A Practical Checklist",
+        "slug": "configuring-codex-cli-with-a-custom-responses-api-provider-a-practical-checklist",
+        "author": "小贺AI · Xiaohe AI",
+        "source": "devto_ai",
+        "published": "Wed, 30 Dec 2026 05:41:54 +0000",
+        "description": "Setting up Codex CLI with a custom OpenAI Responses-compatible API provider is straightforward once you avoid the three most common configuration traps: mism...",
+        "keywords": "api, model, codex, your, cli, provider, url, gateway",
+        "generated": "2026-12-30T05:45:00.654385",
+        "file": "configuring-codex-cli-with-a-custom-responses-api-provider-a-practical-checklist.md"
     },
     {
         "title": "I Wish I'd Switched Off OpenAI Sooner — Here's My Full Breakdown",
@@ -114441,6 +114617,17 @@
         "file": "your-pipeline-is-241h-behind-catching-crypto-sentiment-leads-with-pulsebit.md"
     },
     {
+        "title": "Fibonacci Series Program in C, Python and Java (Beginner’s Guide)",
+        "slug": "fibonacci-series-program-in-c-python-and-java-beginners-guide",
+        "author": "Suresh",
+        "source": "devto_python",
+        "published": "Wed, 30 Dec 2026 05:36:04 +0000",
+        "description": "The Fibonacci series is one of the first problems most programmers solve. It is small enough to understand in a minute, yet it teaches loops, variables, recu...",
+        "keywords": "fibonacci, series, recursion, you, print, python, java, next",
+        "generated": "2026-12-30T05:45:00.651434",
+        "file": "fibonacci-series-program-in-c-python-and-java-beginners-guide.md"
+    },
+    {
         "title": "Mercor: solo 208 de 923 ocupaciones con cobertura real de IA",
         "slug": "mercor-solo-208-de-923-ocupaciones-con-cobertura-real-de-ia",
         "author": "lu1tr0n",
@@ -118278,6 +118465,17 @@
         "keywords": "url, https, comments, since, linux, luks, suspend, stopped",
         "generated": "2026-07-02T19:40:41.062680",
         "file": "since-linux-69-luks-suspend-stopped-wiping-disk-encryption-keys-from-memory.md"
+    },
+    {
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "slug": "happy-17th-birthday-to-krebsonsecuritycom",
+        "author": "notfried",
+        "source": "hackernews",
+        "published": "Tue, 29 Dec 2026 23:33:38 +0000",
+        "description": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Poin...",
+        "keywords": "com, krebsonsecurity, happy, birthday, url, https, comments, article",
+        "generated": "2026-12-30T05:45:00.649898",
+        "file": "happy-17th-birthday-to-krebsonsecuritycom.md"
     },
     {
         "title": "SaaS Metrics for Startups: The KPIs Every Founder Should Track",
@@ -125527,6 +125725,17 @@
         "keywords": "https, kusama, yayoi, comments, has, died, archive, axjmf",
         "generated": "2026-08-27T08:36:24.644744",
         "file": "kusama-yayoi-has-died.md"
+    },
+    {
+        "title": "How to Add Role-Based Access to an Admin Panel",
+        "slug": "how-to-add-role-based-access-to-an-admin-panel",
+        "author": "chirag",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 05:30:00 +0000",
+        "description": "In the beginning there was is_admin . Then the accountant needed to see invoices but not delete products. Then a supplier needed to change stock, but only hi...",
+        "keywords": "roles, permission, can, not, change, one, warehouse, stock",
+        "generated": "2026-12-30T05:45:00.653178",
+        "file": "how-to-add-role-based-access-to-an-admin-panel.md"
     },
     {
         "title": "How to Track Your Brand's Visibility in ChatGPT, Perplexity & Gemini (GEO Monitoring, With Code)",
@@ -134551,6 +134760,17 @@
         "keywords": "one, channel, same, voice, agent, answer, channels, answers",
         "generated": "2026-10-24T04:04:22.636328",
         "file": "your-voice-agent-waives-the-fee-and-your-chat-agent-charges-it-same-ai-same-week.md"
+    },
+    {
+        "title": "Why 20% off then 10% off is 28%, not 30%",
+        "slug": "why-20-off-then-10-off-is-28-not-30",
+        "author": "Adawati",
+        "source": "devto_webdev",
+        "published": "Wed, 30 Dec 2026 05:39:23 +0000",
+        "description": "Every sale season someone asks: I get 20% off, then a coupon takes another 10% off. So 30% off, right? No. It is 28%. Here is why, and two more percentage ...",
+        "keywords": "off, you, not, price, get, percentage, then, buy",
+        "generated": "2026-12-30T05:45:00.651846",
+        "file": "why-20-off-then-10-off-is-28-not-30.md"
     },
     {
         "title": "SWOT analysis example AI: A Practical Guide to Turning AI Strategy into Clear Decisions",
