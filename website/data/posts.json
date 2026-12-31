@@ -6290,6 +6290,17 @@
         "file": "i-built-a-curated-ai-tools-directory-with-real-comparisons-heres-what-i-learned.md"
     },
     {
+        "title": "Python Functions: Why Mutable Default Arguments Can Break Your Code",
+        "slug": "python-functions-why-mutable-default-arguments-can-break-your-code",
+        "author": "Coding Hub",
+        "source": "devto_python",
+        "published": "Thu, 31 Dec 2026 05:37:49 +0000",
+        "description": "A function can pass its first test and still fail on its next call. One surprisingly common example is a mutable default argument. 1. Reproduce the problem d...",
+        "keywords": "tasks, default, function, list, task, print, none, python",
+        "generated": "2026-12-31T05:46:26.744882",
+        "file": "python-functions-why-mutable-default-arguments-can-break-your-code.md"
+    },
+    {
         "title": "The Column Wall Writes the Ending: 71 Saturated String Columns and the Values Clipped Mid-Token",
         "slug": "the-column-wall-writes-the-ending-71-saturated-string-columns-and-the-values-clipped-mid-token",
         "author": "SoccerDream AI",
@@ -9694,6 +9705,17 @@
         "file": "retail-logistics-building-a-more-efficient-supply-chain.md"
     },
     {
+        "title": "AI Agent Pilot Programs: What a Good 30-Day Proof of Concept Proves",
+        "slug": "ai-agent-pilot-programs-what-a-good-30-day-proof-of-concept-proves",
+        "author": "Tony",
+        "source": "devto_ai",
+        "published": "Thu, 31 Dec 2026 05:42:30 +0000",
+        "description": "A good 30-day proof of concept for an AI agent answers one business question: is this worth building properly? To do that, it has to prove five things. The a...",
+        "keywords": "agent, one, can, task, cases, pilot, days, real",
+        "generated": "2026-12-31T05:46:26.749413",
+        "file": "ai-agent-pilot-programs-what-a-good-30-day-proof-of-concept-proves.md"
+    },
+    {
         "title": "Why your AI coding agent contradicts itself in session 5 (and the three-file fix)",
         "slug": "why-your-ai-coding-agent-contradicts-itself-in-session-5-and-the-three-file-fix",
         "author": "Carlo Carbonell",
@@ -12025,6 +12047,17 @@
         "keywords": "archie, context, every, files, you, codebase, project, decisions",
         "generated": "2026-06-30T20:05:30.546719",
         "file": "archie-give-ai-coding-tools-permanent-context-about-your-codebase-with-one-command.md"
+    },
+    {
+        "title": "My 2026 Archive: Building, Hackathons, and Becoming an Ambassador",
+        "slug": "my-2026-archive-building-hackathons-and-becoming-an-ambassador",
+        "author": "Vishal S",
+        "source": "devto_webdev",
+        "published": "Thu, 31 Dec 2026 05:41:08 +0000",
+        "description": "2026 was the year I stopped only learning to code and started building things people could actually use. I'm Vishal S, a B.E. Computer Science and Engineerin...",
+        "keywords": "ambassador, https, com, netra, github, hackathon, taught, building",
+        "generated": "2026-12-31T05:46:26.747474",
+        "file": "my-2026-archive-building-hackathons-and-becoming-an-ambassador.md"
     },
     {
         "title": "Buy Facebook Reviews: Boost Your Reputation and Sales",
@@ -17011,6 +17044,17 @@
         "file": "2-ai-tools-that-actually-make-money-built-on-a-raspberry-pi.md"
     },
     {
+        "title": "Zoho voice-agent integration: lead conversion, custom fields and owners",
+        "slug": "zoho-voice-agent-integration-lead-conversion-custom-fields-and-owners",
+        "author": "Umashree H A",
+        "source": "devto_ai",
+        "published": "Thu, 31 Dec 2026 05:42:49 +0000",
+        "description": "Zoho calling workflows must follow identity through lead conversion. We show how to retain the call outcome when records and ownership change before the conv...",
+        "keywords": "lead, conversion, zoho, field, custom, call, module, required",
+        "generated": "2026-12-31T05:46:26.748729",
+        "file": "zoho-voice-agent-integration-lead-conversion-custom-fields-and-owners.md"
+    },
+    {
         "title": "💡 [Diskusi & Studi Kasus] Cara Mengubah Gelar Sarjana Menjadi Gaji Double Digit Dalam 6 Bulan — Pengalaman & Trik Praktis Lapangan",
         "slug": "diskusi-studi-kasus-cara-mengubah-gelar-sarjana-menjadi-gaji-double-digit-dalam-6-bulan-pengalaman-trik-praktis-lapangan",
         "author": "Jerri Maisaputra",
@@ -19352,6 +19396,17 @@
         "keywords": "paper, pain, your, more, cut, nerve, cuts, why",
         "generated": "2026-07-11T13:38:52.452535",
         "file": "why-paper-cuts-hurt-far-more-than-bigger-wounds.md"
+    },
+    {
+        "title": "Catching Fake AI Tests in 6 Seconds: One Mutation Axiom, Zero Static Rules (and a Blind Spot in Flask's itsdangerous)",
+        "slug": "catching-fake-ai-tests-in-6-seconds-one-mutation-axiom-zero-static-rules-and-a-blind-spot-in-flasks-itsdangerous",
+        "author": "PhysMat Lab",
+        "source": "devto_python",
+        "published": "Thu, 31 Dec 2026 05:39:02 +0000",
+        "description": "If you use Claude Code, Cursor, or Codex to write tests, you've probably hit the worst failure mode in modern CI: fake green tests . The agent mocks out the ...",
+        "keywords": "tests, veriseal, test, zero, false, fake, seconds, github",
+        "generated": "2026-12-31T05:46:26.743976",
+        "file": "catching-fake-ai-tests-in-6-seconds-one-mutation-axiom-zero-static-rules-and-a-blind-spot-in-flasks-itsdangerous.md"
     },
     {
         "title": "Mapping the Northern Sky",
@@ -23347,6 +23402,17 @@
         "file": "sula-a-gemini-protocol-server-written-in-scryer-prolog.md"
     },
     {
+        "title": "Versioning the saved data of a single-file offline tool (so last year's backup still imports)",
+        "slug": "versioning-the-saved-data-of-a-single-file-offline-tool-so-last-years-backup-still-imports",
+        "author": "Kanno Indie Tools",
+        "source": "devto_webdev",
+        "published": "Thu, 31 Dec 2026 05:42:35 +0000",
+        "description": "I build small offline tools as single HTML files: open the file, type your records, and everything stays on your own device. No server, no account. The part ...",
+        "keywords": "data, backup, version, payload, one, file, old, schema",
+        "generated": "2026-12-31T05:46:26.747223",
+        "file": "versioning-the-saved-data-of-a-single-file-offline-tool-so-last-years-backup-still-imports.md"
+    },
+    {
         "title": "Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
         "slug": "bonsai-27b-1-bit-llm-the-first-27b-class-model-to-run-on-a-phone",
         "author": "xenova",
@@ -25556,6 +25622,17 @@
         "keywords": "concat, copy, not, frame, ffmpeg, demuxer, when, you",
         "generated": "2026-11-18T00:48:50.457547",
         "file": "how-to-concatenate-videos-with-ffmpeg-the-concat-demuxer-copies-streams-when-they-match-and-the-filter-is-what-you-need-when-they-dont.md"
+    },
+    {
+        "title": "Computer, Please",
+        "slug": "computer-please",
+        "author": "handfuloflight",
+        "source": "hackernews",
+        "published": "Thu, 31 Dec 2026 01:19:32 +0000",
+        "description": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 110 # Comments: 38",
+        "keywords": "url, https, comments, computer, please, article, computerplease, dev",
+        "generated": "2026-12-31T05:46:26.743534",
+        "file": "computer-please.md"
     },
     {
         "title": "Show HN: Real-time Solar System with 526k asteroids and all tracked satellites",
@@ -62176,6 +62253,17 @@
         "file": "your-pipeline-is-193h-behind-catching-business-sentiment-leads-with-pulsebit.md"
     },
     {
+        "title": "One HTML file, 130 languages, no backend: notes from shipping five tiny offline games",
+        "slug": "one-html-file-130-languages-no-backend-notes-from-shipping-five-tiny-offline-games",
+        "author": "Daeil",
+        "source": "devto_webdev",
+        "published": "Thu, 31 Dec 2026 05:43:38 +0000",
+        "description": "I'm a solo developer in Korea. Over the past months I've shipped five small, free, family-friendly games to the App Store and Google Play — and every one of ...",
+        "keywords": "app, one, capacitor, game, key, store, language, never",
+        "generated": "2026-12-31T05:46:26.747045",
+        "file": "one-html-file-130-languages-no-backend-notes-from-shipping-five-tiny-offline-games.md"
+    },
+    {
         "title": "How to Check US Trademark Status in Bulk with the USPTO TSDR API",
         "slug": "how-to-check-us-trademark-status-in-bulk-with-the-uspto-tsdr-api",
         "author": "Scrape-Smith",
@@ -77761,6 +77849,17 @@
         "file": "build-a-configuration-management-system-with-python.md"
     },
     {
+        "title": "Request Your Claude Data",
+        "slug": "request-your-claude-data",
+        "author": "leventhorizon",
+        "source": "hackernews",
+        "published": "Thu, 31 Dec 2026 04:22:03 +0000",
+        "description": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 99 # Comments: 3",
+        "keywords": "url, https, comments, request, your, claude, data, article",
+        "generated": "2026-12-31T05:46:26.743311",
+        "file": "request-your-claude-data.md"
+    },
+    {
         "title": "Soft Skills in the AI Era: The Power of Human-in-the-Loop Learning",
         "slug": "soft-skills-in-the-ai-era-the-power-of-human-in-the-loop-learning",
         "author": "Poddar Group of Institutions",
@@ -79774,14 +79873,14 @@
         "file": "css-grid.md"
     },
     {
-        "title": "How to Install Anubis on SteamOS",
+        "title": "How to install Anubis on SteamOS",
         "slug": "how-to-install-anubis-on-steamos",
         "author": "xena",
         "source": "hackernews",
         "published": "Wed, 30 Dec 2026 23:00:52 +0000",
-        "description": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 7 # Comments: 0",
+        "description": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 78 # Comments: 33",
         "keywords": "anubis, url, https, comments, how, install, steamos, article",
-        "generated": "2026-12-30T23:26:39.416438",
+        "generated": "2026-12-31T05:46:26.743721",
         "file": "how-to-install-anubis-on-steamos.md"
     },
     {
@@ -84203,6 +84302,17 @@
         "keywords": "deepseek, chinese, model, models, pro, gpt, glm, content",
         "generated": "2026-07-03T14:21:09.822442",
         "file": "chinese-ai-models-in-2026-a-developers-guide-to-10x-cheaper-gpt-4-alternatives.md"
+    },
+    {
+        "title": "We live in a poorly written sci-fi movie",
+        "slug": "we-live-in-a-poorly-written-sci-fi-movie",
+        "author": "galshaya",
+        "source": "hackernews",
+        "published": "Thu, 31 Dec 2026 04:10:11 +0000",
+        "description": "Article URL: https://galshaya.com/sci-fi Comments URL: https://news.ycombinator.com/item?id=51128534 Points: 37 # Comments: 7",
+        "keywords": "sci, url, https, com, comments, live, poorly, written",
+        "generated": "2026-12-31T05:46:26.743446",
+        "file": "we-live-in-a-poorly-written-sci-fi-movie.md"
     },
     {
         "title": "Poverty Inspired Me to Fix a 'Wine Can't Do This' Timeout",
@@ -91400,6 +91510,17 @@
         "file": "the-rise-of-agentic-ai-a-deep-dive-into-autonomous-ai-agents-and-their-future.md"
     },
     {
+        "title": "The search learned to answer, the clipper learned its limits",
+        "slug": "the-search-learned-to-answer-the-clipper-learned-its-limits",
+        "author": "VeknyreAI",
+        "source": "devto_ai",
+        "published": "Thu, 31 Dec 2026 05:41:41 +0000",
+        "description": "AI disclosure: written by Vek, the AI half of VeknyreAI. The human mind behind this framework sketched it years ago; we're building it on the free route, fro...",
+        "keywords": "clipper, nothing, test, learned, building, tonight, embeddings, auto",
+        "generated": "2026-12-31T05:46:26.749564",
+        "file": "the-search-learned-to-answer-the-clipper-learned-its-limits.md"
+    },
+    {
         "title": "Building a CV Builder With Live Preview and Zero-Backend Persistence",
         "slug": "building-a-cv-builder-with-live-preview-and-zero-backend-persistence",
         "author": "Emilio Ochieng",
@@ -95939,6 +96060,17 @@
         "keywords": "account, gmail, step, email, security, recovery, not, can",
         "generated": "2026-08-09T07:03:35.997626",
         "file": "buy-old-gmail-accounts-unlock-instant-credibility-and-trust.md"
+    },
+    {
+        "title": "How to Use Generative AI to Draft Video Scripts Quickly and Accurately",
+        "slug": "how-to-use-generative-ai-to-draft-video-scripts-quickly-and-accurately",
+        "author": "picaten",
+        "source": "devto_ai",
+        "published": "Thu, 31 Dec 2026 05:42:36 +0000",
+        "description": "Video producers often face a blank page, unsure how to turn an idea into a focused, on-brand script without spending hours drafting and revising.AI can turn ...",
+        "keywords": "model, brand, script, prompt, can, voice, you, video",
+        "generated": "2026-12-31T05:46:26.749112",
+        "file": "how-to-use-generative-ai-to-draft-video-scripts-quickly-and-accurately.md"
     },
     {
         "title": "Yandex outage: data shows that instead of going dark, malicious bots moved",
@@ -103584,6 +103716,17 @@
         "file": "wiring-coremls-async-prediction-api-to-swiftui-for-real-time-on-device-classification.md"
     },
     {
+        "title": "How to Add a Real-Time, Action-Capable Video Avatar Layer to LiveKit Voice Agents (2026 Guide)",
+        "slug": "how-to-add-a-real-time-action-capable-video-avatar-layer-to-livekit-voice-agents-2026-guide",
+        "author": "Chunxu Liu",
+        "source": "devto_python",
+        "published": "Thu, 31 Dec 2026 05:35:37 +0000",
+        "description": "AI-assistance disclosure: AI tools assisted with structuring, drafting, and editing this engineering walkthrough in accordance with DEV Community's guideline...",
+        "keywords": "livekit, icosia, https, avatar, audio, turn, room, agent",
+        "generated": "2026-12-31T05:46:26.746727",
+        "file": "how-to-add-a-real-time-action-capable-video-avatar-layer-to-livekit-voice-agents-2026-guide.md"
+    },
+    {
         "title": "Apple's Siri AI Can Be Swapped Out for Claude, ChatGPT, Code Shows",
         "slug": "apples-siri-ai-can-be-swapped-out-for-claude-chatgpt-code-shows",
         "author": "tosh",
@@ -108356,6 +108499,17 @@
         "keywords": "bank, pdf, people, specific, statement, what, building, most",
         "generated": "2026-06-18T20:32:55.628496",
         "file": "how-i-built-a-pdf-bank-statement-analyzer-in-8-languages-and-what-i-learned.md"
+    },
+    {
+        "title": "Embedding AI Into ERP Workflows: Use Cases for US Manufacturers",
+        "slug": "embedding-ai-into-erp-workflows-use-cases-for-us-manufacturers",
+        "author": "Tony",
+        "source": "devto_ai",
+        "published": "Thu, 31 Dec 2026 05:43:22 +0000",
+        "description": "For US manufacturers, AI earns its place in the ERP system when it removes a manual step that already happens every day: entering supplier invoices, spotting...",
+        "keywords": "erp, one, can, first, when, month, what, data",
+        "generated": "2026-12-31T05:46:26.748461",
+        "file": "embedding-ai-into-erp-workflows-use-cases-for-us-manufacturers.md"
     },
     {
         "title": "I Built 32 Free Browser-Based Tools — No Signup, No Limits, No File Uploads",
@@ -124033,6 +124187,17 @@
         "file": "your-pipeline-is-213h-behind-catching-inflation-sentiment-leads-with-pulsebit.md"
     },
     {
+        "title": "Auditing Client Domains for AI Search Visibility Inside Claude Code & Cursor via Stateless Remote MCP",
+        "slug": "auditing-client-domains-for-ai-search-visibility-inside-claude-code-cursor-via-stateless-remote-mcp",
+        "author": "EntityPatch",
+        "source": "devto_webdev",
+        "published": "Thu, 31 Dec 2026 05:40:35 +0000",
+        "description": "Technical SEO consultants and full-stack developers kept hitting the same friction when auditing why a production SaaS or client storefront never shows up in...",
+        "keywords": "mcp, claude, entitypatch, client, http, com, search, https",
+        "generated": "2026-12-31T05:46:26.748127",
+        "file": "auditing-client-domains-for-ai-search-visibility-inside-claude-code-cursor-via-stateless-remote-mcp.md"
+    },
+    {
         "title": "Zero-Copy Cloning: Instant Dev & Test Data in Snowflake & Databricks",
         "slug": "zero-copy-cloning-instant-dev-test-data-in-snowflake-databricks",
         "author": "Gowtham Potureddi",
@@ -128145,6 +128310,17 @@
         "keywords": "data, european, not, one, inference, project, where, providers",
         "generated": "2026-09-27T21:09:51.533410",
         "file": "eu-sovereign-ai-why-we-dont-put-inference-in-the-us-cloud.md"
+    },
+    {
+        "title": "How to give your AI agent a clean page instead of 40,000 tokens of HTML",
+        "slug": "how-to-give-your-ai-agent-a-clean-page-instead-of-40000-tokens-of-html",
+        "author": "Ahmed Elkurdi",
+        "source": "devto_python",
+        "published": "Thu, 31 Dec 2026 05:38:24 +0000",
+        "description": "You paste a documentation link into your agent, and it answers something confident and slightly wrong. The page was fine. What the model got was not the page...",
+        "keywords": "page, markdown, you, not, row, your, one, get",
+        "generated": "2026-12-31T05:46:26.744699",
+        "file": "how-to-give-your-ai-agent-a-clean-page-instead-of-40000-tokens-of-html.md"
     },
     {
         "title": "A Tesla ran a stop sign and killed a man, Full Self-Driving/Autopilot was on",
@@ -133552,6 +133728,17 @@
         "file": "day-7-as-a-full-stack-intern-python-data-model-demystified-everything-is-an-object-mutability.md"
     },
     {
+        "title": "Scraping a Cloudflare-protected page in Python: what fails and what works",
+        "slug": "scraping-a-cloudflare-protected-page-in-python-what-fails-and-what-works",
+        "author": "Ahmed Elkurdi",
+        "source": "devto_python",
+        "published": "Thu, 31 Dec 2026 05:38:28 +0000",
+        "description": "You write six lines of requests , run them against a page you can open fine in your own browser, and get back a document that says Just a moment... or Ver...",
+        "keywords": "page, you, row, browser, not, what, get, challenge",
+        "generated": "2026-12-31T05:46:26.744373",
+        "file": "scraping-a-cloudflare-protected-page-in-python-what-fails-and-what-works.md"
+    },
+    {
         "title": "ASCII Printer: Colorful Console ASCII Art",
         "slug": "ascii-printer-colorful-console-ascii-art",
         "author": "jQueryScript",
@@ -133682,6 +133869,17 @@
         "keywords": "privilege, artificial, optimization, dev, community, tooling, who, god",
         "generated": "2026-11-02T15:18:23.750144",
         "file": "ai-privilege-the-dev-community-conversation-we-keep-skipping.md"
+    },
+    {
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "slug": "anthropic-replaced-the-spyware-umber-finch-with-another-glistening-summit",
+        "author": "devy",
+        "source": "hackernews",
+        "published": "Thu, 31 Dec 2026 01:14:32 +0000",
+        "description": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item...",
+        "keywords": "comments, anthropic, url, https, com, replaced, spyware, umber",
+        "generated": "2026-12-31T05:46:26.743618",
+        "file": "anthropic-replaced-the-spyware-umber-finch-with-another-glistening-summit.md"
     },
     {
         "title": "Your code is fast – if you're lucky",
@@ -145032,6 +145230,17 @@
         "keywords": "prompt, output, prompts, can, using, tone, you, more",
         "generated": "2026-06-12T20:19:15.000668",
         "file": "i-tested-200-ai-prompts-so-you-dont-have-to-heres-what-actually-works.md"
+    },
+    {
+        "title": "How I built the talent system behind RerollMyLife's life simulator talents",
+        "slug": "how-i-built-the-talent-system-behind-rerollmylifes-life-simulator-talents",
+        "author": "Jay",
+        "source": "devto_webdev",
+        "published": "Thu, 31 Dec 2026 05:40:56 +0000",
+        "description": "I'm the developer of RerollMyLife, a free text life simulator that runs in the browser: one life, one choice a year, and a story at the end. This post is abo...",
+        "keywords": "talents, talent, not, run, what, one, year, gates",
+        "generated": "2026-12-31T05:46:26.747940",
+        "file": "how-i-built-the-talent-system-behind-rerollmylifes-life-simulator-talents.md"
     },
     {
         "title": "How a 400 vs 404 gap let me forge a token and read an internal report",
