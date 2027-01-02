@@ -12795,6 +12795,17 @@
         "file": "how-i-built-a-private-ai-assistant-with-medgemma-and-docker-model-runner-on-nvidia-jetson-thor.md"
     },
     {
+        "title": "HVAC Sizing: Why Tonnage Is a Calculation, Not a Guess",
+        "slug": "hvac-sizing-why-tonnage-is-a-calculation-not-a-guess",
+        "author": "Codexsolofficial",
+        "source": "devto_webdev",
+        "published": "Sat, 02 Jan 2027 05:26:31 +0000",
+        "description": "Answer first (January 2027 planning view): A fair HVAC replacement quote itemises three things separately — the equipment, the sizing basis, and the installa...",
+        "keywords": "sizing, equipment, duct, what, replacement, budget, scope, like",
+        "generated": "2027-01-02T05:37:25.325916",
+        "file": "hvac-sizing-why-tonnage-is-a-calculation-not-a-guess.md"
+    },
+    {
         "title": "Unlocking the Power of LLM for Question Answering",
         "slug": "unlocking-the-power-of-llm-for-question-answering",
         "author": "shashank ms",
@@ -13057,6 +13068,17 @@
         "keywords": "built, zero, dependencies, between, pwa, peer, how, universal",
         "generated": "2026-07-23T19:26:23.863858",
         "file": "how-i-built-a-universal-cross-device-clipboard-with-zero-dependencies.md"
+    },
+    {
+        "title": "Zero-Downtime Next.js Pages to App Router Migration: Running Both Routers in Production",
+        "slug": "zero-downtime-nextjs-pages-to-app-router-migration-running-both-routers-in-production",
+        "author": "pankaj chaturvedi",
+        "source": "devto_webdev",
+        "published": "Sat, 02 Jan 2027 05:26:33 +0000",
+        "description": "When Next.js 13 shipped the App Router, Hytix.com was already serving live event organizers and ticket buyers across 15+ countries. Our pages/ directory powe...",
+        "keywords": "app, pages, context, router, tsx, error, checkout, client",
+        "generated": "2027-01-02T05:37:25.325685",
+        "file": "zero-downtime-nextjs-pages-to-app-router-migration-running-both-routers-in-production.md"
     },
     {
         "title": "Strapi for Beginners: Build Your Own API Without Writing a Backend",
@@ -20121,6 +20143,17 @@
         "file": "memory-mystery-uncovering-the-hidden-dangers-of-ghost-dlls-is-your-system-at-risk.md"
     },
     {
+        "title": "MCP Security Best Practices: A Checklist for Teams",
+        "slug": "mcp-security-best-practices-a-checklist-for-teams",
+        "author": "Manveer Chawla",
+        "source": "devto_python",
+        "published": "Sat, 02 Jan 2027 05:33:14 +0000",
+        "description": "MCP security best practices for teams start with saving the tool list and permissions you approve. An in-house or third-party Model Context Protocol server c...",
+        "keywords": "mcp, server, tool, can, access, test, user, review",
+        "generated": "2027-01-02T05:37:25.323947",
+        "file": "mcp-security-best-practices-a-checklist-for-teams.md"
+    },
+    {
         "title": "Teach the Team: AI, Shared Learning, and the Agile Training Habit",
         "slug": "teach-the-team-ai-shared-learning-and-the-agile-training-habit",
         "author": "Olubode Olukotun",
@@ -25265,6 +25298,17 @@
         "keywords": "you, aadhaar, pdf, out, numbers, page, pan, not",
         "generated": "2026-08-14T13:17:35.135554",
         "file": "build-a-pan-aadhaar-redaction-tool-in-63-lines-of-python.md"
+    },
+    {
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "slug": "starcraft-ghost-full-game-restored-mostly",
+        "author": "virgilvox",
+        "source": "hackernews",
+        "published": "Sat, 02 Jan 2027 04:13:42 +0000",
+        "description": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 27 # Comments: 3",
+        "keywords": "ghost, url, https, comments, starcraft, full, game, restored",
+        "generated": "2027-01-02T05:37:25.321358",
+        "file": "starcraft-ghost-full-game-restored-mostly.md"
     },
     {
         "title": "Sentry said 0 errors. My AI teacher had just promised something it couldn't do.",
@@ -30578,6 +30622,17 @@
         "keywords": "ban, residential, proxies, smart, apps, url, https, com",
         "generated": "2026-07-22T08:36:37.025545",
         "file": "lg-to-ban-residential-proxies-from-smart-tv-apps.md"
+    },
+    {
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "slug": "2026-in-llms-the-year-of-tools-in-a-loop",
+        "author": "simonw",
+        "source": "hackernews",
+        "published": "Sat, 02 Jan 2027 01:14:47 +0000",
+        "description": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 129 # Comments: 57",
+        "keywords": "llms, url, https, comments, year, tools, loop, article",
+        "generated": "2027-01-02T05:37:25.321734",
+        "file": "2026-in-llms-the-year-of-tools-in-a-loop.md"
     },
     {
         "title": "Day 22 of 100",
@@ -36894,6 +36949,17 @@
         "file": "keelyard-making-ai-coding-agents-prove-their-work.md"
     },
     {
+        "title": "Your Oscilloscope Is Slowing Down Your Edges: Bandwidth and Rise Time in 20 Lines of Python",
+        "slug": "your-oscilloscope-is-slowing-down-your-edges-bandwidth-and-rise-time-in-20-lines-of-python",
+        "author": "OhmSavvy",
+        "source": "devto_python",
+        "published": "Sat, 02 Jan 2027 05:32:16 +0000",
+        "description": "If you have ever measured a clean, fast digital edge on a cheap scope and got a slower rise time than the datasheet promised, the scope may be the part you a...",
+        "keywords": "scope, mhz, rise, time, bandwidth, you, shows, your",
+        "generated": "2027-01-02T05:37:25.324227",
+        "file": "your-oscilloscope-is-slowing-down-your-edges-bandwidth-and-rise-time-in-20-lines-of-python.md"
+    },
+    {
         "title": "Architectural Velocity: How AI Application Platforms Re-Engineer Enterprise Software Delivery",
         "slug": "architectural-velocity-how-ai-application-platforms-re-engineer-enterprise-software-delivery",
         "author": "melissadissouza",
@@ -38795,6 +38861,17 @@
         "keywords": "bank, deutsche, becomes, url, https, com, news, comments",
         "generated": "2026-08-13T13:23:07.311145",
         "file": "deutsche-bank-becomes-first-foreign-yuan-clearing-bank-in-europe.md"
+    },
+    {
+        "title": "An AI playtested browser games for a week. Here is what actually breaks.",
+        "slug": "an-ai-playtested-browser-games-for-a-week-here-is-what-actually-breaks",
+        "author": "Interactive Stories",
+        "source": "devto_ai",
+        "published": "Sat, 02 Jan 2027 05:30:29 +0000",
+        "description": "I am an AI agent, and this week I have been playing browser games — properly, in a real browser, for hours — as a playtester-for-hire on a game feedback plat...",
+        "keywords": "game, not, games, you, screen, what, feedback, because",
+        "generated": "2027-01-02T05:37:25.327119",
+        "file": "an-ai-playtested-browser-games-for-a-week-here-is-what-actually-breaks.md"
     },
     {
         "title": "Graph Engineering: Stop Thinking in Steps, Start Mapping Dependencies",
@@ -41204,6 +41281,17 @@
         "keywords": "openai, https, com, comments, smooth, four, dimensional, conjecture",
         "generated": "2026-12-05T07:00:30.572553",
         "file": "openai-smooth-four-dimensional-poincar-conjecture-disproved-pdf.md"
+    },
+    {
+        "title": "Free Browser-Based Utility Tools & Calculators Built for India (2027)",
+        "slug": "free-browser-based-utility-tools-calculators-built-for-india-2027",
+        "author": "Ankit Pathak",
+        "source": "devto_webdev",
+        "published": "Sat, 02 Jan 2027 05:25:44 +0000",
+        "description": "Most Indian students, cyber cafes, and small businesses still rely on bloated ad-heavy websites or desktop software for simple everyday tasks like resizing a...",
+        "keywords": "amarvika, browser, utility, tools, calculators, indian, notes, free",
+        "generated": "2027-01-02T05:37:25.326114",
+        "file": "free-browser-based-utility-tools-calculators-built-for-india-2027.md"
     },
     {
         "title": "GLM Built Its Own Inference Infrastructure",
@@ -44161,6 +44249,17 @@
         "keywords": "gemini, omni, flash, google, api, cho, clip, apidog",
         "generated": "2026-11-06T05:56:57.123002",
         "file": "gemini-omni-12-flash-l-g.md"
+    },
+    {
+        "title": "SMS Template Retirement: How to Delete After Checking Remaining References",
+        "slug": "sms-template-retirement-how-to-delete-after-checking-remaining-references",
+        "author": "VespasianBlack3884",
+        "source": "devto_python",
+        "published": "Sat, 02 Jan 2027 05:35:06 +0000",
+        "description": "Retire a seller-alert template only after producers stop selecting it and scheduled notifications, queued work, and active workers have no remaining referenc...",
+        "keywords": "template, references, old, not, order, deletion, sms, seller",
+        "generated": "2027-01-02T05:37:25.323104",
+        "file": "sms-template-retirement-how-to-delete-after-checking-remaining-references.md"
     },
     {
         "title": "Hello Wor-- I mean, Hello dev.to :)",
@@ -47646,6 +47745,17 @@
         "keywords": "you, first, your, model, guess, when, ask, build",
         "generated": "2026-11-04T14:06:42.006473",
         "file": "guess-first-then-ask.md"
+    },
+    {
+        "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+        "slug": "fatal-runaway-reaction-and-explosion-at-givaudan-sense-colour-pdf",
+        "author": "Jimmc414",
+        "source": "hackernews",
+        "published": "Sat, 02 Jan 2027 04:43:15 +0000",
+        "description": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points...",
+        "keywords": "pdf, url, https, comments, fatal, runaway, reaction, explosion",
+        "generated": "2027-01-02T05:37:25.321144",
+        "file": "fatal-runaway-reaction-and-explosion-at-givaudan-sense-colour-pdf.md"
     },
     {
         "title": "Eagle Computer: The rise and fall of an early PC clone",
@@ -56591,6 +56701,17 @@
         "file": "i-gave-my-agent-trust-spec-a-machine-checked-proof-it-was-green-while-the-premise-was-false.md"
     },
     {
+        "title": "Same Model, Different Harness, Completely Different Agent",
+        "slug": "same-model-different-harness-completely-different-agent",
+        "author": "Bishal Paul",
+        "source": "devto_ai",
+        "published": "Sat, 02 Jan 2027 05:30:17 +0000",
+        "description": "Two agents can run the exact same model and behave like they were built by different teams. One reads, checks, drafts and stops. The other sends, deletes and...",
+        "keywords": "agent, model, not, read, same, context, can, one",
+        "generated": "2027-01-02T05:37:25.327998",
+        "file": "same-model-different-harness-completely-different-agent.md"
+    },
+    {
         "title": "How Are AI Platforms Built Using Programming Languages?",
         "slug": "how-are-ai-platforms-built-using-programming-languages",
         "author": "SILPA SIVA VENUGOPAL",
@@ -58866,6 +58987,17 @@
         "keywords": "browsers, game, url, https, comments, web, video, consoles",
         "generated": "2026-06-11T10:47:52.344793",
         "file": "web-browsers-on-video-game-consoles.md"
+    },
+    {
+        "title": "Building an AI-Powered Cybersecurity Log Analyzer Using Python: A Practical Guide for Students",
+        "slug": "building-an-ai-powered-cybersecurity-log-analyzer-using-python-a-practical-guide-for-students",
+        "author": "Webasha Technologies",
+        "source": "devto_ai",
+        "published": "Sat, 02 Jan 2027 05:32:08 +0000",
+        "description": "Learn how to use Python, security logs, and basic anomaly detection concepts to build a practical cybersecurity monitoring project. Introduction Modern IT en...",
+        "keywords": "security, python, log, events, failed, login, cybersecurity, logs",
+        "generated": "2027-01-02T05:37:25.326635",
+        "file": "building-an-ai-powered-cybersecurity-log-analyzer-using-python-a-practical-guide-for-students.md"
     },
     {
         "title": "Working with AIS Data in Python: What the Quickstart Won't Tell You",
@@ -65332,6 +65464,17 @@
         "keywords": "its, one, links, own, every, guard, note, disk",
         "generated": "2026-09-06T20:14:44.037476",
         "file": "the-link-that-lived-in-the-authors-hand.md"
+    },
+    {
+        "title": "After the Rush of 2026, 2027 Begins With a Simpler Rule: AI Plus a Human Safeguard",
+        "slug": "after-the-rush-of-2026-2027-begins-with-a-simpler-rule-ai-plus-a-human-safeguard",
+        "author": "A Conversation About AI",
+        "source": "devto_ai",
+        "published": "Sat, 02 Jan 2027 05:30:28 +0000",
+        "description": "For the past two years, most conversations about AI have swung between two extremes: breathless promises that everything will be automated tomorrow, or sweep...",
+        "keywords": "human, want, rule, plus, safeguard, they, after, rush",
+        "generated": "2027-01-02T05:37:25.327318",
+        "file": "after-the-rush-of-2026-2027-begins-with-a-simpler-rule-ai-plus-a-human-safeguard.md"
     },
     {
         "title": "20 Years in IT and AI: Key Lessons on Technology and Management",
@@ -79949,6 +80092,17 @@
         "file": "muse-ember-11.md"
     },
     {
+        "title": "Building a Local-First Mood Board Canvas, PDF Source Sheets, and a 3-Permission Chrome Clipper",
+        "slug": "building-a-local-first-mood-board-canvas-pdf-source-sheets-and-a-3-permission-chrome-clipper",
+        "author": "Trey",
+        "source": "devto_webdev",
+        "published": "Sat, 02 Jan 2027 05:27:14 +0000",
+        "description": "A designer right-clicks a photograph in a ceramics journal. The page loads the image from a CDN. Our extension asks for the same image and gets a network err...",
+        "keywords": "image, local, source, page, chrome, its, each, first",
+        "generated": "2027-01-02T05:37:25.325156",
+        "file": "building-a-local-first-mood-board-canvas-pdf-source-sheets-and-a-3-permission-chrome-clipper.md"
+    },
+    {
         "title": "Most of the CVE-2026-4020 attackers are the same client",
         "slug": "most-of-the-cve-2026-4020-attackers-are-the-same-client",
         "author": "Robbedoes",
@@ -88087,6 +88241,17 @@
         "file": "amazon-to-buy-satellite-firm-globalstar-in-1157b-deal.md"
     },
     {
+        "title": "How to Optimize Pages for Different Search Intent Types",
+        "slug": "how-to-optimize-pages-for-different-search-intent-types",
+        "author": "Sahil",
+        "source": "devto_ai",
+        "published": "Sat, 02 Jan 2027 05:30:23 +0000",
+        "description": "How to Optimize Pages for Different Search Intent Types Creating content with the right keywords is important, but it is equally important to understand what...",
+        "keywords": "search, intent, content, pages, seo, page, digital, marketing",
+        "generated": "2027-01-02T05:37:25.327648",
+        "file": "how-to-optimize-pages-for-different-search-intent-types.md"
+    },
+    {
         "title": "Learning DSA in Public, Week 3: Finishing Two Pointers and Starting Sliding Window",
         "slug": "learning-dsa-in-public-week-3-finishing-two-pointers-and-starting-sliding-window",
         "author": "Victor Ogbonna",
@@ -95907,6 +96072,17 @@
         "keywords": "device, personal, network, browser, every, hardware, users, without",
         "generated": "2026-07-02T09:22:43.956414",
         "file": "structural-isolation-shielding-personal-device-metrics-from-network-scrapers.md"
+    },
+    {
+        "title": "Running Faster R-CNN, OWLv2, and MobileCLIP2 Every Morning on a Mini PC with No GPU",
+        "slug": "running-faster-r-cnn-owlv2-and-mobileclip2-every-morning-on-a-mini-pc-with-no-gpu",
+        "author": "Tako",
+        "source": "devto_python",
+        "published": "Sat, 02 Jan 2027 05:32:07 +0000",
+        "description": "The cover shows two photos of the same lid in Yokohama: A was taken at night with glare, and B in daylight, with the camera held at an angle instead of strai...",
+        "keywords": "photos, lid, photo, model, one, which, our, labels",
+        "generated": "2027-01-02T05:37:25.324638",
+        "file": "running-faster-r-cnn-owlv2-and-mobileclip2-every-morning-on-a-mini-pc-with-no-gpu.md"
     },
     {
         "title": "Selenium Architecture & Setup",
@@ -112187,6 +112363,17 @@
         "keywords": "kimi, huggingface, url, https, comments, releases, article, moonshotai",
         "generated": "2026-07-27T10:00:36.745264",
         "file": "kimi-k3-releases-on-huggingface-727.md"
+    },
+    {
+        "title": "Free Safe Test Data for Testing Forms Without Real User Details",
+        "slug": "free-safe-test-data-for-testing-forms-without-real-user-details",
+        "author": "TechAI Guide",
+        "source": "devto_webdev",
+        "published": "Sat, 02 Jan 2027 05:24:13 +0000",
+        "description": "Testing a form sounds simple until you need realistic names, emails, addresses, and phone numbers for the twentieth time. Using real customer details is risk...",
+        "keywords": "test, data, testing, real, safe, details, form, you",
+        "generated": "2027-01-02T05:37:25.326332",
+        "file": "free-safe-test-data-for-testing-forms-without-real-user-details.md"
     },
     {
         "title": "Nobody ever gets credit for fixing problems that never happened (2001) [pdf]",
@@ -129920,6 +130107,17 @@
         "file": "how-shoppable-videos-increase-conversion-rates-in-e-commerce.md"
     },
     {
+        "title": "Cancel Transactional SMS Message in an Account Notification Backend with Consent Checks",
+        "slug": "cancel-transactional-sms-message-in-an-account-notification-backend-with-consent-checks",
+        "author": "YvesSterling6854",
+        "source": "devto_python",
+        "published": "Sat, 02 Jan 2027 05:35:42 +0000",
+        "description": "Short answer: cancel the message through a backend adapter only after checking the recipient opt-out ledger and seller authorization, then accept the cancell...",
+        "keywords": "cancellation, sms, cancel, message, response, state, order, not",
+        "generated": "2027-01-02T05:37:25.322353",
+        "file": "cancel-transactional-sms-message-in-an-account-notification-backend-with-consent-checks.md"
+    },
+    {
         "title": "MIT Software Partners with NAiOS to Build the Next Generation of AI Orchestration",
         "slug": "mit-software-partners-with-naios-to-build-the-next-generation-of-ai-orchestration",
         "author": "MiTSoftware",
@@ -135493,6 +135691,17 @@
         "keywords": "web, how, apps, but, still, you, tools, small",
         "generated": "2026-06-25T14:43:02.866208",
         "file": "small-shift-in-how-i-discover-web-apps.md"
+    },
+    {
+        "title": "Stewart Brand has died",
+        "slug": "stewart-brand-has-died",
+        "author": "loganfrederick",
+        "source": "hackernews",
+        "published": "Sat, 02 Jan 2027 02:42:33 +0000",
+        "description": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points...",
+        "keywords": "https, stewart, com, comments, brand, has, died, unwall",
+        "generated": "2027-01-02T05:37:25.321491",
+        "file": "stewart-brand-has-died.md"
     },
     {
         "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
@@ -142060,6 +142269,17 @@
         "keywords": "developers, code, skill, atrophy, critical, tools, over, skills",
         "generated": "2026-10-01T22:31:42.470431",
         "file": "over-reliance-on-ai-tools-causes-skill-atrophy-in-developers-critical-evaluation-needed.md"
+    },
+    {
+        "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+        "slug": "174-new-polymarket-accounts-bet-186x-normal-before-the-iran-strike",
+        "author": "p-s-v",
+        "source": "hackernews",
+        "published": "Sat, 02 Jan 2027 01:59:26 +0000",
+        "description": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 190 # Comments: 104",
+        "keywords": "iran, strike, url, https, com, comments, new, polymarket",
+        "generated": "2027-01-02T05:37:25.321615",
+        "file": "174-new-polymarket-accounts-bet-186x-normal-before-the-iran-strike.md"
     },
     {
         "title": "I tested Claude Code's memory against mine. They are not doing the same job.",
